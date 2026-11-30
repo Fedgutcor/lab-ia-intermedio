@@ -9,7 +9,19 @@ plantilla para tu proyecto. No hace falta instalar nada.
 
 1. Elige una receta, pulsa **Abrir en Colab** e inicia sesión con tu cuenta de Google. Si Colab avisa que el notebook no es de Google, elige *Ejecutar de todos modos*.
 2. En Colab: *Entorno de ejecución → Ejecutar todo*.
-3. Busca la celda **«Cambia esto»**, modifica un valor y vuelve a ejecutar. En la plantilla de proyecto, las celdas que se cambian están marcadas **TU PROYECTO**.
+3. Busca la celda **«Cambia esto»**, modifica un valor y vuelve a ejecutar.
+
+## Casos para tu proyecto
+
+La plantilla de proyecto trae cuatro casos listos. Se elige uno escribiendo su nombre en `CASO` y se
+ejecuta todo; el notebook cuenta el resultado en palabras simples.
+
+| `CASO` | Dónde se usa | Para qué | El error que más cuesta |
+|---|---|---|---|
+| `"soporte"` | Soporte de una tienda en línea | Enviar cada mensaje a la cola que lo resuelve | Un problema de acceso a la cuenta en la cola equivocada |
+| `"barrio"` | Atención de reportes de vecinos | Enviar cada reporte a la cuadrilla que lo arregla | Una fuga de agua que espera en otra cuadrilla |
+| `"clinica"` | Línea de mensajes de un centro médico | Atender primero lo que no puede esperar | Una urgencia que cae en la cola de citas |
+| `"avisos"` | Avisos que llegan al celular | Advertir antes de abrir un aviso sospechoso | Un aviso de estafa que pasa como normal |
 
 ## Recetas
 

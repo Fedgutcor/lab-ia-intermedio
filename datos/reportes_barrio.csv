@@ -1,0 +1,801 @@
+id,reporte,area,dificultad,alternativa,frase,grupo
+r0001,Hay un poste inclinado con los cables sueltos en el parque. ¿Cuándo lo arreglan? ¿Nos ayudan?,alumbrado,normal,,l06,l06-c3
+r0002,Se inunda la entrada del barrio cada vez que llueve porque el sumidero está tapado y nadie ha venido. Gracias.,acueducto,normal,,q12,q12-c1
+r0003,"Hola, hay una fuga de agua en la cancha.",acueducto,normal,,q01,q01-c0
+r0004,"Buen día, no falta alumbrado, lo que hay es un hueco enorme en la entrada del barrio y ya lo habíamos reportado.",vías,negación,,n02,n02-c2
+r0005,Buenas tardes. El agua sale con mal olor en las casas cerca de la entrada del barrio y nadie ha venido. Por favor.,acueducto,normal,,q09,q09-c1
+r0006,Dejaron un colchón y muebles viejos en el parque y ya lo habíamos reportado.,aseo,normal,,s08,s08-c2
+r0007,"Buen día, hay un poste inclinado con los cables sueltos en la entrada del barrio. ¿Cuándo lo arreglan?",alumbrado,normal,,l06,l06-c3
+r0008,la entrada del barrio queda a oscuras por la noche. es un peligro para los vecinos. por favor.,alumbrado,normal,,l04,l04-c4
+r0009,"Buen día, el contenedor del parque está desbordado. Es un peligro para los vecinos.",aseo,normal,,s04,s04-c4
+r0010,La lampara de la esquina permanece encendida todo el dia. ¿Cuando lo arreglan?,alumbrado,normal,,l07,l07-c3
+r0011,Buenas tardes. Dejaron un colchón y muebles viejos en la entrada del barrio y ya lo habíamos reportado. Por favor.,aseo,normal,,s08,s08-c2
+r0012,Hay un hueco enorme en el puente peatonal. ¿Cuando lo arreglan? Quedamos atentos.,vías,normal,,v01,v01-c3
+r0013,Hay bolsas de basura acumuladas en la cuadra. Es un peligro para los vecinos. Gracias.,aseo,normal,,s02,s02-c4
+r0014,Buenas tardes. Hay un poste inclinado con los cables sueltos en el puente peatonal. Por favor.,alumbrado,normal,,l06,l06-c0
+r0015,Somos vecinos del sector. El agua sale turbia en las casas cerca del puente peatonal y nadie ha venido. Quedamos atentos.,acueducto,normal,,q03,q03-c1
+r0016,Somos vecinos del sector. El camión de la basura no pasó por la entrada del barrio. Es un peligro para los vecinos. Quedamos atentos.,aseo,normal,,s01,s01-c4
+r0017,Hay un hueco enorme en la cuadra y ya lo habíamos reportado. Por favor.,vías,normal,,v01,v01-c2
+r0018,"Buen día, nadie ha barrido la calle principal en todo el mes. Es un peligro para los vecinos. Por favor.",aseo,normal,,s07,s07-c4
+r0019,dejaron escombros tirados en el parque. gracias.,aseo,normal,,s03,s03-c0
+r0020,Buenas tardes. No hay alumbrado en la esquina desde la semana pasada y nadie ha venido. ¿Nos ayudan?,alumbrado,normal,,l03,l03-c1
+r0021,Llevamos dos dias sin servicio de agua cerca de la entrada del barrio. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q10,q10-c4
+r0022,Buenas tardes. Hay bolsas de basura acumuladas en la calle principal. Quedamos atentos.,aseo,normal,,s02,s02-c0
+r0023,Somos vecinos del sector. Se robaron el cable del alumbrado en la cuadra. Es un peligro para los vecinos. Gracias.,alumbrado,normal,,l08,l08-c4
+r0024,Llevamos dos días sin servicio de agua cerca de la cuadra. Quedamos atentos.,acueducto,normal,,q10,q10-c0
+r0025,Están botando basura a cualquier hora en el puente peatonal y nadie ha venido.,aseo,normal,,s06,s06-c1
+r0026,El parque queda a oscuras por la noche y nadie ha venido. Por favor.,alumbrado,normal,,l04,l04-c1
+r0027,Buenas tardes. El semáforo del parque no funciona. ¿Cuándo lo arreglan?,vías,normal,,v04,v04-c3
+r0028,Se borró la cebra peatonal del paradero.,vías,normal,,v05,v05-c0
+r0029,"Buen día, no pedimos que arreglen la calle, pedimos que recojan la basura del puente peatonal y nadie ha venido.",aseo,negación,,n05,n05-c1
+r0030,Buenas tardes. Se necesita un resalto en la cuadra porque los carros pasan muy rápido. ¿Nos ayudan?,vías,normal,,v12,v12-c0
+r0031,Buenas tardes. Se reventó un tubo en la calle principal. ¿Nos ayudan?,acueducto,normal,,q04,q04-c0
+r0032,Buenas tardes. Hay bolsas de basura acumuladas en la esquina y ya lo habíamos reportado.,aseo,normal,,s02,s02-c2
+r0033,Dejaron escombros tirados en el puente peatonal. ¿Cuándo lo arreglan?,aseo,normal,,s03,s03-c3
+r0034,Se necesita un resalto en la esquina porque los carros pasan muy rápido.,vías,normal,,v12,v12-c0
+r0035,"Hola, el agua llega con muy poca presión cerca de la cuadra. Por favor.",acueducto,normal,,q06,q06-c0
+r0036,Somos vecinos del sector. No llega agua a las casas cerca de la cancha y nadie ha venido. ¿Nos ayudan?,acueducto,normal,,q02,q02-c1
+r0037,Las losas del andén están levantadas en la cancha. ¿Cuándo lo arreglan?,vías,normal,,v11,v11-c3
+r0038,Somos vecinos del sector. No tenemos problema con el agua; el problema son los escombros en la cancha.,aseo,negación,,n04,n04-c0
+r0039,"Hola, no tenemos problema con el agua; el problema son los escombros en la entrada del barrio. ¿Cuándo lo arreglan? Por favor.",aseo,negación,,n04,n04-c3
+r0040,Están botando basura a cualquier hora en el parque.,aseo,normal,,s06,s06-c0
+r0041,buenas tardes. hay ratas por la basura acumulada cerca de la calle principal. es un peligro para los vecinos. por favor.,aseo,normal,,s12,s12-c4
+r0042,"Buen día, el puente peatonal queda a oscuras por la noche y nadie ha venido. ¿Nos ayudan?",alumbrado,normal,,l04,l04-c1
+r0043,"Buenas tardes. No falta alumbrado, lo que hay es un hueco enorme en el puente peatonal y ya lo habíamos reportado.",vías,negación,,n02,n02-c2
+r0044,Somos vecinos del sector. Cortaron el pasto de la entrada del barrio y dejaron los residuos ahi. ¿Cuando lo arreglan? Gracias.,aseo,normal,,s11,s11-c3
+r0045,"Hola, se hundió el pavimento en el parque. Es un peligro para los vecinos. Quedamos atentos.",vías,normal,,v03,v03-c4
+r0046,Hay un hidrante botando agua en la entrada del barrio. Es un peligro para los vecinos.,acueducto,normal,,q07,q07-c4
+r0047,Buenas tardes. El reductor de velocidad de la calle principal está dañado y nadie ha venido. ¿Nos ayudan?,vías,normal,,v06,v06-c1
+r0048,buenas tardes. el agua llega con muy poca presión cerca de la esquina y ya lo habíamos reportado. quedamos atentos.,acueducto,normal,,q06,q06-c2
+r0049,"Hola, el andén del paradero está destruido y ya lo habíamos reportado.",vías,normal,,v02,v02-c2
+r0050,"Buen día, se hundió el pavimento en la cuadra. ¿Cuándo lo arreglan? Quedamos atentos.",vías,normal,,v03,v03-c3
+r0051,Somos vecinos del sector. Hay un poste inclinado con los cables sueltos en el paradero. Quedamos atentos.,alumbrado,normal,,l06,l06-c0
+r0052,"Buen día, las losas del andén están levantadas en la calle principal. Es un peligro para los vecinos. Por favor.",vías,normal,,v11,v11-c4
+r0053,Las aguas negras se estan devolviendo en la cancha y ya lo habiamos reportado. Quedamos atentos.,acueducto,normal,,q08,q08-c2
+r0054,La alcantarilla de la calle principal esta rebosada. ¿Cuando lo arreglan? Quedamos atentos.,acueducto,normal,,q05,q05-c3
+r0055,Buenas tardes. Las losas del andén están levantadas en el paradero. Es un peligro para los vecinos. ¿Nos ayudan?,vías,normal,,v11,v11-c4
+r0056,Buenas tardes. Hay una fuga de agua en la esquina. Es un peligro para los vecinos. Quedamos atentos.,acueducto,normal,,q01,q01-c4
+r0057,"Buen día, el semáforo del parque no funciona. ¿Cuándo lo arreglan?",vías,normal,,v04,v04-c3
+r0058,No tenemos problema con el agua; el problema son los escombros en el puente peatonal y nadie ha venido.,aseo,negación,,n04,n04-c1
+r0059,el camión de la basura no pasó por la calle principal y ya lo habíamos reportado. gracias.,aseo,normal,,s01,s01-c2
+r0060,Buenas tardes. Cortaron el pasto de la cancha y dejaron los residuos ahí y ya lo habíamos reportado. Quedamos atentos.,aseo,normal,,s11,s11-c2
+r0061,Somos vecinos del sector. Cortaron el pasto de la entrada del barrio y dejaron los residuos ahí y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s11,s11-c1
+r0062,El contenedor del paradero está desbordado. ¿Cuándo lo arreglan? Por favor.,aseo,normal,,s04,s04-c3
+r0063,El contenedor de la cancha esta desbordado y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s04,s04-c1
+r0064,"Hola, hay un poste inclinado con los cables sueltos en la calle principal y nadie ha venido. ¿Nos ayudan?",alumbrado,normal,,l06,l06-c1
+r0065,Buenas tardes. No hay alumbrado en la cuadra desde la semana pasada. Es un peligro para los vecinos. Por favor.,alumbrado,normal,,l03,l03-c4
+r0066,Buenas tardes. Se hundio el pavimento en la cancha. Es un peligro para los vecinos. Por favor.,vías,normal,,v03,v03-c4
+r0067,Nadie ha barrido el paradero en todo el mes. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,normal,,s07,s07-c3
+r0068,Somos vecinos del sector. Hay bolsas de basura acumuladas en la entrada del barrio. Es un peligro para los vecinos. Quedamos atentos.,aseo,normal,,s02,s02-c4
+r0069,Están botando basura a cualquier hora en la entrada del barrio. Es un peligro para los vecinos. Por favor.,aseo,normal,,s06,s06-c4
+r0070,Somos vecinos del sector. Repararon el pavimento cerca de la calle principal y quedó peor. ¿Cuándo lo arreglan?,vías,normal,,v09,v09-c3
+r0071,Buenas tardes. Se fundió la lámpara que alumbra la cuadra y nadie ha venido. ¿Nos ayudan?,alumbrado,normal,,l05,l05-c1
+r0072,La cancha queda a oscuras por la noche. ¿Cuándo lo arreglan?,alumbrado,normal,,l04,l04-c3
+r0073,Buenas tardes. El semáforo del paradero no funciona y ya lo habíamos reportado. Gracias.,vías,normal,,v04,v04-c2
+r0074,Buenas tardes. Las losas del andén están levantadas en la cancha y ya lo habíamos reportado. ¿Nos ayudan?,vías,normal,,v11,v11-c2
+r0075,El contenedor de la esquina está desbordado. Es un peligro para los vecinos. ¿Nos ayudan?,aseo,normal,,s04,s04-c4
+r0076,El medidor de agua quedó goteando en la cancha y nadie ha venido.,acueducto,normal,,q11,q11-c1
+r0077,Hay un hueco enorme en el parque y nadie ha venido. Por favor.,vías,normal,,v01,v01-c1
+r0078,El camión de la basura no pasó por el puente peatonal. Es un peligro para los vecinos. ¿Nos ayudan?,aseo,normal,,s01,s01-c4
+r0079,Somos vecinos del sector. Se borró la cebra peatonal de la cancha. Es un peligro para los vecinos. Por favor.,vías,normal,,v05,v05-c4
+r0080,Buenas tardes. Se necesita un resalto en la esquina porque los carros pasan muy rápido. ¿Cuándo lo arreglan? Quedamos atentos.,vías,normal,,v12,v12-c3
+r0081,"Buen día, hay bolsas de basura acumuladas en el parque. Quedamos atentos.",aseo,normal,,s02,s02-c0
+r0082,El agua sale turbia en las casas cerca de la esquina. ¿Nos ayudan?,acueducto,normal,,q03,q03-c0
+r0083,Somos vecinos del sector. El reflector de la entrada del barrio no enciende y ya lo habíamos reportado.,alumbrado,normal,,l10,l10-c2
+r0084,Hay una grieta grande en el pavimento de la entrada del barrio. Es un peligro para los vecinos. ¿Nos ayudan?,vías,normal,,v10,v10-c4
+r0085,"Buen día, se fundió la lámpara que alumbra la calle principal y ya lo habíamos reportado. Quedamos atentos.",alumbrado,normal,,l05,l05-c2
+r0086,"Hola, no tenemos problema con el agua; el problema son los escombros en la cancha y ya lo habíamos reportado.",aseo,negación,,n04,n04-c2
+r0087,El medidor de agua quedó goteando en la calle principal y ya lo habíamos reportado.,acueducto,normal,,q11,q11-c2
+r0088,Somos vecinos del sector. Hay ratas por la basura acumulada cerca de la cuadra y nadie ha venido.,aseo,normal,,s12,s12-c1
+r0089,"Buen día, no es un problema de basura: hay una fuga de agua en el parque y nadie ha venido. Por favor.",acueducto,negación,,n01,n01-c1
+r0090,Cambiaron el bombillo de la cancha y volvio a danarse. Es un peligro para los vecinos. Quedamos atentos.,alumbrado,normal,,l11,l11-c4
+r0091,Se reventó un tubo en la cuadra y nadie ha venido. Quedamos atentos.,acueducto,normal,,q04,q04-c1
+r0092,"Hola, se reventó un tubo en la entrada del barrio y ya lo habíamos reportado. Quedamos atentos.",acueducto,normal,,q04,q04-c2
+r0093,"Buen día, nadie ha barrido la cancha en todo el mes. ¿Cuándo lo arreglan?",aseo,normal,,s07,s07-c3
+r0094,Dejaron escombros tirados en la entrada del barrio y ya lo habíamos reportado.,aseo,normal,,s03,s03-c2
+r0095,"Hola, el semáforo del puente peatonal no funciona. Quedamos atentos.",vías,normal,,v04,v04-c0
+r0096,"Buen día, hay bolsas de basura acumuladas en la entrada del barrio. ¿Cuándo lo arreglan? Quedamos atentos.",aseo,normal,,s02,s02-c3
+r0097,El agua llega con muy poca presión cerca de la calle principal.,acueducto,normal,,q06,q06-c0
+r0098,Somos vecinos del sector. Instalaron un poste nuevo en el puente peatonal pero nunca lo conectaron y ya lo habíamos reportado. ¿Nos ayudan?,alumbrado,normal,,l09,l09-c2
+r0099,La alcantarilla de la calle principal está rebosada. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q05,q05-c4
+r0100,"Buen día, hay ratas por la basura acumulada cerca de la esquina.",aseo,normal,,s12,s12-c0
+r0101,Cambiaron el bombillo del puente peatonal y volvió a dañarse. ¿Cuándo lo arreglan? Quedamos atentos.,alumbrado,normal,,l11,l11-c3
+r0102,El agua sale turbia en las casas cerca del puente peatonal. ¿Cuándo lo arreglan? ¿Nos ayudan?,acueducto,normal,,q03,q03-c3
+r0103,Somos vecinos del sector. Nadie ha barrido la calle principal en todo el mes. ¿Cuándo lo arreglan? Quedamos atentos.,aseo,normal,,s07,s07-c3
+r0104,"Buen día, se necesita un resalto en el paradero porque los carros pasan muy rápido y ya lo habíamos reportado. Por favor.",vías,normal,,v12,v12-c2
+r0105,Están botando basura a cualquier hora en la entrada del barrio y ya lo habíamos reportado.,aseo,normal,,s06,s06-c2
+r0106,"Hola, dejaron escombros tirados en la cancha. Es un peligro para los vecinos.",aseo,normal,,s03,s03-c4
+r0107,Instalaron un poste nuevo en el parque pero nunca lo conectaron y ya lo habíamos reportado.,alumbrado,normal,,l09,l09-c2
+r0108,"No falta alumbrado, lo que hay es un hueco enorme en la cuadra. ¿Cuándo lo arreglan? Quedamos atentos.",vías,negación,,n02,n02-c3
+r0109,Somos vecinos del sector. Un árbol caído tumbó los cables y tapó la calle en la cancha. ¿Nos ayudan?,alumbrado,ambiguo,vías,x02,x02-c0
+r0110,"Hola, el reflector del paradero no enciende. ¿Cuándo lo arreglan? ¿Nos ayudan?",alumbrado,normal,,l10,l10-c3
+r0111,"buen día, hay un mal olor por los residuos que dejan en el paradero y ya lo habíamos reportado. quedamos atentos.",aseo,normal,,s05,s05-c2
+r0112,Somos vecinos del sector. El reductor de velocidad del puente peatonal está dañado y nadie ha venido. Gracias.,vías,normal,,v06,v06-c1
+r0113,Hay ratas por la basura acumulada cerca del parque. ¿Cuando lo arreglan? Quedamos atentos.,aseo,normal,,s12,s12-c3
+r0114,"Buen día, el hueco de la cancha está lleno de agua y de basura y nadie ha venido.",vías,ambiguo,aseo,x03,x03-c1
+r0115,Buenas tardes. El reductor de velocidad de la cancha está dañado y nadie ha venido. ¿Nos ayudan?,vías,normal,,v06,v06-c1
+r0116,Las losas del andén están levantadas en la entrada del barrio. Es un peligro para los vecinos. Quedamos atentos.,vías,normal,,v11,v11-c4
+r0117,"Hola, cambiaron el bombillo de la cuadra y volvió a dañarse y nadie ha venido.",alumbrado,normal,,l11,l11-c1
+r0118,Hay una grieta grande en el pavimento del paradero y ya lo habíamos reportado.,vías,normal,,v10,v10-c2
+r0119,Buenas tardes. El semáforo de la calle principal no funciona.,vías,normal,,v04,v04-c0
+r0120,"Hola, la señal de pare de la entrada del barrio se cayó y nadie ha venido. Quedamos atentos.",vías,normal,,v07,v07-c1
+r0121,Buenas tardes. El agua llega con muy poca presión cerca de la cancha. ¿Cuándo lo arreglan? Gracias.,acueducto,normal,,q06,q06-c3
+r0122,Somos vecinos del sector. El reductor de velocidad del puente peatonal está dañado y ya lo habíamos reportado. Quedamos atentos.,vías,normal,,v06,v06-c2
+r0123,Se fundió la lámpara que alumbra la cancha y nadie ha venido.,alumbrado,normal,,l05,l05-c1
+r0124,"hola, hay un hidrante botando agua en el paradero y nadie ha venido. gracias.",acueducto,normal,,q07,q07-c1
+r0125,Hay un hueco enorme en el paradero y ya lo habíamos reportado. Quedamos atentos.,vías,normal,,v01,v01-c2
+r0126,"Buen día, se fundió la lámpara que alumbra la cancha.",alumbrado,normal,,l05,l05-c0
+r0127,Los carros no pueden pasar por los huecos de la cancha y ya lo habíamos reportado. Por favor.,vías,normal,,v08,v08-c2
+r0128,"Buen día, las aguas negras se están devolviendo en la entrada del barrio y nadie ha venido. Por favor.",acueducto,normal,,q08,q08-c1
+r0129,"Buen día, hay una grieta grande en el pavimento de la cuadra y nadie ha venido. Gracias.",vías,normal,,v10,v10-c1
+r0130,Somos vecinos del sector. Están botando basura a cualquier hora en la esquina y ya lo habíamos reportado. Por favor.,aseo,normal,,s06,s06-c2
+r0131,"Buen día, el reductor de velocidad de la esquina está dañado. ¿Cuándo lo arreglan?",vías,normal,,v06,v06-c3
+r0132,"Hola, las aguas negras se están devolviendo en la cuadra y nadie ha venido. Quedamos atentos.",acueducto,normal,,q08,q08-c1
+r0133,"Hola, hay un hidrante botando agua en el puente peatonal. Es un peligro para los vecinos. Gracias.",acueducto,normal,,q07,q07-c4
+r0134,Dejaron escombros tirados en la calle principal. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,normal,,s03,s03-c3
+r0135,Somos vecinos del sector. Cortaron el pasto del puente peatonal y dejaron los residuos ahi. Gracias.,aseo,normal,,s11,s11-c0
+r0136,Somos vecinos del sector. Las aguas negras se están devolviendo en la esquina. ¿Cuándo lo arreglan?,acueducto,normal,,q08,q08-c3
+r0137,El camión de la basura no pasó por la cuadra. Es un peligro para los vecinos. ¿Nos ayudan?,aseo,normal,,s01,s01-c4
+r0138,Se reventó un tubo en la cancha.,acueducto,normal,,q04,q04-c0
+r0139,"Hola, la cuadra queda a oscuras por la noche y ya lo habíamos reportado. Por favor.",alumbrado,normal,,l04,l04-c2
+r0140,somos vecinos del sector. el camión de la basura no pasó por la cuadra y nadie ha venido. ¿nos ayudan?,aseo,normal,,s01,s01-c1
+r0141,Somos vecinos del sector. El agua llega con muy poca presión cerca de la esquina. ¿Cuándo lo arreglan?,acueducto,normal,,q06,q06-c3
+r0142,"Hola, las losas del andén están levantadas en la cuadra y ya lo habíamos reportado. Gracias.",vías,normal,,v11,v11-c2
+r0143,El andén del puente peatonal está destruido y nadie ha venido. ¿Nos ayudan?,vías,normal,,v02,v02-c1
+r0144,"Buen día, los carros no pueden pasar por los huecos de la cuadra. Es un peligro para los vecinos. ¿Nos ayudan?",vías,normal,,v08,v08-c4
+r0145,Cortaron el pasto del puente peatonal y dejaron los residuos ahí y ya lo habíamos reportado. ¿Nos ayudan?,aseo,normal,,s11,s11-c2
+r0146,"Buen día, se borró la cebra peatonal de la calle principal y ya lo habíamos reportado.",vías,normal,,v05,v05-c2
+r0147,el agua sale con mal olor en las casas cerca del paradero. ¿cuando lo arreglan?,acueducto,normal,,q09,q09-c3
+r0148,Hay bolsas de basura acumuladas en la cancha. Es un peligro para los vecinos. Quedamos atentos.,aseo,normal,,s02,s02-c4
+r0149,"Hola, el contenedor de la calle principal está desbordado y ya lo habíamos reportado. Gracias.",aseo,normal,,s04,s04-c2
+r0150,"Buen día, no pedimos que arreglen la calle, pedimos que recojan la basura de la entrada del barrio. ¿Cuándo lo arreglan?",aseo,negación,,n05,n05-c3
+r0151,Hay un hueco enorme en la entrada del barrio. Es un peligro para los vecinos. Gracias.,vías,normal,,v01,v01-c4
+r0152,"Buen día, las aguas negras se están devolviendo en el parque. ¿Cuándo lo arreglan?",acueducto,normal,,q08,q08-c3
+r0153,No llega agua a las casas cerca del puente peatonal y nadie ha venido.,acueducto,normal,,q02,q02-c1
+r0154,Somos vecinos del sector. Se reventó un tubo en la entrada del barrio. ¿Cuándo lo arreglan? Por favor.,acueducto,normal,,q04,q04-c3
+r0155,"Hola, se robaron el cable del alumbrado en la cuadra. Gracias.",alumbrado,normal,,l08,l08-c0
+r0156,las aguas negras se están devolviendo en la entrada del barrio. es un peligro para los vecinos.,acueducto,normal,,q08,q08-c4
+r0157,Buenas tardes. El semáforo de la entrada del barrio no funciona.,vías,normal,,v04,v04-c0
+r0158,Somos vecinos del sector. Quedaron bolsas rotas y residuos regados en el parque. Quedamos atentos.,aseo,normal,,s09,s09-c0
+r0159,Hay un mal olor por los residuos que dejan en la entrada del barrio. Es un peligro para los vecinos. Por favor.,aseo,normal,,s05,s05-c4
+r0160,Buenas tardes. Cortaron el pasto de la esquina y dejaron los residuos ahí y nadie ha venido. Por favor.,aseo,normal,,s11,s11-c1
+r0161,"Buen día, el camión de la basura no pasó por el paradero y nadie ha venido.",aseo,normal,,s01,s01-c1
+r0162,Se inunda la calle principal cada vez que llueve porque el sumidero está tapado y ya lo habíamos reportado. Por favor.,acueducto,normal,,q12,q12-c2
+r0163,"Hola, hay tres postes seguidos apagados cerca del parque. ¿Cuándo lo arreglan? ¿Nos ayudan?",alumbrado,normal,,l12,l12-c3
+r0164,"buen día, dejaron un colchón y muebles viejos en la cuadra. ¿cuándo lo arreglan? quedamos atentos.",aseo,normal,,s08,s08-c3
+r0165,El medidor de agua quedó goteando en la entrada del barrio. Es un peligro para los vecinos. Por favor.,acueducto,normal,,q11,q11-c4
+r0166,El semaforo del parque no funciona y ya lo habiamos reportado. Por favor.,vías,normal,,v04,v04-c2
+r0167,Buenas tardes. La luminaria de la entrada del barrio parpadea toda la noche. ¿Cuándo lo arreglan?,alumbrado,normal,,l02,l02-c3
+r0168,"Buen día, se hundió el pavimento en el parque.",vías,normal,,v03,v03-c0
+r0169,El reductor de velocidad del paradero está dañado.,vías,normal,,v06,v06-c0
+r0170,El agua sale turbia en las casas cerca de la cancha.,acueducto,normal,,q03,q03-c0
+r0171,Dejaron escombros tirados en el parque. Es un peligro para los vecinos. Por favor.,aseo,normal,,s03,s03-c4
+r0172,El camion de la basura no paso por la cuadra. Es un peligro para los vecinos. ¿Nos ayudan?,aseo,normal,,s01,s01-c4
+r0173,Somos vecinos del sector. La alcantarilla del puente peatonal está rebosada. Es un peligro para los vecinos. Quedamos atentos.,acueducto,normal,,q05,q05-c4
+r0174,"Hola, instalaron un poste nuevo en la cuadra pero nunca lo conectaron. Es un peligro para los vecinos. Gracias.",alumbrado,normal,,l09,l09-c4
+r0175,Buenas tardes. Hay bolsas de basura acumuladas en el parque y nadie ha venido.,aseo,normal,,s02,s02-c1
+r0176,falta la tapa de una alcantarilla en el puente peatonal. es un peligro para los vecinos. por favor.,vías,ambiguo,acueducto,x01,x01-c4
+r0177,No llega agua a las casas cerca del paradero. ¿Cuando lo arreglan?,acueducto,normal,,q02,q02-c3
+r0178,"Hola, cortaron el pasto de la esquina y dejaron los residuos ahí y ya lo habíamos reportado. Gracias.",aseo,normal,,s11,s11-c2
+r0179,Somos vecinos del sector. Las aguas negras se están devolviendo en el puente peatonal. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q08,q08-c4
+r0180,Hace falta una caneca en la entrada del barrio. Es un peligro para los vecinos. Por favor.,aseo,normal,,s10,s10-c4
+r0181,Se borró la cebra peatonal de la cancha y nadie ha venido. Por favor.,vías,normal,,v05,v05-c1
+r0182,Somos vecinos del sector. Hay ratas por la basura acumulada cerca del puente peatonal. ¿Cuándo lo arreglan? Quedamos atentos.,aseo,normal,,s12,s12-c3
+r0183,Hay ratas por la basura acumulada cerca de la cuadra y ya lo habíamos reportado. Gracias.,aseo,normal,,s12,s12-c2
+r0184,"Buen día, no hay alumbrado en el puente peatonal desde la semana pasada. ¿Cuándo lo arreglan?",alumbrado,normal,,l03,l03-c3
+r0185,Se fundió la lámpara que alumbra la entrada del barrio y ya lo habíamos reportado.,alumbrado,normal,,l05,l05-c2
+r0186,"Buen día, el reflector del paradero no enciende. Es un peligro para los vecinos. Por favor.",alumbrado,normal,,l10,l10-c4
+r0187,Somos vecinos del sector. Hay un poste inclinado con los cables sueltos en la cancha. Es un peligro para los vecinos.,alumbrado,normal,,l06,l06-c4
+r0188,Somos vecinos del sector. Se fundió la lámpara que alumbra el puente peatonal y nadie ha venido. Quedamos atentos.,alumbrado,normal,,l05,l05-c1
+r0189,Somos vecinos del sector. Nadie ha barrido el puente peatonal en todo el mes. Gracias.,aseo,normal,,s07,s07-c0
+r0190,Hay un poste inclinado con los cables sueltos en la entrada del barrio. Es un peligro para los vecinos. Por favor.,alumbrado,normal,,l06,l06-c4
+r0191,Somos vecinos del sector. Hay un poste inclinado con los cables sueltos en la entrada del barrio y ya lo habíamos reportado. Gracias.,alumbrado,normal,,l06,l06-c2
+r0192,Buenas tardes. El contenedor de la entrada del barrio está desbordado. ¿Nos ayudan?,aseo,normal,,s04,s04-c0
+r0193,Buenas tardes. El agua llega con muy poca presión cerca de la esquina. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q06,q06-c4
+r0194,Hay tres postes seguidos apagados cerca de la entrada del barrio. Es un peligro para los vecinos. Gracias.,alumbrado,normal,,l12,l12-c4
+r0195,Buenas tardes. El hueco de la cancha está lleno de agua y de basura. ¿Cuándo lo arreglan? Quedamos atentos.,vías,ambiguo,aseo,x03,x03-c3
+r0196,Están botando basura a cualquier hora en la esquina.,aseo,normal,,s06,s06-c0
+r0197,Dejaron escombros tirados en la esquina y nadie ha venido. Quedamos atentos.,aseo,normal,,s03,s03-c1
+r0198,Instalaron un poste nuevo en el paradero pero nunca lo conectaron. ¿Cuándo lo arreglan?,alumbrado,normal,,l09,l09-c3
+r0199,"Buen día, están botando basura a cualquier hora en la cancha.",aseo,normal,,s06,s06-c0
+r0200,No hay alumbrado en el parque desde la semana pasada. Quedamos atentos.,alumbrado,normal,,l03,l03-c0
+r0201,Somos vecinos del sector. Las losas del andén están levantadas en la cuadra y nadie ha venido.,vías,normal,,v11,v11-c1
+r0202,Somos vecinos del sector. Dejaron un colchón y muebles viejos en el paradero. Por favor.,aseo,normal,,s08,s08-c0
+r0203,El reflector de la calle principal no enciende. Es un peligro para los vecinos. Quedamos atentos.,alumbrado,normal,,l10,l10-c4
+r0204,Repararon el pavimento cerca del parque y quedo peor.,vías,normal,,v09,v09-c0
+r0205,"Hola, se fundió la lámpara que alumbra la esquina. ¿Cuándo lo arreglan?",alumbrado,normal,,l05,l05-c3
+r0206,"Hola, hay ratas por la basura acumulada cerca de la cuadra. ¿Cuándo lo arreglan? Gracias.",aseo,normal,,s12,s12-c3
+r0207,Cambiaron el bombillo de la cancha y volvió a dañarse. ¿Cuándo lo arreglan?,alumbrado,normal,,l11,l11-c3
+r0208,"Hola, el medidor de agua quedó goteando en la calle principal y nadie ha venido.",acueducto,normal,,q11,q11-c1
+r0209,Buenas tardes. Hay tres postes seguidos apagados cerca de la calle principal. ¿Cuando lo arreglan? Quedamos atentos.,alumbrado,normal,,l12,l12-c3
+r0210,"Buen día, hay ratas por la basura acumulada cerca de la esquina. ¿Nos ayudan?",aseo,normal,,s12,s12-c0
+r0211,No tenemos problema con el agua; el problema son los escombros en el puente peatonal y nadie ha venido. ¿Nos ayudan?,aseo,negación,,n04,n04-c1
+r0212,Buenas tardes. Dejaron un colchón y muebles viejos en la calle principal. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,normal,,s08,s08-c3
+r0213,"Hola, el andén del parque está destruido. ¿Cuándo lo arreglan? Quedamos atentos.",vías,normal,,v02,v02-c3
+r0214,No hay alumbrado en el paradero desde la semana pasada y ya lo habíamos reportado. ¿Nos ayudan?,alumbrado,normal,,l03,l03-c2
+r0215,Somos vecinos del sector. Hay una grieta grande en el pavimento de la cancha y ya lo habíamos reportado.,vías,normal,,v10,v10-c2
+r0216,"Buen día, el andén del parque está destruido. ¿Cuándo lo arreglan?",vías,normal,,v02,v02-c3
+r0217,Dejaron escombros tirados en el parque y ya lo habíamos reportado.,aseo,normal,,s03,s03-c2
+r0218,El agua llega con muy poca presión cerca de la calle principal. Gracias.,acueducto,normal,,q06,q06-c0
+r0219,El reflector del puente peatonal no enciende y ya lo habíamos reportado. Por favor.,alumbrado,normal,,l10,l10-c2
+r0220,Dejaron escombros tirados en el paradero y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s03,s03-c1
+r0221,"Hola, no llega agua a las casas cerca de la calle principal. Es un peligro para los vecinos.",acueducto,normal,,q02,q02-c4
+r0222,Buenas tardes. Se fundio la lampara que alumbra el paradero y ya lo habiamos reportado.,alumbrado,normal,,l05,l05-c2
+r0223,"Hola, la lampara del puente peatonal permanece encendida todo el dia y ya lo habiamos reportado. Por favor.",alumbrado,normal,,l07,l07-c2
+r0224,"Buen día, la luminaria de la calle principal parpadea toda la noche. Es un peligro para los vecinos. ¿Nos ayudan?",alumbrado,normal,,l02,l02-c4
+r0225,Buenas tardes. Hay un mal olor por los residuos que dejan en la esquina y ya lo habíamos reportado. Por favor.,aseo,normal,,s05,s05-c2
+r0226,Buenas tardes. El camión de la basura no pasó por el puente peatonal. Es un peligro para los vecinos.,aseo,normal,,s01,s01-c4
+r0227,"Hola, hace falta una caneca en la calle principal. Es un peligro para los vecinos.",aseo,normal,,s10,s10-c4
+r0228,Hace falta una caneca en el paradero.,aseo,normal,,s10,s10-c0
+r0229,Se borró la cebra peatonal de la esquina. ¿Cuándo lo arreglan?,vías,normal,,v05,v05-c3
+r0230,Las losas del andén están levantadas en la entrada del barrio y ya lo habíamos reportado.,vías,normal,,v11,v11-c2
+r0231,No llega agua a las casas cerca del parque. Quedamos atentos.,acueducto,normal,,q02,q02-c0
+r0232,Somos vecinos del sector. No hay alumbrado en la cuadra desde la semana pasada y nadie ha venido. ¿Nos ayudan?,alumbrado,normal,,l03,l03-c1
+r0233,Los carros no pueden pasar por los huecos de la esquina y nadie ha venido.,vías,normal,,v08,v08-c1
+r0234,El poste de la cancha lleva varios días apagado y ya lo habíamos reportado.,alumbrado,normal,,l01,l01-c2
+r0235,"Hola, el reductor de velocidad del paradero está dañado. Es un peligro para los vecinos. Quedamos atentos.",vías,normal,,v06,v06-c4
+r0236,Somos vecinos del sector. Cortaron el pasto del paradero y dejaron los residuos ahí y nadie ha venido.,aseo,normal,,s11,s11-c1
+r0237,El semáforo del puente peatonal no funciona y ya lo habíamos reportado.,vías,normal,,v04,v04-c2
+r0238,"Hola, no es por la basura: el parque queda a oscuras y da miedo pasar. Por favor.",alumbrado,negación,,n06,n06-c0
+r0239,Somos vecinos del sector. La lámpara del paradero permanece encendida todo el día. Gracias.,alumbrado,normal,,l07,l07-c0
+r0240,"Buen día, llevamos dos días sin servicio de agua cerca del parque y nadie ha venido. Quedamos atentos.",acueducto,normal,,q10,q10-c1
+r0241,El contenedor de la entrada del barrio está desbordado. Es un peligro para los vecinos.,aseo,normal,,s04,s04-c4
+r0242,La luminaria del puente peatonal parpadea toda la noche y nadie ha venido. Quedamos atentos.,alumbrado,normal,,l02,l02-c1
+r0243,Somos vecinos del sector. Dejaron escombros tirados en la esquina. Es un peligro para los vecinos.,aseo,normal,,s03,s03-c4
+r0244,Buenas tardes. Llevamos dos días sin servicio de agua cerca del parque y ya lo habíamos reportado.,acueducto,normal,,q10,q10-c2
+r0245,Quedaron bolsas rotas y residuos regados en el puente peatonal.,aseo,normal,,s09,s09-c0
+r0246,Buenas tardes. Están botando basura a cualquier hora en la cuadra. Es un peligro para los vecinos.,aseo,normal,,s06,s06-c4
+r0247,Somos vecinos del sector. El contenedor del puente peatonal está desbordado y nadie ha venido. Por favor.,aseo,normal,,s04,s04-c1
+r0248,Se robaron el cable del alumbrado en el puente peatonal y ya lo habíamos reportado.,alumbrado,normal,,l08,l08-c2
+r0249,El agua sale turbia en las casas cerca de la calle principal y nadie ha venido. ¿Nos ayudan?,acueducto,normal,,q03,q03-c1
+r0250,Somos vecinos del sector. Hay una fuga de agua en la entrada del barrio. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q01,q01-c4
+r0251,"Hola, no llega agua a las casas cerca de la esquina. Es un peligro para los vecinos. Gracias.",acueducto,normal,,q02,q02-c4
+r0252,No es un hueco: es un poste apagado en la esquina.,alumbrado,negación,,n03,n03-c0
+r0253,Buenas tardes. El reductor de velocidad de la cancha está dañado. Es un peligro para los vecinos. Gracias.,vías,normal,,v06,v06-c4
+r0254,La luminaria de la esquina parpadea toda la noche. ¿Cuándo lo arreglan?,alumbrado,normal,,l02,l02-c3
+r0255,Las losas del andén están levantadas en el puente peatonal y ya lo habíamos reportado. Quedamos atentos.,vías,normal,,v11,v11-c2
+r0256,"Buenas tardes. No pedimos que arreglen la calle, pedimos que recojan la basura de la cancha.",aseo,negación,,n05,n05-c0
+r0257,"Hola, no es un problema de basura: hay una fuga de agua en la cuadra. Es un peligro para los vecinos.",acueducto,negación,,n01,n01-c4
+r0258,"Hola, no es un hueco: es un poste apagado en el parque. Por favor.",alumbrado,negación,,n03,n03-c0
+r0259,"Hola, repararon el pavimento cerca de la cancha y quedó peor.",vías,normal,,v09,v09-c0
+r0260,quedaron bolsas rotas y residuos regados en la cuadra y nadie ha venido. por favor.,aseo,normal,,s09,s09-c1
+r0261,Hay un mal olor por los residuos que dejan en la cancha. Quedamos atentos.,aseo,normal,,s05,s05-c0
+r0262,Buenas tardes. El contenedor de la entrada del barrio está desbordado y nadie ha venido. Gracias.,aseo,normal,,s04,s04-c1
+r0263,La lámpara del puente peatonal permanece encendida todo el día y nadie ha venido.,alumbrado,normal,,l07,l07-c1
+r0264,Buenas tardes. El semáforo de la cuadra no funciona. Quedamos atentos.,vías,normal,,v04,v04-c0
+r0265,se necesita un resalto en la calle principal porque los carros pasan muy rápido. ¿cuándo lo arreglan? quedamos atentos.,vías,normal,,v12,v12-c3
+r0266,Somos vecinos del sector. Se robaron el cable del alumbrado en el parque y ya lo habíamos reportado. Quedamos atentos.,alumbrado,normal,,l08,l08-c2
+r0267,"Hola, cambiaron el bombillo de la cuadra y volvió a dañarse y ya lo habíamos reportado.",alumbrado,normal,,l11,l11-c2
+r0268,Somos vecinos del sector. Hace falta una caneca en el puente peatonal y ya lo habíamos reportado. Quedamos atentos.,aseo,normal,,s10,s10-c2
+r0269,"Buen día, no pedimos que arreglen la calle, pedimos que recojan la basura de la esquina. ¿Cuándo lo arreglan?",aseo,negación,,n05,n05-c3
+r0270,Somos vecinos del sector. No llega agua a las casas cerca de la esquina. Es un peligro para los vecinos. Por favor.,acueducto,normal,,q02,q02-c4
+r0271,Las losas del andén están levantadas en la entrada del barrio. ¿Cuándo lo arreglan?,vías,normal,,v11,v11-c3
+r0272,El contenedor de la esquina está desbordado y ya lo habíamos reportado.,aseo,normal,,s04,s04-c2
+r0273,Se revento un tubo en la entrada del barrio. Es un peligro para los vecinos. Por favor.,acueducto,normal,,q04,q04-c4
+r0274,no es un hueco: es un poste apagado en el paradero. ¿nos ayudan?,alumbrado,negación,,n03,n03-c0
+r0275,"Hola, el semáforo del puente peatonal no funciona y ya lo habíamos reportado. Por favor.",vías,normal,,v04,v04-c2
+r0276,El agua llega con muy poca presión cerca del parque y nadie ha venido. ¿Nos ayudan?,acueducto,normal,,q06,q06-c1
+r0277,No llega agua a las casas cerca de la cancha. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q02,q02-c4
+r0278,"Buen día, la cuadra queda a oscuras por la noche y ya lo habíamos reportado.",alumbrado,normal,,l04,l04-c2
+r0279,No es un hueco: es un poste apagado en la esquina. Quedamos atentos.,alumbrado,negación,,n03,n03-c0
+r0280,Hay una grieta grande en el pavimento de la calle principal y nadie ha venido. Gracias.,vías,normal,,v10,v10-c1
+r0281,"Buen dia, llevamos dos dias sin servicio de agua cerca de la cuadra. Es un peligro para los vecinos. Quedamos atentos.",acueducto,normal,,q10,q10-c4
+r0282,Buenas tardes. Los carros no pueden pasar por los huecos de la esquina. Es un peligro para los vecinos. Quedamos atentos.,vías,normal,,v08,v08-c4
+r0283,"Buen día, hay un hueco enorme en el paradero. ¿Cuándo lo arreglan? Por favor.",vías,normal,,v01,v01-c3
+r0284,"Hola, hay un poste inclinado con los cables sueltos en la calle principal. ¿Cuándo lo arreglan?",alumbrado,normal,,l06,l06-c3
+r0285,"Buen día, nadie ha barrido el puente peatonal en todo el mes. ¿Cuándo lo arreglan? Gracias.",aseo,normal,,s07,s07-c3
+r0286,Somos vecinos del sector. Las aguas negras se están devolviendo en la cancha. ¿Cuándo lo arreglan?,acueducto,normal,,q08,q08-c3
+r0287,Repararon el pavimento cerca de la calle principal y quedó peor. Es un peligro para los vecinos.,vías,normal,,v09,v09-c4
+r0288,La luminaria de la entrada del barrio parpadea toda la noche y ya lo habíamos reportado. ¿Nos ayudan?,alumbrado,normal,,l02,l02-c2
+r0289,Llevamos dos días sin servicio de agua cerca de la calle principal y nadie ha venido. ¿Nos ayudan?,acueducto,normal,,q10,q10-c1
+r0290,Hay un poste inclinado con los cables sueltos en la calle principal. ¿Cuándo lo arreglan? Por favor.,alumbrado,normal,,l06,l06-c3
+r0291,"Buen día, no tenemos problema con el agua; el problema son los escombros en la calle principal. Gracias.",aseo,negación,,n04,n04-c0
+r0292,No llega agua a las casas cerca de la calle principal y nadie ha venido.,acueducto,normal,,q02,q02-c1
+r0293,Somos vecinos del sector. Se borro la cebra peatonal de la cuadra. Por favor.,vías,normal,,v05,v05-c0
+r0294,Hay un hidrante botando agua en la cancha.,acueducto,normal,,q07,q07-c0
+r0295,somos vecinos del sector. los carros no pueden pasar por los huecos del parque. es un peligro para los vecinos.,vías,normal,,v08,v08-c4
+r0296,"Hola, la alcantarilla del paradero esta rebosada. Quedamos atentos.",acueducto,normal,,q05,q05-c0
+r0297,"Buen día, un árbol caído tumbó los cables y tapó la calle en la entrada del barrio. Es un peligro para los vecinos. Gracias.",alumbrado,ambiguo,vías,x02,x02-c4
+r0298,Buenas tardes. Hay una grieta grande en el pavimento de la cancha.,vías,normal,,v10,v10-c0
+r0299,"No falta alumbrado, lo que hay es un hueco enorme en la calle principal. Es un peligro para los vecinos. Quedamos atentos.",vías,negación,,n02,n02-c4
+r0300,Somos vecinos del sector. El camión de la basura no pasó por la entrada del barrio.,aseo,normal,,s01,s01-c0
+r0301,No hay alumbrado en la entrada del barrio desde la semana pasada y nadie ha venido.,alumbrado,normal,,l03,l03-c1
+r0302,buenas tardes. el camión de la basura no pasó por la entrada del barrio.,aseo,normal,,s01,s01-c0
+r0303,"Hola, hay una fuga de agua en el parque. ¿Cuándo lo arreglan? ¿Nos ayudan?",acueducto,normal,,q01,q01-c3
+r0304,"Hola, hay un hueco enorme en la esquina. ¿Cuándo lo arreglan?",vías,normal,,v01,v01-c3
+r0305,"No falta alumbrado, lo que hay es un hueco enorme en la cancha y nadie ha venido. Quedamos atentos.",vías,negación,,n02,n02-c1
+r0306,"Buen día, se borró la cebra peatonal del puente peatonal. ¿Cuándo lo arreglan? Por favor.",vías,normal,,v05,v05-c3
+r0307,El semáforo del puente peatonal no funciona. Gracias.,vías,normal,,v04,v04-c0
+r0308,el semáforo del parque no funciona. es un peligro para los vecinos.,vías,normal,,v04,v04-c4
+r0309,"Buen día, hay un hidrante botando agua en la calle principal y ya lo habíamos reportado.",acueducto,normal,,q07,q07-c2
+r0310,"Buen día, se hundió el pavimento en el puente peatonal y ya lo habíamos reportado.",vías,normal,,v03,v03-c2
+r0311,"Buen día, cambiaron el bombillo del paradero y volvió a dañarse y ya lo habíamos reportado. ¿Nos ayudan?",alumbrado,normal,,l11,l11-c2
+r0312,Hay un mal olor por los residuos que dejan en el paradero y ya lo habiamos reportado. ¿Nos ayudan?,aseo,normal,,s05,s05-c2
+r0313,Buenas tardes. Hay una grieta grande en el pavimento del parque y ya lo habíamos reportado.,vías,normal,,v10,v10-c2
+r0314,"Buen día, el medidor de agua quedó goteando en el puente peatonal. Es un peligro para los vecinos.",acueducto,normal,,q11,q11-c4
+r0315,Hay un hueco enorme en la cancha. Es un peligro para los vecinos.,vías,normal,,v01,v01-c4
+r0316,Buenas tardes. Hay un hidrante botando agua en el puente peatonal. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q07,q07-c4
+r0317,Hay un hidrante botando agua en la esquina. ¿Cuándo lo arreglan? Gracias.,acueducto,normal,,q07,q07-c3
+r0318,"Hola, hay ratas por la basura acumulada cerca del parque y ya lo habíamos reportado.",aseo,normal,,s12,s12-c2
+r0319,Instalaron un poste nuevo en la entrada del barrio pero nunca lo conectaron y ya lo habíamos reportado. Gracias.,alumbrado,normal,,l09,l09-c2
+r0320,Buenas tardes. Hay ratas por la basura acumulada cerca de la esquina y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s12,s12-c1
+r0321,"hola, hace falta una caneca en la calle principal y ya lo habíamos reportado. quedamos atentos.",aseo,normal,,s10,s10-c2
+r0322,Se inunda el paradero cada vez que llueve porque el sumidero está tapado y nadie ha venido.,acueducto,normal,,q12,q12-c1
+r0323,"Hola, el medidor de agua quedó goteando en el paradero.",acueducto,normal,,q11,q11-c0
+r0324,"Buen día, no es un hueco: es un poste apagado en el paradero. Es un peligro para los vecinos. Por favor.",alumbrado,negación,,n03,n03-c4
+r0325,"Hola, la lámpara del parque permanece encendida todo el día y nadie ha venido. Quedamos atentos.",alumbrado,normal,,l07,l07-c1
+r0326,La lámpara de la cancha permanece encendida todo el día y ya lo habíamos reportado.,alumbrado,normal,,l07,l07-c2
+r0327,Se hundió el pavimento en la esquina. Gracias.,vías,normal,,v03,v03-c0
+r0328,"Buen día, el reflector del parque no enciende. Quedamos atentos.",alumbrado,normal,,l10,l10-c0
+r0329,No hay alumbrado en el paradero desde la semana pasada.,alumbrado,normal,,l03,l03-c0
+r0330,"Buen día, se hundió el pavimento en el paradero. Es un peligro para los vecinos.",vías,normal,,v03,v03-c4
+r0331,Somos vecinos del sector. Se fundió la lámpara que alumbra la cancha y nadie ha venido.,alumbrado,normal,,l05,l05-c1
+r0332,"Hola, las losas del andén están levantadas en la calle principal. Gracias.",vías,normal,,v11,v11-c0
+r0333,Somos vecinos del sector. Los carros no pueden pasar por los huecos de la esquina. Es un peligro para los vecinos.,vías,normal,,v08,v08-c4
+r0334,"Buen día, el agua sale turbia en las casas cerca de la entrada del barrio. ¿Nos ayudan?",acueducto,normal,,q03,q03-c0
+r0335,Somos vecinos del sector. Instalaron un poste nuevo en la calle principal pero nunca lo conectaron. Es un peligro para los vecinos. ¿Nos ayudan?,alumbrado,normal,,l09,l09-c4
+r0336,Dejaron un colchón y muebles viejos en el paradero y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s08,s08-c1
+r0337,Hace falta una caneca en el parque.,aseo,normal,,s10,s10-c0
+r0338,"Hola, el puente peatonal queda a oscuras por la noche y ya lo habíamos reportado. Por favor.",alumbrado,normal,,l04,l04-c2
+r0339,Se inunda el puente peatonal cada vez que llueve porque el sumidero está tapado. Quedamos atentos.,acueducto,normal,,q12,q12-c0
+r0340,Dejaron escombros tirados en la calle principal. Es un peligro para los vecinos. ¿Nos ayudan?,aseo,normal,,s03,s03-c4
+r0341,"Hola, se necesita un resalto en la cuadra porque los carros pasan muy rápido y ya lo habíamos reportado. Quedamos atentos.",vías,normal,,v12,v12-c2
+r0342,Buenas tardes. Están botando basura a cualquier hora en la entrada del barrio. Es un peligro para los vecinos. ¿Nos ayudan?,aseo,normal,,s06,s06-c4
+r0343,"Hola, la alcantarilla de la cuadra está rebosada y nadie ha venido. ¿Nos ayudan?",acueducto,normal,,q05,q05-c1
+r0344,"Buen día, están botando basura a cualquier hora en el paradero. Es un peligro para los vecinos. Por favor.",aseo,normal,,s06,s06-c4
+r0345,"Hola, el medidor de agua quedó goteando en la calle principal.",acueducto,normal,,q11,q11-c0
+r0346,"Hola, se inunda la entrada del barrio cada vez que llueve porque el sumidero está tapado y ya lo habíamos reportado.",acueducto,normal,,q12,q12-c2
+r0347,"Hola, hay ratas por la basura acumulada cerca del parque. ¿Cuándo lo arreglan? Gracias.",aseo,normal,,s12,s12-c3
+r0348,Hace falta una caneca en la esquina. ¿Cuándo lo arreglan?,aseo,normal,,s10,s10-c3
+r0349,"hola, dejaron escombros tirados en el paradero y ya lo habíamos reportado. quedamos atentos.",aseo,normal,,s03,s03-c2
+r0350,"Hola, la calle principal queda a oscuras por la noche y nadie ha venido.",alumbrado,normal,,l04,l04-c1
+r0351,"Buen día, el semáforo de la cancha no funciona. ¿Cuándo lo arreglan? ¿Nos ayudan?",vías,normal,,v04,v04-c3
+r0352,"Somos vecinos del sector. No falta alumbrado, lo que hay es un hueco enorme en el puente peatonal. ¿Cuando lo arreglan? ¿Nos ayudan?",vías,negación,,n02,n02-c3
+r0353,Somos vecinos del sector. Hay un hidrante botando agua en la cuadra. ¿Cuándo lo arreglan? Quedamos atentos.,acueducto,normal,,q07,q07-c3
+r0354,Buenas tardes. El agua sale turbia en las casas cerca de la esquina. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q03,q03-c4
+r0355,Somos vecinos del sector. Un árbol caído tumbó los cables y tapó la calle en la calle principal. Quedamos atentos.,alumbrado,ambiguo,vías,x02,x02-c0
+r0356,Las aguas negras se están devolviendo en la calle principal. ¿Cuándo lo arreglan?,acueducto,normal,,q08,q08-c3
+r0357,"Hola, no hay alumbrado en la cancha desde la semana pasada y ya lo habíamos reportado.",alumbrado,normal,,l03,l03-c2
+r0358,Se borró la cebra peatonal de la entrada del barrio. ¿Cuándo lo arreglan?,vías,normal,,v05,v05-c3
+r0359,"No pedimos que arreglen la calle, pedimos que recojan la basura del puente peatonal. Por favor.",aseo,negación,,n05,n05-c0
+r0360,"Hola, hace falta una caneca en la entrada del barrio. ¿Cuándo lo arreglan? ¿Nos ayudan?",aseo,normal,,s10,s10-c3
+r0361,La luminaria de la cuadra parpadea toda la noche y ya lo habíamos reportado.,alumbrado,normal,,l02,l02-c2
+r0362,Somos vecinos del sector. No es un problema de basura: hay una fuga de agua en la cancha y nadie ha venido. Gracias.,acueducto,negación,,n01,n01-c1
+r0363,Están botando basura a cualquier hora en la calle principal. ¿Cuándo lo arreglan? Por favor.,aseo,normal,,s06,s06-c3
+r0364,"Buen día, el semáforo de la cuadra no funciona y ya lo habíamos reportado. Gracias.",vías,normal,,v04,v04-c2
+r0365,Somos vecinos del sector. Cambiaron el bombillo de la cancha y volvió a dañarse y nadie ha venido. Quedamos atentos.,alumbrado,normal,,l11,l11-c1
+r0366,"Buenas tardes. No falta alumbrado, lo que hay es un hueco enorme en el paradero y ya lo habíamos reportado. Por favor.",vías,negación,,n02,n02-c2
+r0367,"Buen día, repararon el pavimento cerca de la esquina y quedó peor. ¿Nos ayudan?",vías,normal,,v09,v09-c0
+r0368,"Hola, no llega agua a las casas cerca de la calle principal y ya lo habíamos reportado. Por favor.",acueducto,normal,,q02,q02-c2
+r0369,"Hola, se robaron el cable del alumbrado en el parque. ¿Cuándo lo arreglan? ¿Nos ayudan?",alumbrado,normal,,l08,l08-c3
+r0370,El poste del parque lleva varios días apagado. Es un peligro para los vecinos.,alumbrado,normal,,l01,l01-c4
+r0371,"Buen día, se robaron el cable del alumbrado en la cancha. ¿Cuándo lo arreglan? Por favor.",alumbrado,normal,,l08,l08-c3
+r0372,"Buen dia, dejaron escombros tirados en la cancha. ¿Cuando lo arreglan? Por favor.",aseo,normal,,s03,s03-c3
+r0373,"Buen día, el puente peatonal queda a oscuras por la noche y ya lo habíamos reportado.",alumbrado,normal,,l04,l04-c2
+r0374,Se robaron el cable del alumbrado en el puente peatonal. Gracias.,alumbrado,normal,,l08,l08-c0
+r0375,Nadie ha barrido el paradero en todo el mes. Es un peligro para los vecinos. Por favor.,aseo,normal,,s07,s07-c4
+r0376,instalaron un poste nuevo en la cuadra pero nunca lo conectaron. ¿nos ayudan?,alumbrado,normal,,l09,l09-c0
+r0377,"Hola, las losas del andén están levantadas en la calle principal. Quedamos atentos.",vías,normal,,v11,v11-c0
+r0378,Dejaron un colchón y muebles viejos en la cuadra y ya lo habíamos reportado. Quedamos atentos.,aseo,normal,,s08,s08-c2
+r0379,Somos vecinos del sector. Las losas del andén están levantadas en el parque. ¿Cuándo lo arreglan? Quedamos atentos.,vías,normal,,v11,v11-c3
+r0380,Hay una fuga de agua en la cuadra. Es un peligro para los vecinos.,acueducto,normal,,q01,q01-c4
+r0381,"Hola, el contenedor del puente peatonal está desbordado y ya lo habíamos reportado. Gracias.",aseo,normal,,s04,s04-c2
+r0382,Somos vecinos del sector. No hay alumbrado en la calle principal desde la semana pasada. Es un peligro para los vecinos. Quedamos atentos.,alumbrado,normal,,l03,l03-c4
+r0383,"hola, hay bolsas de basura acumuladas en el paradero. es un peligro para los vecinos.",aseo,normal,,s02,s02-c4
+r0384,Llevamos dos días sin servicio de agua cerca del paradero.,acueducto,normal,,q10,q10-c0
+r0385,Somos vecinos del sector. Los carros no pueden pasar por los huecos del parque y ya lo habíamos reportado.,vías,normal,,v08,v08-c2
+r0386,Se revento un tubo en la cancha. Quedamos atentos.,acueducto,normal,,q04,q04-c0
+r0387,hay un mal olor por los residuos que dejan en la cuadra y ya lo habíamos reportado.,aseo,normal,,s05,s05-c2
+r0388,Somos vecinos del sector. El medidor de agua quedo goteando en el paradero.,acueducto,normal,,q11,q11-c0
+r0389,El camión de la basura no pasó por la esquina. Por favor.,aseo,normal,,s01,s01-c0
+r0390,El reductor de velocidad de la calle principal está dañado. Es un peligro para los vecinos. Por favor.,vías,normal,,v06,v06-c4
+r0391,Somos vecinos del sector. Cortaron el pasto de la entrada del barrio y dejaron los residuos ahí y ya lo habíamos reportado.,aseo,normal,,s11,s11-c2
+r0392,"No falta alumbrado, lo que hay es un hueco enorme en la esquina. Es un peligro para los vecinos. Gracias.",vías,negación,,n02,n02-c4
+r0393,"Buen día, el reductor de velocidad del puente peatonal está dañado. ¿Nos ayudan?",vías,normal,,v06,v06-c0
+r0394,"Buen día, falta la tapa de una alcantarilla en la cuadra y ya lo habíamos reportado. ¿Nos ayudan?",vías,ambiguo,acueducto,x01,x01-c2
+r0395,Cambiaron el bombillo de la calle principal y volvió a dañarse. Es un peligro para los vecinos. ¿Nos ayudan?,alumbrado,normal,,l11,l11-c4
+r0396,"Buen día, el agua sale con mal olor en las casas cerca del paradero. Es un peligro para los vecinos. Gracias.",acueducto,normal,,q09,q09-c4
+r0397,No hay alumbrado en la esquina desde la semana pasada y ya lo habíamos reportado. ¿Nos ayudan?,alumbrado,normal,,l03,l03-c2
+r0398,"Hola, quedaron bolsas rotas y residuos regados en el parque y ya lo habíamos reportado. ¿Nos ayudan?",aseo,normal,,s09,s09-c2
+r0399,"Hola, se reventó un tubo en el puente peatonal y ya lo habíamos reportado. Por favor.",acueducto,normal,,q04,q04-c2
+r0400,Somos vecinos del sector. Las aguas negras se están devolviendo en el puente peatonal.,acueducto,normal,,q08,q08-c0
+r0401,"Hola, se inunda el paradero cada vez que llueve porque el sumidero esta tapado. Es un peligro para los vecinos. Gracias.",acueducto,normal,,q12,q12-c4
+r0402,"hola, hay tres postes seguidos apagados cerca del puente peatonal. ¿nos ayudan?",alumbrado,normal,,l12,l12-c0
+r0403,Somos vecinos del sector. Están botando basura a cualquier hora en la calle principal. Quedamos atentos.,aseo,normal,,s06,s06-c0
+r0404,"Buen dia, hay un poste inclinado con los cables sueltos en el paradero. Es un peligro para los vecinos. Gracias.",alumbrado,normal,,l06,l06-c4
+r0405,Quedaron bolsas rotas y residuos regados en la calle principal. ¿Cuándo lo arreglan? Gracias.,aseo,normal,,s09,s09-c3
+r0406,Somos vecinos del sector. No es un problema de basura: hay una fuga de agua en la esquina y ya lo habíamos reportado.,acueducto,negación,,n01,n01-c2
+r0407,"Buen día, hay una grieta grande en el pavimento del parque. Gracias.",vías,normal,,v10,v10-c0
+r0408,Hace falta una caneca en la cancha. ¿Cuándo lo arreglan?,aseo,normal,,s10,s10-c3
+r0409,Buenas tardes. Llevamos dos dias sin servicio de agua cerca de la entrada del barrio y nadie ha venido. Por favor.,acueducto,normal,,q10,q10-c1
+r0410,Buenas tardes. Quedaron bolsas rotas y residuos regados en el parque. Gracias.,aseo,normal,,s09,s09-c0
+r0411,"Buen día, hay un hueco enorme en la calle principal y ya lo habíamos reportado. Gracias.",vías,normal,,v01,v01-c2
+r0412,"Buen día, hay un poste inclinado con los cables sueltos en el paradero. Es un peligro para los vecinos. ¿Nos ayudan?",alumbrado,normal,,l06,l06-c4
+r0413,somos vecinos del sector. no hay alumbrado en el puente peatonal desde la semana pasada. ¿cuándo lo arreglan? quedamos atentos.,alumbrado,normal,,l03,l03-c3
+r0414,Hay una fuga de agua en el parque. ¿Nos ayudan?,acueducto,normal,,q01,q01-c0
+r0415,Se inunda la cuadra cada vez que llueve porque el sumidero está tapado y nadie ha venido. Gracias.,acueducto,normal,,q12,q12-c1
+r0416,Buenas tardes. Hay una grieta grande en el pavimento de la cuadra. ¿Nos ayudan?,vías,normal,,v10,v10-c0
+r0417,"Hola, el agua llega con muy poca presion cerca de la cuadra y nadie ha venido. Gracias.",acueducto,normal,,q06,q06-c1
+r0418,No hay alumbrado en la cuadra desde la semana pasada. ¿Cuándo lo arreglan?,alumbrado,normal,,l03,l03-c3
+r0419,"Buen día, el camión de la basura no pasó por el puente peatonal y nadie ha venido. Gracias.",aseo,normal,,s01,s01-c1
+r0420,Somos vecinos del sector. Dejaron escombros tirados en la calle principal. ¿Cuándo lo arreglan?,aseo,normal,,s03,s03-c3
+r0421,Somos vecinos del sector. Hay ratas por la basura acumulada cerca del paradero. ¿Cuando lo arreglan?,aseo,normal,,s12,s12-c3
+r0422,Se reventó un tubo en la entrada del barrio y nadie ha venido. Gracias.,acueducto,normal,,q04,q04-c1
+r0423,"Buen día, se robaron el cable del alumbrado en la cuadra. Es un peligro para los vecinos. ¿Nos ayudan?",alumbrado,normal,,l08,l08-c4
+r0424,El parque queda a oscuras por la noche.,alumbrado,normal,,l04,l04-c0
+r0425,"Hola, hay ratas por la basura acumulada cerca de la cuadra y nadie ha venido.",aseo,normal,,s12,s12-c1
+r0426,El contenedor del puente peatonal está desbordado. ¿Nos ayudan?,aseo,normal,,s04,s04-c0
+r0427,Somos vecinos del sector. El reflector de la cuadra no enciende. Quedamos atentos.,alumbrado,normal,,l10,l10-c0
+r0428,hay una grieta grande en el pavimento de la cuadra. por favor.,vías,normal,,v10,v10-c0
+r0429,El medidor de agua quedó goteando en la esquina. ¿Cuándo lo arreglan? Quedamos atentos.,acueducto,normal,,q11,q11-c3
+r0430,somos vecinos del sector. las aguas negras se están devolviendo en la cancha. es un peligro para los vecinos.,acueducto,normal,,q08,q08-c4
+r0431,Somos vecinos del sector. Las aguas negras se están devolviendo en la cuadra.,acueducto,normal,,q08,q08-c0
+r0432,"Hola, el medidor de agua quedó goteando en la cuadra y nadie ha venido. ¿Nos ayudan?",acueducto,normal,,q11,q11-c1
+r0433,"Hola, el reductor de velocidad de la cancha está dañado. Es un peligro para los vecinos. Por favor.",vías,normal,,v06,v06-c4
+r0434,Repararon el pavimento cerca de la entrada del barrio y quedó peor.,vías,normal,,v09,v09-c0
+r0435,Somos vecinos del sector. Un árbol caído tumbó los cables y tapó la calle en el paradero y nadie ha venido. Quedamos atentos.,alumbrado,ambiguo,vías,x02,x02-c1
+r0436,"Hola, el reflector de la calle principal no enciende. ¿Cuando lo arreglan? ¿Nos ayudan?",alumbrado,normal,,l10,l10-c3
+r0437,No tenemos problema con el agua; el problema son los escombros en la cancha y nadie ha venido.,aseo,negación,,n04,n04-c1
+r0438,"Buen día, el puente peatonal queda a oscuras por la noche. Es un peligro para los vecinos.",alumbrado,normal,,l04,l04-c4
+r0439,"Buen día, hay bolsas de basura acumuladas en el paradero. Gracias.",aseo,normal,,s02,s02-c0
+r0440,Buenas tardes. La lámpara del puente peatonal permanece encendida todo el día. Es un peligro para los vecinos.,alumbrado,normal,,l07,l07-c4
+r0441,"Buen día, no pedimos que arreglen la calle, pedimos que recojan la basura de la esquina. ¿Cuándo lo arreglan? ¿Nos ayudan?",aseo,negación,,n05,n05-c3
+r0442,Somos vecinos del sector. El reductor de velocidad de la calle principal está dañado. Por favor.,vías,normal,,v06,v06-c0
+r0443,Somos vecinos del sector. Hay un mal olor por los residuos que dejan en la cuadra y nadie ha venido.,aseo,normal,,s05,s05-c1
+r0444,"Hola, no hay alumbrado en el paradero desde la semana pasada y nadie ha venido. Por favor.",alumbrado,normal,,l03,l03-c1
+r0445,Nadie ha barrido la entrada del barrio en todo el mes y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s07,s07-c1
+r0446,Hace falta una caneca en el puente peatonal. ¿Cuándo lo arreglan? Gracias.,aseo,normal,,s10,s10-c3
+r0447,Las losas del andén están levantadas en el paradero. ¿Cuándo lo arreglan? Gracias.,vías,normal,,v11,v11-c3
+r0448,Somos vecinos del sector. Llevamos dos días sin servicio de agua cerca de la cancha. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q10,q10-c4
+r0449,"Hola, se reventó un tubo en la cancha y ya lo habíamos reportado. Quedamos atentos.",acueducto,normal,,q04,q04-c2
+r0450,"Hola, no es por la basura: el paradero queda a oscuras y da miedo pasar y ya lo habíamos reportado. Quedamos atentos.",alumbrado,negación,,n06,n06-c2
+r0451,Somos vecinos del sector. Hace falta una caneca en el puente peatonal. Es un peligro para los vecinos. Quedamos atentos.,aseo,normal,,s10,s10-c4
+r0452,Buenas tardes. Se hundió el pavimento en el puente peatonal. Es un peligro para los vecinos. Gracias.,vías,normal,,v03,v03-c4
+r0453,"Hola, hay un hidrante botando agua en la calle principal y nadie ha venido. ¿Nos ayudan?",acueducto,normal,,q07,q07-c1
+r0454,"Hola, el camión de la basura no pasó por el parque y nadie ha venido. ¿Nos ayudan?",aseo,normal,,s01,s01-c1
+r0455,Somos vecinos del sector. El poste del parque lleva varios dias apagado. Gracias.,alumbrado,normal,,l01,l01-c0
+r0456,"Buen día, el camión de la basura no pasó por el paradero y nadie ha venido. Por favor.",aseo,normal,,s01,s01-c1
+r0457,Hay una grieta grande en el pavimento del parque y nadie ha venido. Quedamos atentos.,vías,normal,,v10,v10-c1
+r0458,"Buen día, el reductor de velocidad del puente peatonal está dañado. ¿Cuándo lo arreglan? ¿Nos ayudan?",vías,normal,,v06,v06-c3
+r0459,El contenedor de la calle principal está desbordado y nadie ha venido.,aseo,normal,,s04,s04-c1
+r0460,"Buen día, hay bolsas de basura acumuladas en la calle principal. ¿Cuándo lo arreglan? Por favor.",aseo,normal,,s02,s02-c3
+r0461,Hay un poste inclinado con los cables sueltos en la cancha y ya lo habíamos reportado. Por favor.,alumbrado,normal,,l06,l06-c2
+r0462,estan botando basura a cualquier hora en la cuadra y nadie ha venido. por favor.,aseo,normal,,s06,s06-c1
+r0463,Somos vecinos del sector. Hay un mal olor por los residuos que dejan en la cuadra. Es un peligro para los vecinos.,aseo,normal,,s05,s05-c4
+r0464,Buenas tardes. Hace falta una caneca en la entrada del barrio. ¿Cuándo lo arreglan? Quedamos atentos.,aseo,normal,,s10,s10-c3
+r0465,No hay alumbrado en el paradero desde la semana pasada y nadie ha venido. Gracias.,alumbrado,normal,,l03,l03-c1
+r0466,Somos vecinos del sector. Hace falta una caneca en la cuadra y ya lo habíamos reportado.,aseo,normal,,s10,s10-c2
+r0467,Las aguas negras se están devolviendo en la esquina y nadie ha venido. ¿Nos ayudan?,acueducto,normal,,q08,q08-c1
+r0468,"Hola, hace falta una caneca en la calle principal y nadie ha venido.",aseo,normal,,s10,s10-c1
+r0469,somos vecinos del sector. el andén del parque está destruido. quedamos atentos.,vías,normal,,v02,v02-c0
+r0470,Buenas tardes. Se borró la cebra peatonal de la cancha. ¿Cuándo lo arreglan?,vías,normal,,v05,v05-c3
+r0471,La señal de pare de la entrada del barrio se cayó. ¿Cuándo lo arreglan? ¿Nos ayudan?,vías,normal,,v07,v07-c3
+r0472,Buenas tardes. Hay una grieta grande en el pavimento de la esquina y nadie ha venido.,vías,normal,,v10,v10-c1
+r0473,"No falta alumbrado, lo que hay es un hueco enorme en la entrada del barrio. Es un peligro para los vecinos. Gracias.",vías,negación,,n02,n02-c4
+r0474,Se fundió la lámpara que alumbra el paradero y nadie ha venido.,alumbrado,normal,,l05,l05-c1
+r0475,"Buen día, llevamos dos días sin servicio de agua cerca de la esquina.",acueducto,normal,,q10,q10-c0
+r0476,El contenedor de la cancha está desbordado y nadie ha venido.,aseo,normal,,s04,s04-c1
+r0477,Somos vecinos del sector. Hay una grieta grande en el pavimento del paradero y ya lo habíamos reportado. ¿Nos ayudan?,vías,normal,,v10,v10-c2
+r0478,La luminaria de la esquina parpadea toda la noche y nadie ha venido. ¿Nos ayudan?,alumbrado,normal,,l02,l02-c1
+r0479,No hay alumbrado en la cancha desde la semana pasada. Es un peligro para los vecinos. Quedamos atentos.,alumbrado,normal,,l03,l03-c4
+r0480,Nadie ha barrido la entrada del barrio en todo el mes y nadie ha venido.,aseo,normal,,s07,s07-c1
+r0481,La cuadra queda a oscuras por la noche. Es un peligro para los vecinos. Por favor.,alumbrado,normal,,l04,l04-c4
+r0482,Buenas tardes. El camión de la basura no pasó por el paradero. ¿Cuándo lo arreglan?,aseo,normal,,s01,s01-c3
+r0483,Somos vecinos del sector. No es un problema de basura: hay una fuga de agua en el puente peatonal. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,negación,,n01,n01-c4
+r0484,"Buen dia, dejaron un colchon y muebles viejos en la entrada del barrio. Es un peligro para los vecinos. Por favor.",aseo,normal,,s08,s08-c4
+r0485,La senal de pare de la cuadra se cayo. ¿Cuando lo arreglan?,vías,normal,,v07,v07-c3
+r0486,"Buen día, no es un problema de basura: hay una fuga de agua en la entrada del barrio y nadie ha venido. Por favor.",acueducto,negación,,n01,n01-c1
+r0487,"buen día, las losas del andén están levantadas en el puente peatonal y ya lo habíamos reportado.",vías,normal,,v11,v11-c2
+r0488,Hay una grieta grande en el pavimento del parque. ¿Cuándo lo arreglan?,vías,normal,,v10,v10-c3
+r0489,Buenas tardes. Están botando basura a cualquier hora en la esquina. ¿Cuándo lo arreglan?,aseo,normal,,s06,s06-c3
+r0490,Buenas tardes. La lámpara de la esquina permanece encendida todo el día.,alumbrado,normal,,l07,l07-c0
+r0491,Buenas tardes. Se necesita un resalto en el puente peatonal porque los carros pasan muy rápido. ¿Cuándo lo arreglan? Gracias.,vías,normal,,v12,v12-c3
+r0492,Somos vecinos del sector. La luminaria del parque parpadea toda la noche y nadie ha venido. Por favor.,alumbrado,normal,,l02,l02-c1
+r0493,"Buen dia, el anden de la esquina esta destruido y nadie ha venido. Quedamos atentos.",vías,normal,,v02,v02-c1
+r0494,Buenas tardes. El paradero queda a oscuras por la noche. ¿Nos ayudan?,alumbrado,normal,,l04,l04-c0
+r0495,Nadie ha barrido el paradero en todo el mes y ya lo habíamos reportado. ¿Nos ayudan?,aseo,normal,,s07,s07-c2
+r0496,"Buen día, están botando basura a cualquier hora en la calle principal. Gracias.",aseo,normal,,s06,s06-c0
+r0497,"Buen dia, la calle principal queda a oscuras por la noche. ¿Cuando lo arreglan? Por favor.",alumbrado,normal,,l04,l04-c3
+r0498,Somos vecinos del sector. Se inunda la esquina cada vez que llueve porque el sumidero está tapado y nadie ha venido. ¿Nos ayudan?,acueducto,normal,,q12,q12-c1
+r0499,el agua sale con mal olor en las casas cerca del parque.,acueducto,normal,,q09,q09-c0
+r0500,"buen día, no hay alumbrado en el parque desde la semana pasada. quedamos atentos.",alumbrado,normal,,l03,l03-c0
+r0501,Los carros no pueden pasar por los huecos de la calle principal. Es un peligro para los vecinos. Por favor.,vías,normal,,v08,v08-c4
+r0502,"Hola, hay un hueco enorme en la calle principal. Es un peligro para los vecinos.",vías,normal,,v01,v01-c4
+r0503,"Hola, hay ratas por la basura acumulada cerca de la cancha. Es un peligro para los vecinos.",aseo,normal,,s12,s12-c4
+r0504,Somos vecinos del sector. El agua sale con mal olor en las casas cerca del paradero. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q09,q09-c4
+r0505,"Somos vecinos del sector. No pedimos que arreglen la calle, pedimos que recojan la basura de la entrada del barrio y nadie ha venido.",aseo,negación,,n05,n05-c1
+r0506,Somos vecinos del sector. La alcantarilla de la cancha está rebosada. ¿Cuándo lo arreglan? ¿Nos ayudan?,acueducto,normal,,q05,q05-c3
+r0507,El reductor de velocidad del puente peatonal está dañado y nadie ha venido. ¿Nos ayudan?,vías,normal,,v06,v06-c1
+r0508,El agua llega con muy poca presión cerca del puente peatonal y nadie ha venido.,acueducto,normal,,q06,q06-c1
+r0509,Quedaron bolsas rotas y residuos regados en la entrada del barrio. Es un peligro para los vecinos. Por favor.,aseo,normal,,s09,s09-c4
+r0510,Somos vecinos del sector. Se borró la cebra peatonal del puente peatonal y nadie ha venido. Por favor.,vías,normal,,v05,v05-c1
+r0511,"Buen día, cambiaron el bombillo del paradero y volvió a dañarse. ¿Cuándo lo arreglan? ¿Nos ayudan?",alumbrado,normal,,l11,l11-c3
+r0512,Somos vecinos del sector. Están botando basura a cualquier hora en el parque. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,normal,,s06,s06-c3
+r0513,Somos vecinos del sector. Llevamos dos días sin servicio de agua cerca de la cancha. Por favor.,acueducto,normal,,q10,q10-c0
+r0514,Hay un hueco enorme en la cuadra y nadie ha venido.,vías,normal,,v01,v01-c1
+r0515,Hay un hueco enorme en la esquina. ¿Cuándo lo arreglan? ¿Nos ayudan?,vías,normal,,v01,v01-c3
+r0516,Buenas tardes. No llega agua a las casas cerca de la cancha. ¿Cuándo lo arreglan? Gracias.,acueducto,normal,,q02,q02-c3
+r0517,"Hola, la señal de pare de la cancha se cayó. ¿Cuándo lo arreglan?",vías,normal,,v07,v07-c3
+r0518,"buen día, el medidor de agua quedó goteando en el puente peatonal. es un peligro para los vecinos. ¿nos ayudan?",acueducto,normal,,q11,q11-c4
+r0519,"Buen día, las aguas negras se están devolviendo en la calle principal. Es un peligro para los vecinos. Por favor.",acueducto,normal,,q08,q08-c4
+r0520,"Buen día, el contenedor de la esquina está desbordado. ¿Cuándo lo arreglan?",aseo,normal,,s04,s04-c3
+r0521,Hay una fuga de agua en la cancha y nadie ha venido.,acueducto,normal,,q01,q01-c1
+r0522,Somos vecinos del sector. Cortaron el pasto de la calle principal y dejaron los residuos ahí y nadie ha venido.,aseo,normal,,s11,s11-c1
+r0523,Buenas tardes. Se robaron el cable del alumbrado en el parque y ya lo habíamos reportado.,alumbrado,normal,,l08,l08-c2
+r0524,Somos vecinos del sector. No es un problema de basura: hay una fuga de agua en la calle principal y nadie ha venido.,acueducto,negación,,n01,n01-c1
+r0525,Somos vecinos del sector. El poste del paradero lleva varios días apagado. ¿Nos ayudan?,alumbrado,normal,,l01,l01-c0
+r0526,Hay ratas por la basura acumulada cerca de la entrada del barrio. ¿Cuándo lo arreglan?,aseo,normal,,s12,s12-c3
+r0527,Somos vecinos del sector. No es por la basura: el parque queda a oscuras y da miedo pasar. ¿Cuándo lo arreglan? Quedamos atentos.,alumbrado,negación,,n06,n06-c3
+r0528,Se borró la cebra peatonal del puente peatonal. Gracias.,vías,normal,,v05,v05-c0
+r0529,El semáforo del paradero no funciona. ¿Cuándo lo arreglan?,vías,normal,,v04,v04-c3
+r0530,El semáforo de la calle principal no funciona. ¿Cuándo lo arreglan? Por favor.,vías,normal,,v04,v04-c3
+r0531,"Hola, hay un hidrante botando agua en la cancha. ¿Cuándo lo arreglan?",acueducto,normal,,q07,q07-c3
+r0532,El medidor de agua quedo goteando en la entrada del barrio. Es un peligro para los vecinos.,acueducto,normal,,q11,q11-c4
+r0533,Hay tres postes seguidos apagados cerca de la calle principal y ya lo habíamos reportado. Por favor.,alumbrado,normal,,l12,l12-c2
+r0534,Buenas tardes. Se hundió el pavimento en la entrada del barrio. ¿Cuándo lo arreglan? ¿Nos ayudan?,vías,normal,,v03,v03-c3
+r0535,"buen día, cortaron el pasto de la entrada del barrio y dejaron los residuos ahí y nadie ha venido. ¿nos ayudan?",aseo,normal,,s11,s11-c1
+r0536,Se reventó un tubo en la cuadra. ¿Cuándo lo arreglan? Por favor.,acueducto,normal,,q04,q04-c3
+r0537,"Hola, no llega agua a las casas cerca de la entrada del barrio. ¿Cuándo lo arreglan? Gracias.",acueducto,normal,,q02,q02-c3
+r0538,Buenas tardes. Hace falta una caneca en el parque y ya lo habíamos reportado.,aseo,normal,,s10,s10-c2
+r0539,"buen día, se necesita un resalto en la cuadra porque los carros pasan muy rápido y nadie ha venido.",vías,normal,,v12,v12-c1
+r0540,Somos vecinos del sector. Se reventó un tubo en la cuadra. Quedamos atentos.,acueducto,normal,,q04,q04-c0
+r0541,Buenas tardes. El poste del parque lleva varios días apagado. Es un peligro para los vecinos.,alumbrado,normal,,l01,l01-c4
+r0542,Somos vecinos del sector. Se borró la cebra peatonal del paradero. Quedamos atentos.,vías,normal,,v05,v05-c0
+r0543,El semáforo de la calle principal no funciona.,vías,normal,,v04,v04-c0
+r0544,Somos vecinos del sector. Hay ratas por la basura acumulada cerca de la entrada del barrio. ¿Cuándo lo arreglan? Quedamos atentos.,aseo,normal,,s12,s12-c3
+r0545,Buenas tardes. El agua llega con muy poca presión cerca del puente peatonal. ¿Cuándo lo arreglan? ¿Nos ayudan?,acueducto,normal,,q06,q06-c3
+r0546,Están botando basura a cualquier hora en la esquina. Es un peligro para los vecinos.,aseo,normal,,s06,s06-c4
+r0547,Buenas tardes. El reductor de velocidad del paradero está dañado. ¿Cuándo lo arreglan? Por favor.,vías,normal,,v06,v06-c3
+r0548,"Buen día, instalaron un poste nuevo en la cuadra pero nunca lo conectaron. Es un peligro para los vecinos. Quedamos atentos.",alumbrado,normal,,l09,l09-c4
+r0549,Se fundió la lámpara que alumbra la entrada del barrio y ya lo habíamos reportado. ¿Nos ayudan?,alumbrado,normal,,l05,l05-c2
+r0550,Se necesita un resalto en el parque porque los carros pasan muy rápido. Es un peligro para los vecinos. Gracias.,vías,normal,,v12,v12-c4
+r0551,Buenas tardes. Cortaron el pasto del parque y dejaron los residuos ahí. ¿Cuándo lo arreglan? Por favor.,aseo,normal,,s11,s11-c3
+r0552,El reductor de velocidad de la esquina está dañado y nadie ha venido. Por favor.,vías,normal,,v06,v06-c1
+r0553,se inunda el paradero cada vez que llueve porque el sumidero está tapado. gracias.,acueducto,normal,,q12,q12-c0
+r0554,Buenas tardes. La cancha queda a oscuras por la noche. ¿Cuándo lo arreglan? Gracias.,alumbrado,normal,,l04,l04-c3
+r0555,Las aguas negras se están devolviendo en el puente peatonal. Por favor.,acueducto,normal,,q08,q08-c0
+r0556,Somos vecinos del sector. Hay una grieta grande en el pavimento de la calle principal. ¿Cuándo lo arreglan? Por favor.,vías,normal,,v10,v10-c3
+r0557,"Hola, el agua sale turbia en las casas cerca de la esquina. Quedamos atentos.",acueducto,normal,,q03,q03-c0
+r0558,"Hola, se fundió la lámpara que alumbra el paradero. ¿Cuándo lo arreglan?",alumbrado,normal,,l05,l05-c3
+r0559,Somos vecinos del sector. La cancha queda a oscuras por la noche y nadie ha venido.,alumbrado,normal,,l04,l04-c1
+r0560,repararon el pavimento cerca de la calle principal y quedó peor. ¿cuándo lo arreglan? por favor.,vías,normal,,v09,v09-c3
+r0561,"Hola, se reventó un tubo en la entrada del barrio y nadie ha venido. Gracias.",acueducto,normal,,q04,q04-c1
+r0562,"Buen día, el agua sale con mal olor en las casas cerca del parque. Es un peligro para los vecinos.",acueducto,normal,,q09,q09-c4
+r0563,El reflector del parque no enciende y ya lo habíamos reportado.,alumbrado,normal,,l10,l10-c2
+r0564,Cambiaron el bombillo del paradero y volvió a dañarse y ya lo habíamos reportado. Gracias.,alumbrado,normal,,l11,l11-c2
+r0565,"Hola, el agua sale con mal olor en las casas cerca del puente peatonal. ¿Nos ayudan?",acueducto,normal,,q09,q09-c0
+r0566,"Hola, hay bolsas de basura acumuladas en el parque. Es un peligro para los vecinos.",aseo,normal,,s02,s02-c4
+r0567,"Hola, hay ratas por la basura acumulada cerca de la cancha. ¿Cuándo lo arreglan?",aseo,normal,,s12,s12-c3
+r0568,Se fundió la lámpara que alumbra el paradero. Es un peligro para los vecinos.,alumbrado,normal,,l05,l05-c4
+r0569,Hay un hueco enorme en el parque.,vías,normal,,v01,v01-c0
+r0570,"Buen día, hay un hidrante botando agua en el puente peatonal. Es un peligro para los vecinos. ¿Nos ayudan?",acueducto,normal,,q07,q07-c4
+r0571,No es un hueco: es un poste apagado en la esquina. Es un peligro para los vecinos.,alumbrado,negación,,n03,n03-c4
+r0572,Están botando basura a cualquier hora en la cuadra y nadie ha venido. Por favor.,aseo,normal,,s06,s06-c1
+r0573,Buenas tardes. El puente peatonal queda a oscuras por la noche y ya lo habíamos reportado. Gracias.,alumbrado,normal,,l04,l04-c2
+r0574,Somos vecinos del sector. Hay un mal olor por los residuos que dejan en el parque. ¿Nos ayudan?,aseo,normal,,s05,s05-c0
+r0575,Hace falta una caneca en la cuadra. ¿Cuándo lo arreglan? Por favor.,aseo,normal,,s10,s10-c3
+r0576,Buenas tardes. Hay ratas por la basura acumulada cerca de la entrada del barrio y nadie ha venido.,aseo,normal,,s12,s12-c1
+r0577,Buenas tardes. Hay tres postes seguidos apagados cerca de la esquina. ¿Nos ayudan?,alumbrado,normal,,l12,l12-c0
+r0578,"Buen día, hay ratas por la basura acumulada cerca de la cuadra y nadie ha venido. Gracias.",aseo,normal,,s12,s12-c1
+r0579,"Buen día, quedaron bolsas rotas y residuos regados en la calle principal. Es un peligro para los vecinos.",aseo,normal,,s09,s09-c4
+r0580,"Buen día, se fundió la lámpara que alumbra la esquina. ¿Cuándo lo arreglan?",alumbrado,normal,,l05,l05-c3
+r0581,hay ratas por la basura acumulada cerca de la esquina y ya lo habíamos reportado. ¿nos ayudan?,aseo,normal,,s12,s12-c2
+r0582,"Buen día, se robaron el cable del alumbrado en la esquina. ¿Cuándo lo arreglan? Quedamos atentos.",alumbrado,normal,,l08,l08-c3
+r0583,Somos vecinos del sector. El poste de la esquina lleva varios días apagado. Es un peligro para los vecinos.,alumbrado,normal,,l01,l01-c4
+r0584,"Hola, el contenedor de la calle principal está desbordado. Es un peligro para los vecinos. Por favor.",aseo,normal,,s04,s04-c4
+r0585,"Hola, un árbol caído tumbó los cables y tapó la calle en la cancha. Es un peligro para los vecinos.",alumbrado,ambiguo,vías,x02,x02-c4
+r0586,Las aguas negras se están devolviendo en la entrada del barrio. Por favor.,acueducto,normal,,q08,q08-c0
+r0587,Cambiaron el bombillo de la cancha y volvio a danarse y ya lo habiamos reportado. ¿Nos ayudan?,alumbrado,normal,,l11,l11-c2
+r0588,Hay un hueco enorme en la entrada del barrio y ya lo habíamos reportado. Por favor.,vías,normal,,v01,v01-c2
+r0589,"Buen día, el contenedor del paradero está desbordado y nadie ha venido.",aseo,normal,,s04,s04-c1
+r0590,El reflector de la cuadra no enciende.,alumbrado,normal,,l10,l10-c0
+r0591,Somos vecinos del sector. La alcantarilla del paradero esta rebosada y ya lo habiamos reportado. ¿Nos ayudan?,acueducto,normal,,q05,q05-c2
+r0592,"Buen dia, hay un poste inclinado con los cables sueltos en la cancha. ¿Cuando lo arreglan? Quedamos atentos.",alumbrado,normal,,l06,l06-c3
+r0593,Buenas tardes. El medidor de agua quedó goteando en la calle principal y ya lo habíamos reportado.,acueducto,normal,,q11,q11-c2
+r0594,Buenas tardes. La luminaria de la cuadra parpadea toda la noche y nadie ha venido. ¿Nos ayudan?,alumbrado,normal,,l02,l02-c1
+r0595,Están botando basura a cualquier hora en la cuadra. ¿Cuándo lo arreglan? Quedamos atentos.,aseo,normal,,s06,s06-c3
+r0596,No es un problema de basura: hay una fuga de agua en el puente peatonal. Es un peligro para los vecinos. Gracias.,acueducto,negación,,n01,n01-c4
+r0597,Quedaron bolsas rotas y residuos regados en la entrada del barrio y ya lo habíamos reportado.,aseo,normal,,s09,s09-c2
+r0598,Cambiaron el bombillo del paradero y volvió a dañarse. Es un peligro para los vecinos. ¿Nos ayudan?,alumbrado,normal,,l11,l11-c4
+r0599,Se borró la cebra peatonal de la cuadra y nadie ha venido. Gracias.,vías,normal,,v05,v05-c1
+r0600,Se fundió la lámpara que alumbra la calle principal y nadie ha venido.,alumbrado,normal,,l05,l05-c1
+r0601,Buenas tardes. El poste de la cuadra lleva varios días apagado. ¿Cuándo lo arreglan? ¿Nos ayudan?,alumbrado,normal,,l01,l01-c3
+r0602,El agua llega con muy poca presión cerca del parque. Es un peligro para los vecinos. Por favor.,acueducto,normal,,q06,q06-c4
+r0603,Están botando basura a cualquier hora en la cuadra y ya lo habíamos reportado.,aseo,normal,,s06,s06-c2
+r0604,Somos vecinos del sector. Se robaron el cable del alumbrado en el puente peatonal. ¿Cuándo lo arreglan? Gracias.,alumbrado,normal,,l08,l08-c3
+r0605,"Buen día, el medidor de agua quedó goteando en el puente peatonal y ya lo habíamos reportado. Por favor.",acueducto,normal,,q11,q11-c2
+r0606,Buenas tardes. Hay una fuga de agua en el puente peatonal. ¿Cuándo lo arreglan?,acueducto,normal,,q01,q01-c3
+r0607,No llega agua a las casas cerca de la cancha. ¿Cuando lo arreglan? ¿Nos ayudan?,acueducto,normal,,q02,q02-c3
+r0608,Somos vecinos del sector. Cambiaron el bombillo de la calle principal y volvió a dañarse. Es un peligro para los vecinos.,alumbrado,normal,,l11,l11-c4
+r0609,Se inunda el parque cada vez que llueve porque el sumidero está tapado. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q12,q12-c4
+r0610,"Buen día, las aguas negras se están devolviendo en la calle principal. Quedamos atentos.",acueducto,normal,,q08,q08-c0
+r0611,El andén de la cancha está destruido. ¿Cuándo lo arreglan?,vías,normal,,v02,v02-c3
+r0612,Somos vecinos del sector. Dejaron un colchón y muebles viejos en el parque. Quedamos atentos.,aseo,normal,,s08,s08-c0
+r0613,"Buen día, quedaron bolsas rotas y residuos regados en el parque y nadie ha venido. Por favor.",aseo,normal,,s09,s09-c1
+r0614,"No pedimos que arreglen la calle, pedimos que recojan la basura de la esquina y ya lo habíamos reportado.",aseo,negación,,n05,n05-c2
+r0615,"Hola, se inunda la cuadra cada vez que llueve porque el sumidero está tapado. ¿Cuándo lo arreglan? Gracias.",acueducto,normal,,q12,q12-c3
+r0616,Dejaron escombros tirados en la calle principal y ya lo habíamos reportado.,aseo,normal,,s03,s03-c2
+r0617,"Buen día, el hueco del paradero está lleno de agua y de basura. Es un peligro para los vecinos. Quedamos atentos.",vías,ambiguo,aseo,x03,x03-c4
+r0618,"Buen dia, el semaforo de la esquina no funciona y ya lo habiamos reportado.",vías,normal,,v04,v04-c2
+r0619,"Buen día, el reflector del parque no enciende. Por favor.",alumbrado,normal,,l10,l10-c0
+r0620,Hay bolsas de basura acumuladas en la esquina. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,normal,,s02,s02-c3
+r0621,Hay un hueco enorme en el paradero. Quedamos atentos.,vías,normal,,v01,v01-c0
+r0622,El agua llega con muy poca presión cerca de la calle principal y nadie ha venido. Quedamos atentos.,acueducto,normal,,q06,q06-c1
+r0623,"Hola, el agua llega con muy poca presión cerca de la cancha y nadie ha venido. Gracias.",acueducto,normal,,q06,q06-c1
+r0624,"Hola, dejaron escombros tirados en la calle principal. Es un peligro para los vecinos. ¿Nos ayudan?",aseo,normal,,s03,s03-c4
+r0625,"Buen día, falta la tapa de una alcantarilla en el parque. Es un peligro para los vecinos.",vías,ambiguo,acueducto,x01,x01-c4
+r0626,La cuadra queda a oscuras por la noche.,alumbrado,normal,,l04,l04-c0
+r0627,Quedaron bolsas rotas y residuos regados en el puente peatonal y nadie ha venido. Gracias.,aseo,normal,,s09,s09-c1
+r0628,Somos vecinos del sector. Instalaron un poste nuevo en la entrada del barrio pero nunca lo conectaron. ¿Cuándo lo arreglan? Por favor.,alumbrado,normal,,l09,l09-c3
+r0629,"Hola, la lámpara de la cancha permanece encendida todo el día. Por favor.",alumbrado,normal,,l07,l07-c0
+r0630,Somos vecinos del sector. Hay una fuga de agua en la cuadra. Es un peligro para los vecinos. ¿Nos ayudan?,acueducto,normal,,q01,q01-c4
+r0631,Hay ratas por la basura acumulada cerca de la cuadra y nadie ha venido. Por favor.,aseo,normal,,s12,s12-c1
+r0632,Somos vecinos del sector. El agua sale con mal olor en las casas cerca de la esquina. ¿Cuándo lo arreglan? Quedamos atentos.,acueducto,normal,,q09,q09-c3
+r0633,"Hola, llevamos dos días sin servicio de agua cerca de la calle principal y ya lo habíamos reportado.",acueducto,normal,,q10,q10-c2
+r0634,"Buen día, repararon el pavimento cerca de la cancha y quedó peor y ya lo habíamos reportado. Por favor.",vías,normal,,v09,v09-c2
+r0635,"Hola, el camión de la basura no pasó por el parque y nadie ha venido. Gracias.",aseo,normal,,s01,s01-c1
+r0636,"Buen día, los carros no pueden pasar por los huecos de la entrada del barrio. Es un peligro para los vecinos.",vías,normal,,v08,v08-c4
+r0637,Buenas tardes. Hay una fuga de agua en la cancha. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q01,q01-c4
+r0638,Somos vecinos del sector. Repararon el pavimento cerca de la esquina y quedo peor.,vías,normal,,v09,v09-c0
+r0639,Somos vecinos del sector. La alcantarilla del paradero está rebosada y nadie ha venido. Por favor.,acueducto,normal,,q05,q05-c1
+r0640,"Hola, falta la tapa de una alcantarilla en la cuadra.",vías,ambiguo,acueducto,x01,x01-c0
+r0641,"Buen día, las aguas negras se están devolviendo en la esquina. Por favor.",acueducto,normal,,q08,q08-c0
+r0642,Buenas tardes. Las losas del andén están levantadas en el paradero y nadie ha venido. Por favor.,vías,normal,,v11,v11-c1
+r0643,"Buen dia, hay un poste inclinado con los cables sueltos en el paradero. ¿Nos ayudan?",alumbrado,normal,,l06,l06-c0
+r0644,"Buen dia, la senal de pare del puente peatonal se cayo. ¿Cuando lo arreglan? Por favor.",vías,normal,,v07,v07-c3
+r0645,Buenas tardes. No es por la basura: el puente peatonal queda a oscuras y da miedo pasar y nadie ha venido.,alumbrado,negación,,n06,n06-c1
+r0646,Somos vecinos del sector. Los carros no pueden pasar por los huecos del paradero. Es un peligro para los vecinos.,vías,normal,,v08,v08-c4
+r0647,Se borró la cebra peatonal del parque. Es un peligro para los vecinos. Gracias.,vías,normal,,v05,v05-c4
+r0648,"Buen día, cambiaron el bombillo de la cancha y volvió a dañarse y nadie ha venido.",alumbrado,normal,,l11,l11-c1
+r0649,Buenas tardes. Hay tres postes seguidos apagados cerca de la esquina. Es un peligro para los vecinos. Quedamos atentos.,alumbrado,normal,,l12,l12-c4
+r0650,"Hola, los carros no pueden pasar por los huecos de la calle principal. Es un peligro para los vecinos. ¿Nos ayudan?",vías,normal,,v08,v08-c4
+r0651,Instalaron un poste nuevo en la cancha pero nunca lo conectaron y nadie ha venido. Por favor.,alumbrado,normal,,l09,l09-c1
+r0652,Somos vecinos del sector. El reflector de la entrada del barrio no enciende. Quedamos atentos.,alumbrado,normal,,l10,l10-c0
+r0653,Hay ratas por la basura acumulada cerca del parque y ya lo habíamos reportado. Quedamos atentos.,aseo,normal,,s12,s12-c2
+r0654,"Buen día, hace falta una caneca en el parque.",aseo,normal,,s10,s10-c0
+r0655,Dejaron un colchón y muebles viejos en el paradero. Es un peligro para los vecinos. Gracias.,aseo,normal,,s08,s08-c4
+r0656,"Buen día, las aguas negras se están devolviendo en el paradero. Por favor.",acueducto,normal,,q08,q08-c0
+r0657,Somos vecinos del sector. Se necesita un resalto en el parque porque los carros pasan muy rápido. ¿Cuándo lo arreglan?,vías,normal,,v12,v12-c3
+r0658,Hay un hueco enorme en la cancha. Es un peligro para los vecinos. Gracias.,vías,normal,,v01,v01-c4
+r0659,Las losas del andén están levantadas en el parque. ¿Nos ayudan?,vías,normal,,v11,v11-c0
+r0660,El contenedor de la cuadra está desbordado y ya lo habíamos reportado. Gracias.,aseo,normal,,s04,s04-c2
+r0661,"buen día, repararon el pavimento cerca de la cancha y quedó peor y ya lo habíamos reportado.",vías,normal,,v09,v09-c2
+r0662,"Hola, la señal de pare del puente peatonal se cayó. Gracias.",vías,normal,,v07,v07-c0
+r0663,Se reventó un tubo en el paradero y ya lo habíamos reportado. Quedamos atentos.,acueducto,normal,,q04,q04-c2
+r0664,El medidor de agua quedó goteando en el parque. Gracias.,acueducto,normal,,q11,q11-c0
+r0665,El hueco del paradero está lleno de agua y de basura. Gracias.,vías,ambiguo,aseo,x03,x03-c0
+r0666,Somos vecinos del sector. El reductor de velocidad de la entrada del barrio está dañado. ¿Cuándo lo arreglan? Quedamos atentos.,vías,normal,,v06,v06-c3
+r0667,"Hola, llevamos dos dias sin servicio de agua cerca del parque. ¿Cuando lo arreglan?",acueducto,normal,,q10,q10-c3
+r0668,Hay ratas por la basura acumulada cerca del parque y ya lo habíamos reportado. ¿Nos ayudan?,aseo,normal,,s12,s12-c2
+r0669,Hay bolsas de basura acumuladas en la cancha.,aseo,normal,,s02,s02-c0
+r0670,"Buen día, el agua sale con mal olor en las casas cerca de la cancha y nadie ha venido. Quedamos atentos.",acueducto,normal,,q09,q09-c1
+r0671,"Hola, hay un hueco enorme en el puente peatonal. Es un peligro para los vecinos.",vías,normal,,v01,v01-c4
+r0672,Somos vecinos del sector. El agua sale con mal olor en las casas cerca de la entrada del barrio. Quedamos atentos.,acueducto,normal,,q09,q09-c0
+r0673,Buenas tardes. No es un hueco: es un poste apagado en el paradero y ya lo habíamos reportado. Quedamos atentos.,alumbrado,negación,,n03,n03-c2
+r0674,"Hola, se necesita un resalto en la cancha porque los carros pasan muy rápido y ya lo habíamos reportado.",vías,normal,,v12,v12-c2
+r0675,Somos vecinos del sector. Un árbol caído tumbó los cables y tapó la calle en el puente peatonal. ¿Cuándo lo arreglan?,alumbrado,ambiguo,vías,x02,x02-c3
+r0676,Somos vecinos del sector. El andén de la calle principal está destruido y nadie ha venido.,vías,normal,,v02,v02-c1
+r0677,"Hola, hay un mal olor por los residuos que dejan en la calle principal y ya lo habíamos reportado.",aseo,normal,,s05,s05-c2
+r0678,El reductor de velocidad del puente peatonal está dañado. Es un peligro para los vecinos.,vías,normal,,v06,v06-c4
+r0679,Hay un mal olor por los residuos que dejan en la cancha y ya lo habíamos reportado. Por favor.,aseo,normal,,s05,s05-c2
+r0680,Somos vecinos del sector. No llega agua a las casas cerca del parque. Es un peligro para los vecinos.,acueducto,normal,,q02,q02-c4
+r0681,cortaron el pasto de la calle principal y dejaron los residuos ahí y nadie ha venido.,aseo,normal,,s11,s11-c1
+r0682,El contenedor del puente peatonal está desbordado y nadie ha venido. Por favor.,aseo,normal,,s04,s04-c1
+r0683,Buenas tardes. Los carros no pueden pasar por los huecos del puente peatonal. ¿Cuándo lo arreglan?,vías,normal,,v08,v08-c3
+r0684,"Buen día, el agua llega con muy poca presión cerca de la cuadra. Es un peligro para los vecinos. Quedamos atentos.",acueducto,normal,,q06,q06-c4
+r0685,"Buen día, cambiaron el bombillo del puente peatonal y volvió a dañarse. Es un peligro para los vecinos. Gracias.",alumbrado,normal,,l11,l11-c4
+r0686,el semáforo del paradero no funciona y nadie ha venido. ¿nos ayudan?,vías,normal,,v04,v04-c1
+r0687,"Hola, hay un poste inclinado con los cables sueltos en la esquina. Es un peligro para los vecinos.",alumbrado,normal,,l06,l06-c4
+r0688,El reflector de la calle principal no enciende. ¿Cuándo lo arreglan? ¿Nos ayudan?,alumbrado,normal,,l10,l10-c3
+r0689,Cambiaron el bombillo del puente peatonal y volvió a dañarse y nadie ha venido. ¿Nos ayudan?,alumbrado,normal,,l11,l11-c1
+r0690,La luminaria de la cancha parpadea toda la noche. Es un peligro para los vecinos. Gracias.,alumbrado,normal,,l02,l02-c4
+r0691,"Hola, se borró la cebra peatonal de la entrada del barrio. Es un peligro para los vecinos. Quedamos atentos.",vías,normal,,v05,v05-c4
+r0692,El camión de la basura no pasó por el puente peatonal. ¿Cuándo lo arreglan?,aseo,normal,,s01,s01-c3
+r0693,buenas tardes. hay una grieta grande en el pavimento de la esquina y ya lo habíamos reportado. por favor.,vías,normal,,v10,v10-c2
+r0694,"Hola, se robaron el cable del alumbrado en el puente peatonal. Quedamos atentos.",alumbrado,normal,,l08,l08-c0
+r0695,"Buen dia, cortaron el pasto del paradero y dejaron los residuos ahi. Es un peligro para los vecinos. ¿Nos ayudan?",aseo,normal,,s11,s11-c4
+r0696,"Hola, se hundió el pavimento en la calle principal y ya lo habíamos reportado. Gracias.",vías,normal,,v03,v03-c2
+r0697,"Hola, quedaron bolsas rotas y residuos regados en el puente peatonal y nadie ha venido. Por favor.",aseo,normal,,s09,s09-c1
+r0698,El medidor de agua quedó goteando en el parque. Es un peligro para los vecinos. Quedamos atentos.,acueducto,normal,,q11,q11-c4
+r0699,"Buen día, la lámpara del parque permanece encendida todo el día y nadie ha venido.",alumbrado,normal,,l07,l07-c1
+r0700,Somos vecinos del sector. Se hundio el pavimento en el parque y nadie ha venido.,vías,normal,,v03,v03-c1
+r0701,El andén de la esquina está destruido. ¿Cuándo lo arreglan? Gracias.,vías,normal,,v02,v02-c3
+r0702,Buenas tardes. Las losas del andén están levantadas en la entrada del barrio. ¿Cuándo lo arreglan?,vías,normal,,v11,v11-c3
+r0703,Somos vecinos del sector. Los carros no pueden pasar por los huecos del parque. Es un peligro para los vecinos. Por favor.,vías,normal,,v08,v08-c4
+r0704,Somos vecinos del sector. Dejaron un colchón y muebles viejos en la calle principal y nadie ha venido. ¿Nos ayudan?,aseo,normal,,s08,s08-c1
+r0705,Hay una grieta grande en el pavimento de la entrada del barrio y ya lo habíamos reportado. Por favor.,vías,normal,,v10,v10-c2
+r0706,buenas tardes. no tenemos problema con el agua; el problema son los escombros en la cancha. ¿cuándo lo arreglan? quedamos atentos.,aseo,negación,,n04,n04-c3
+r0707,Somos vecinos del sector. Hay un hueco enorme en la calle principal. Es un peligro para los vecinos. Gracias.,vías,normal,,v01,v01-c4
+r0708,Buenas tardes. El reductor de velocidad de la cuadra está dañado y nadie ha venido. Gracias.,vías,normal,,v06,v06-c1
+r0709,Hay un mal olor por los residuos que dejan en el paradero y nadie ha venido. Gracias.,aseo,normal,,s05,s05-c1
+r0710,Somos vecinos del sector. Falta la tapa de una alcantarilla en el parque y nadie ha venido.,vías,ambiguo,acueducto,x01,x01-c1
+r0711,Somos vecinos del sector. Cortaron el pasto de la cuadra y dejaron los residuos ahí.,aseo,normal,,s11,s11-c0
+r0712,el agua sale con mal olor en las casas cerca de la cancha. gracias.,acueducto,normal,,q09,q09-c0
+r0713,Somos vecinos del sector. Llevamos dos días sin servicio de agua cerca de la cancha. Es un peligro para los vecinos. Quedamos atentos.,acueducto,normal,,q10,q10-c4
+r0714,Somos vecinos del sector. Hace falta una caneca en el paradero y nadie ha venido. Gracias.,aseo,normal,,s10,s10-c1
+r0715,"Hola, la lámpara del parque permanece encendida todo el día. ¿Cuándo lo arreglan? Por favor.",alumbrado,normal,,l07,l07-c3
+r0716,somos vecinos del sector. hay un poste inclinado con los cables sueltos en la calle principal y ya lo habíamos reportado. quedamos atentos.,alumbrado,normal,,l06,l06-c2
+r0717,"Hola, hace falta una caneca en la entrada del barrio y nadie ha venido. Por favor.",aseo,normal,,s10,s10-c1
+r0718,Buenas tardes. Dejaron un colchón y muebles viejos en la calle principal y ya lo habíamos reportado.,aseo,normal,,s08,s08-c2
+r0719,"Buen día, hay una fuga de agua en la calle principal. Por favor.",acueducto,normal,,q01,q01-c0
+r0720,el reductor de velocidad de la entrada del barrio está dañado.,vías,normal,,v06,v06-c0
+r0721,"Buen día, cortaron el pasto de la entrada del barrio y dejaron los residuos ahí y nadie ha venido.",aseo,normal,,s11,s11-c1
+r0722,Buenas tardes. Instalaron un poste nuevo en el parque pero nunca lo conectaron y nadie ha venido. Gracias.,alumbrado,normal,,l09,l09-c1
+r0723,Nadie ha barrido la entrada del barrio en todo el mes. ¿Cuándo lo arreglan? Por favor.,aseo,normal,,s07,s07-c3
+r0724,"Buen dia, hay ratas por la basura acumulada cerca de la cancha y nadie ha venido. Quedamos atentos.",aseo,normal,,s12,s12-c1
+r0725,Hay bolsas de basura acumuladas en el puente peatonal. ¿Cuándo lo arreglan? Gracias.,aseo,normal,,s02,s02-c3
+r0726,La lámpara de la entrada del barrio permanece encendida todo el día y nadie ha venido. Gracias.,alumbrado,normal,,l07,l07-c1
+r0727,"Buen día, el contenedor del puente peatonal está desbordado y ya lo habíamos reportado. Gracias.",aseo,normal,,s04,s04-c2
+r0728,El agua sale turbia en las casas cerca del puente peatonal. ¿Cuándo lo arreglan?,acueducto,normal,,q03,q03-c3
+r0729,Falta la tapa de una alcantarilla en el paradero y nadie ha venido.,vías,ambiguo,acueducto,x01,x01-c1
+r0730,No tenemos problema con el agua; el problema son los escombros en la cuadra. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,negación,,n04,n04-c3
+r0731,Buenas tardes. Se inunda la cuadra cada vez que llueve porque el sumidero está tapado. Es un peligro para los vecinos. Quedamos atentos.,acueducto,normal,,q12,q12-c4
+r0732,"Buen día, se reventó un tubo en la calle principal y ya lo habíamos reportado.",acueducto,normal,,q04,q04-c2
+r0733,"Hola, cortaron el pasto de la cuadra y dejaron los residuos ahí. Gracias.",aseo,normal,,s11,s11-c0
+r0734,El medidor de agua quedó goteando en el parque y nadie ha venido. Por favor.,acueducto,normal,,q11,q11-c1
+r0735,La esquina queda a oscuras por la noche. Quedamos atentos.,alumbrado,normal,,l04,l04-c0
+r0736,La lámpara de la esquina permanece encendida todo el día y nadie ha venido. Gracias.,alumbrado,normal,,l07,l07-c1
+r0737,se robaron el cable del alumbrado en la cancha. es un peligro para los vecinos. ¿nos ayudan?,alumbrado,normal,,l08,l08-c4
+r0738,Dejaron un colchón y muebles viejos en la cancha y nadie ha venido.,aseo,normal,,s08,s08-c1
+r0739,Somos vecinos del sector. El agua llega con muy poca presión cerca de la esquina y nadie ha venido.,acueducto,normal,,q06,q06-c1
+r0740,Buenas tardes. Se fundio la lampara que alumbra la calle principal y ya lo habiamos reportado. ¿Nos ayudan?,alumbrado,normal,,l05,l05-c2
+r0741,"Buen día, el contenedor de la entrada del barrio está desbordado. Por favor.",aseo,normal,,s04,s04-c0
+r0742,"hola, el poste de la entrada del barrio lleva varios días apagado. es un peligro para los vecinos.",alumbrado,normal,,l01,l01-c4
+r0743,El poste del paradero lleva varios días apagado. Es un peligro para los vecinos. Quedamos atentos.,alumbrado,normal,,l01,l01-c4
+r0744,"Hola, llevamos dos días sin servicio de agua cerca de la esquina y nadie ha venido.",acueducto,normal,,q10,q10-c1
+r0745,El poste del paradero lleva varios días apagado. ¿Cuándo lo arreglan? Por favor.,alumbrado,normal,,l01,l01-c3
+r0746,Hay un hidrante botando agua en la entrada del barrio.,acueducto,normal,,q07,q07-c0
+r0747,Las losas del andén están levantadas en el parque. Es un peligro para los vecinos. Gracias.,vías,normal,,v11,v11-c4
+r0748,Somos vecinos del sector. Hay un poste inclinado con los cables sueltos en la entrada del barrio. ¿Cuándo lo arreglan?,alumbrado,normal,,l06,l06-c3
+r0749,Somos vecinos del sector. La lámpara del puente peatonal permanece encendida todo el día y nadie ha venido. Por favor.,alumbrado,normal,,l07,l07-c1
+r0750,Buenas tardes. Se necesita un resalto en la entrada del barrio porque los carros pasan muy rápido. ¿Cuándo lo arreglan? Gracias.,vías,normal,,v12,v12-c3
+r0751,Buenas tardes. Las aguas negras se están devolviendo en la esquina y ya lo habíamos reportado.,acueducto,normal,,q08,q08-c2
+r0752,Somos vecinos del sector. El contenedor del parque está desbordado y nadie ha venido. Por favor.,aseo,normal,,s04,s04-c1
+r0753,Buenas tardes. Hay bolsas de basura acumuladas en la calle principal. Es un peligro para los vecinos. Gracias.,aseo,normal,,s02,s02-c4
+r0754,Buenas tardes. Hay un hidrante botando agua en la entrada del barrio y nadie ha venido. Quedamos atentos.,acueducto,normal,,q07,q07-c1
+r0755,"Hola, el reductor de velocidad de la cuadra está dañado. ¿Cuándo lo arreglan?",vías,normal,,v06,v06-c3
+r0756,Somos vecinos del sector. Se inunda la calle principal cada vez que llueve porque el sumidero está tapado. ¿Cuándo lo arreglan? Por favor.,acueducto,normal,,q12,q12-c3
+r0757,Somos vecinos del sector. El camión de la basura no pasó por la cancha. ¿Cuándo lo arreglan? ¿Nos ayudan?,aseo,normal,,s01,s01-c3
+r0758,El andén de la esquina está destruido. Es un peligro para los vecinos. Gracias.,vías,normal,,v02,v02-c4
+r0759,Nadie ha barrido la esquina en todo el mes. Gracias.,aseo,normal,,s07,s07-c0
+r0760,"Hola, el contenedor de la calle principal está desbordado. Por favor.",aseo,normal,,s04,s04-c0
+r0761,"Hola, se necesita un resalto en la esquina porque los carros pasan muy rápido y nadie ha venido. Quedamos atentos.",vías,normal,,v12,v12-c1
+r0762,"Hola, hay ratas por la basura acumulada cerca del parque y ya lo habíamos reportado. Por favor.",aseo,normal,,s12,s12-c2
+r0763,El medidor de agua quedó goteando en la calle principal. ¿Nos ayudan?,acueducto,normal,,q11,q11-c0
+r0764,Buenas tardes. Hay un mal olor por los residuos que dejan en el parque. ¿Cuándo lo arreglan? Quedamos atentos.,aseo,normal,,s05,s05-c3
+r0765,Cortaron el pasto del puente peatonal y dejaron los residuos ahí. Es un peligro para los vecinos. Por favor.,aseo,normal,,s11,s11-c4
+r0766,Buenas tardes. El andén de la cancha está destruido y nadie ha venido. Gracias.,vías,normal,,v02,v02-c1
+r0767,"Hola, dejaron escombros tirados en la calle principal y nadie ha venido.",aseo,normal,,s03,s03-c1
+r0768,Se reventó un tubo en la cuadra. Es un peligro para los vecinos.,acueducto,normal,,q04,q04-c4
+r0769,Quedaron bolsas rotas y residuos regados en el puente peatonal y nadie ha venido.,aseo,normal,,s09,s09-c1
+r0770,Las aguas negras se están devolviendo en el parque. ¿Cuándo lo arreglan?,acueducto,normal,,q08,q08-c3
+r0771,Somos vecinos del sector. La señal de pare de la cancha se cayó. ¿Cuándo lo arreglan? ¿Nos ayudan?,vías,normal,,v07,v07-c3
+r0772,"Hola, se fundió la lámpara que alumbra la esquina. ¿Cuándo lo arreglan? Gracias.",alumbrado,normal,,l05,l05-c3
+r0773,Buenas tardes. No es un problema de basura: hay una fuga de agua en el paradero. Gracias.,acueducto,negación,,n01,n01-c0
+r0774,Buenas tardes. Quedaron bolsas rotas y residuos regados en la entrada del barrio y ya lo habíamos reportado. Quedamos atentos.,aseo,normal,,s09,s09-c2
+r0775,La luminaria de la esquina parpadea toda la noche. ¿Nos ayudan?,alumbrado,normal,,l02,l02-c0
+r0776,Cortaron el pasto de la entrada del barrio y dejaron los residuos ahí. Es un peligro para los vecinos.,aseo,normal,,s11,s11-c4
+r0777,"Hola, instalaron un poste nuevo en la entrada del barrio pero nunca lo conectaron.",alumbrado,normal,,l09,l09-c0
+r0778,Se borró la cebra peatonal de la entrada del barrio y nadie ha venido. Gracias.,vías,normal,,v05,v05-c1
+r0779,Buenas tardes. No hay alumbrado en la calle principal desde la semana pasada. Es un peligro para los vecinos. ¿Nos ayudan?,alumbrado,normal,,l03,l03-c4
+r0780,"Buen día, se fundió la lámpara que alumbra la cuadra y nadie ha venido. Quedamos atentos.",alumbrado,normal,,l05,l05-c1
+r0781,Hay tres postes seguidos apagados cerca del puente peatonal.,alumbrado,normal,,l12,l12-c0
+r0782,Se hundió el pavimento en la entrada del barrio. Es un peligro para los vecinos.,vías,normal,,v03,v03-c4
+r0783,Buenas tardes. Hace falta una caneca en la esquina. Es un peligro para los vecinos. Quedamos atentos.,aseo,normal,,s10,s10-c4
+r0784,"Buen día, hace falta una caneca en el puente peatonal. Es un peligro para los vecinos.",aseo,normal,,s10,s10-c4
+r0785,El agua sale turbia en las casas cerca del puente peatonal. Quedamos atentos.,acueducto,normal,,q03,q03-c0
+r0786,Somos vecinos del sector. El agua sale turbia en las casas cerca del paradero.,acueducto,normal,,q03,q03-c0
+r0787,La alcantarilla de la calle principal está rebosada. Es un peligro para los vecinos. Por favor.,acueducto,normal,,q05,q05-c4
+r0788,"Hola, se fundió la lámpara que alumbra la cuadra. ¿Cuándo lo arreglan? ¿Nos ayudan?",alumbrado,normal,,l05,l05-c3
+r0789,El medidor de agua quedó goteando en la esquina. Es un peligro para los vecinos. Quedamos atentos.,acueducto,normal,,q11,q11-c4
+r0790,La lámpara del paradero permanece encendida todo el día y ya lo habíamos reportado. Por favor.,alumbrado,normal,,l07,l07-c2
+r0791,Las aguas negras se están devolviendo en el paradero. Es un peligro para los vecinos. Gracias.,acueducto,normal,,q08,q08-c4
+r0792,La señal de pare del parque se cayó.,vías,normal,,v07,v07-c0
+r0793,"hola, hay ratas por la basura acumulada cerca de la cancha y nadie ha venido. por favor.",aseo,normal,,s12,s12-c1
+r0794,"Hola, hay un mal olor por los residuos que dejan en el parque. Por favor.",aseo,normal,,s05,s05-c0
+r0795,Las losas del andén están levantadas en la esquina y ya lo habíamos reportado. ¿Nos ayudan?,vías,normal,,v11,v11-c2
+r0796,el camion de la basura no paso por el paradero y ya lo habiamos reportado. gracias.,aseo,normal,,s01,s01-c2
+r0797,"Buen día, el semáforo de la cancha no funciona y nadie ha venido. Quedamos atentos.",vías,normal,,v04,v04-c1
+r0798,Somos vecinos del sector. Hay un hueco enorme en la cancha y nadie ha venido. ¿Nos ayudan?,vías,normal,,v01,v01-c1
+r0799,Buenas tardes. Se robaron el cable del alumbrado en la cancha y nadie ha venido. Gracias.,alumbrado,normal,,l08,l08-c1
+r0800,Se reventó un tubo en el puente peatonal y ya lo habíamos reportado. Por favor.,acueducto,normal,,q04,q04-c2
