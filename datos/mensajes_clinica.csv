@@ -1,0 +1,801 @@
+id,mensaje,tipo,dificultad,alternativa,frase,grupo
+c0001,"Hola, busco una cita de ginecología en la tarde y necesito ayuda. Gracias.",cita,normal,,c11,c11-c1
+c0002,"Hola, me cuesta respirar desde hace una hora y nadie contesta el telefono. Quedo atento.",urgencia,normal,,u02,u02-c2
+c0003,Pedi la resonancia y me entregaron resultados que no son mios. Es la segunda vez que escribo.,resultados,normal,,r11,r11-c4
+c0004,Hola. Quiero pedir una cita de dermatología y necesito ayuda. Quedo atento.,cita,normal,,c01,c01-c1
+c0005,Hola. Me cobraron dos veces el copago. ¿Qué debo hacer?,trámite,normal,,t05,t05-c3
+c0006,El informe de la ecografía llegó incompleto y nadie contesta el teléfono. Por favor.,resultados,normal,,r08,r08-c2
+c0007,Los resultados del examen de orina salieron con mi nombre mal escrito y necesito ayuda. Quedo atento.,resultados,normal,,r05,r05-c1
+c0008,Hola. Necesito un certificado de asistencia a la consulta. Quedo atento.,trámite,normal,,t01,t01-c0
+c0009,Quiero agendar una consulta de dermatología para mi hija. ¿Qué debo hacer? Quedo atento.,cita,normal,,c07,c07-c3
+c0010,"Buen día, quiero saber si hay citas de dermatología esta semana. ¿Qué debo hacer? Quedo atento.",cita,normal,,c04,c04-c3
+c0011,"Buen día, quiero saber si ya están los resultados del examen de sangre.",resultados,normal,,r01,r01-c0
+c0012,buenas tardes. quiero actualizar mis datos de contacto. es la segunda vez que escribo. ¿me ayudan?,trámite,normal,,t04,t04-c4
+c0013,Necesito la autorización para el examen de orina.,trámite,normal,,t08,t08-c0
+c0014,"Hola, necesito la autorización para la resonancia y necesito ayuda. Gracias.",trámite,normal,,t08,t08-c1
+c0015,Quiero saber si hay citas de dermatología esta semana y necesito ayuda. Por favor.,cita,normal,,c04,c04-c1
+c0016,"Buen día, necesito cambiar la fecha de mi cita de ginecología. Por favor.",cita,normal,,c02,c02-c0
+c0017,Hola. Me cobraron dos veces el copago. Gracias.,trámite,normal,,t05,t05-c0
+c0018,"hola, quiero saber cuanto cuesta la consulta de odontologia. es la segunda vez que escribo.",trámite,normal,,t02,t02-c4
+c0019,Buenas tardes. Necesito una copia de mi historia clínica y necesito ayuda.,trámite,normal,,t03,t03-c1
+c0020,"Buen día, no me llegó el recordatorio de mi cita de dermatología. Quedo atento.",cita,normal,,c12,c12-c0
+c0021,"Buen día, no me han llegado al correo los resultados de la ecografía. Es la segunda vez que escribo.",resultados,normal,,r02,r02-c4
+c0022,Buenas tardes. Busco una cita de optometría en la tarde y nadie contesta el teléfono. Quedo atento.,cita,normal,,c11,c11-c2
+c0023,"Buenas tardes. No quiero una cita, solo necesito los resultados del examen de sangre. Es la segunda vez que escribo.",resultados,negación,,n01,n01-c4
+c0024,Buenas tardes. Quiero pedir una cita de dermatología. ¿Qué debo hacer? ¿Me ayudan?,cita,normal,,c01,c01-c3
+c0025,Quiero saber el horario de atención de la sede. ¿Me ayudan?,trámite,normal,,t09,t09-c0
+c0026,Necesito una copia de los resultados del examen de sangre. ¿Qué debo hacer? Quedo atento.,resultados,normal,,r03,r03-c3
+c0027,Buenas tardes. Quiero inscribir a mi hijo como beneficiario. Es la segunda vez que escribo.,trámite,normal,,t12,t12-c4
+c0028,Hola. Quiero saber si ya están los resultados del examen de sangre. ¿Qué debo hacer? ¿Me ayudan?,resultados,normal,,r01,r01-c3
+c0029,Quiero que me envíen de nuevo los resultados del examen de sangre y necesito ayuda. Por favor.,resultados,normal,,r12,r12-c1
+c0030,"Hola, quiero actualizar mis datos de contacto y necesito ayuda.",trámite,normal,,t04,t04-c1
+c0031,"Hola, necesito confirmar la hora de mi cita de ginecología y necesito ayuda. ¿Me ayudan?",cita,normal,,c09,c09-c1
+c0032,"Hola, el portal dice que no tengo resultados de la radiografía y necesito ayuda. ¿Me ayudan?",resultados,normal,,r10,r10-c1
+c0033,"Hola, necesito un certificado de asistencia a la consulta y nadie contesta el telefono. ¿Me ayudan?",trámite,normal,,t01,t01-c2
+c0034,Buenas tardes. Tengo dolor desde hace una semana y quiero una cita de ginecología pronto.,cita,ambiguo,urgencia,x03,x03-c0
+c0035,Hola. Mi papá está muy confundido y con un dolor de cabeza intenso.,urgencia,normal,,u09,u09-c0
+c0036,Necesito los resultados de la radiografía para llevarlos a otro médico. Es la segunda vez que escribo.,resultados,normal,,r07,r07-c4
+c0037,Quiero inscribir a mi hijo como beneficiario. ¿Me ayudan?,trámite,normal,,t12,t12-c0
+c0038,Hola. Mi mamá se desmayó y no reacciona bien. Es la segunda vez que escribo.,urgencia,normal,,u05,u05-c4
+c0039,buenas tardes. necesito cambiar la fecha de mi cita de medicina general. ¿qué debo hacer?,cita,normal,,c02,c02-c3
+c0040,"Buen día, quiero saber cuánto cuesta la consulta de pediatría y nadie contesta el teléfono. ¿Me ayudan?",trámite,normal,,t02,t02-c2
+c0041,Necesito una incapacidad que no me entregaron y necesito ayuda. Quedo atento.,trámite,normal,,t11,t11-c1
+c0042,"Buen día, quiero saber si hay citas de pediatría esta semana y nadie contesta el teléfono. Gracias.",cita,normal,,c04,c04-c2
+c0043,"hola, mi papá está muy confundido y con un dolor de cabeza intenso. gracias.",urgencia,normal,,u09,u09-c0
+c0044,"Buen día, los resultados del examen de orina salieron con mi nombre mal escrito. Es la segunda vez que escribo. ¿Me ayudan?",resultados,normal,,r05,r05-c4
+c0045,quiero cancelar la cita de medicina general que tengo mañana. es la segunda vez que escribo. por favor.,cita,normal,,c03,c03-c4
+c0046,Quiero saber si hay citas de optometría esta semana. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c04,c04-c4
+c0047,"Buen día, no puedo descargar el informe de la ecografía. Es la segunda vez que escribo. Por favor.",resultados,normal,,r04,r04-c4
+c0048,buenas tardes. tengo un dolor abdominal insoportable. es la segunda vez que escribo. quedo atento.,urgencia,normal,,u12,u12-c4
+c0049,"Buen día, necesito una copia de mi historia clínica y nadie contesta el teléfono. ¿Me ayudan?",trámite,normal,,t03,t03-c2
+c0050,"Buen día, quiero pedir una cita de ginecología. Es la segunda vez que escribo.",cita,normal,,c01,c01-c4
+c0051,Quiero inscribir a mi hijo como beneficiario y necesito ayuda.,trámite,normal,,t12,t12-c1
+c0052,buenas tardes. necesito los resultados de la resonancia para llevarlos a otro médico y nadie contesta el teléfono. por favor.,resultados,normal,,r07,r07-c2
+c0053,"Hola, no pude asistir a mi cita de ginecología y quiero reprogramarla y nadie contesta el teléfono.",cita,normal,,c05,c05-c2
+c0054,"Ya no tengo dolor, solo quiero el certificado de la consulta y nadie contesta el teléfono.",trámite,negación,,n06,n06-c2
+c0055,Hola. Estoy vomitando sangre. ¿Que debo hacer? ¿Me ayudan?,urgencia,normal,,u10,u10-c3
+c0056,Quiero saber el horario de atención de la sede y nadie contesta el teléfono. Por favor.,trámite,normal,,t09,t09-c2
+c0057,Mi bebe respira muy rapido y no quiere comer. Es la segunda vez que escribo. Gracias.,urgencia,normal,,u11,u11-c4
+c0058,Me dijeron que los resultados de la resonancia estaban en tres días y no aparecen y nadie contesta el teléfono. Por favor.,resultados,normal,,r06,r06-c2
+c0059,"Buen día, necesito cambiar la fecha de mi cita de dermatología y necesito ayuda.",cita,normal,,c02,c02-c1
+c0060,Me dijeron que los resultados del examen de orina estaban en tres días y no aparecen y necesito ayuda.,resultados,normal,,r06,r06-c1
+c0061,Buenas tardes. Quiero agendar una consulta de medicina general para mi hija y necesito ayuda. ¿Me ayudan?,cita,normal,,c07,c07-c1
+c0062,"Buen día, no me llegó el recordatorio de mi cita de optometría. Gracias.",cita,normal,,c12,c12-c0
+c0063,Buenas tardes. Quiero recoger en la sede los resultados del examen de sangre y nadie contesta el teléfono. Quedo atento.,resultados,normal,,r09,r09-c2
+c0064,"hola, necesito una cita de control de dermatología. ¿qué debo hacer?",cita,normal,,c06,c06-c3
+c0065,Buenas tardes. Pedí el examen de sangre y me entregaron resultados que no son míos y nadie contesta el teléfono. Gracias.,resultados,normal,,r11,r11-c2
+c0066,"Hola, necesito los resultados del examen de sangre para llevarlos a otro médico. Es la segunda vez que escribo.",resultados,normal,,r07,r07-c4
+c0067,Buenas tardes. Quiero adelantar mi cita de odontología y nadie contesta el teléfono.,cita,normal,,c10,c10-c2
+c0068,Buenas tardes. No puedo esperar a la cita de dermatología: tengo un dolor fuerte en el pecho. ¿Qué debo hacer? Gracias.,urgencia,negación,,n04,n04-c3
+c0069,El informe de la resonancia llegó incompleto y nadie contesta el teléfono. Quedo atento.,resultados,normal,,r08,r08-c2
+c0070,Buenas tardes. No me han llegado al correo los resultados de la ecografia y nadie contesta el telefono.,resultados,normal,,r02,r02-c2
+c0071,"Hola, no pude asistir a mi cita de ginecología y quiero reprogramarla. ¿Qué debo hacer?",cita,normal,,c05,c05-c3
+c0072,Hola. Quiero pedir una cita de odontología. ¿Qué debo hacer? Por favor.,cita,normal,,c01,c01-c3
+c0073,Me cobraron dos veces el copago. ¿Me ayudan?,trámite,normal,,t05,t05-c0
+c0074,Buenas tardes. Quiero recoger en la sede los resultados de la ecografía y nadie contesta el teléfono. Por favor.,resultados,normal,,r09,r09-c2
+c0075,Hola. El portal dice que no tengo resultados de la ecografía y necesito ayuda.,resultados,normal,,r10,r10-c1
+c0076,Buenas tardes. Me dijeron que los resultados de la radiografía estaban en tres días y no aparecen y nadie contesta el teléfono.,resultados,normal,,r06,r06-c2
+c0077,"Buen dia, no pude asistir a mi cita de medicina general y quiero reprogramarla. ¿Que debo hacer? Quedo atento.",cita,normal,,c05,c05-c3
+c0078,"Hola, no pude asistir a mi cita de medicina general y quiero reprogramarla. Por favor.",cita,normal,,c05,c05-c0
+c0079,Buenas tardes. Quiero que me envíen de nuevo los resultados del examen de orina. ¿Qué debo hacer? Gracias.,resultados,normal,,r12,r12-c3
+c0080,"Hola, necesito la autorizacion para la resonancia y nadie contesta el telefono.",trámite,normal,,t08,t08-c2
+c0081,Hola. Me cuesta respirar desde hace una hora. ¿Que debo hacer? ¿Me ayudan?,urgencia,normal,,u02,u02-c3
+c0082,"Buen día, busco una cita de medicina general en la tarde. ¿Qué debo hacer? Por favor.",cita,normal,,c11,c11-c3
+c0083,Quiero saber cuánto cuesta la consulta de ginecología y nadie contesta el teléfono. Por favor.,trámite,normal,,t02,t02-c2
+c0084,Necesito confirmar la hora de mi cita de dermatología. ¿Qué debo hacer?,cita,normal,,c09,c09-c3
+c0085,"Buen día, me dijeron que los resultados de la ecografía estaban en tres días y no aparecen. ¿Me ayudan?",resultados,normal,,r06,r06-c0
+c0086,No es una urgencia: quiero cambiar mi cita de pediatría. ¿Qué debo hacer? Gracias.,cita,negación,,n02,n02-c3
+c0087,Quiero saber si ya están los resultados de la radiografía. Es la segunda vez que escribo.,resultados,normal,,r01,r01-c4
+c0088,"Hola, no necesito los resultados, necesito la factura de la ecografía. Quedo atento.",trámite,negación,,n05,n05-c0
+c0089,Quiero saber el horario de atencion de la sede. ¿Que debo hacer?,trámite,normal,,t09,t09-c3
+c0090,"Buen día, necesito una copia de los resultados del examen de orina.",resultados,normal,,r03,r03-c0
+c0091,Me cobraron dos veces el copago y necesito ayuda.,trámite,normal,,t05,t05-c1
+c0092,No puedo descargar el informe de la radiografía y necesito ayuda.,resultados,normal,,r04,r04-c1
+c0093,No me han llegado al correo los resultados del examen de sangre. Es la segunda vez que escribo.,resultados,normal,,r02,r02-c4
+c0094,"Hola, no puedo descargar el informe de la ecografía. ¿Qué debo hacer? Gracias.",resultados,normal,,r04,r04-c3
+c0095,Hola. Quiero saber cuánto cuesta la consulta de pediatría. ¿Qué debo hacer? Gracias.,trámite,normal,,t02,t02-c3
+c0096,quiero recoger en la sede los resultados de la radiografía. ¿qué debo hacer? gracias.,resultados,normal,,r09,r09-c3
+c0097,"hola, busco una cita de odontología en la tarde y necesito ayuda.",cita,normal,,c11,c11-c1
+c0098,Necesito una incapacidad que no me entregaron. ¿Qué debo hacer? ¿Me ayudan?,trámite,normal,,t11,t11-c3
+c0099,Hola. Me asignaron la cita de odontología en una sede muy lejana y quiero otra y necesito ayuda.,cita,normal,,c08,c08-c1
+c0100,Buenas tardes. Necesito la autorización para el examen de sangre y nadie contesta el teléfono.,trámite,normal,,t08,t08-c2
+c0101,No me llegó el recordatorio de mi cita de medicina general. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c12,c12-c4
+c0102,Hola. Necesito una copia de mi historia clínica. ¿Me ayudan?,trámite,normal,,t03,t03-c0
+c0103,"Ya no tengo dolor, solo quiero el certificado de la consulta y necesito ayuda. Gracias.",trámite,negación,,n06,n06-c1
+c0104,Necesito confirmar la hora de mi cita de pediatría y nadie contesta el teléfono.,cita,normal,,c09,c09-c2
+c0105,"Hola, me cuesta respirar desde hace una hora.",urgencia,normal,,u02,u02-c0
+c0106,"hola, no puedo descargar el informe de la resonancia y necesito ayuda. gracias.",resultados,normal,,r04,r04-c1
+c0107,Buenas tardes. Me cuesta respirar desde hace una hora y nadie contesta el teléfono.,urgencia,normal,,u02,u02-c2
+c0108,No puedo descargar el informe de la ecografía.,resultados,normal,,r04,r04-c0
+c0109,"Buenas tardes. No necesito los resultados, necesito la factura del examen de sangre. Por favor.",trámite,negación,,n05,n05-c0
+c0110,Necesito renovar la fórmula de mis medicamentos y nadie contesta el teléfono.,trámite,ambiguo,cita,x02,x02-c2
+c0111,Quiero adelantar mi cita de dermatología y necesito ayuda. Quedo atento.,cita,normal,,c10,c10-c1
+c0112,"Hola, me dijeron que los resultados del examen de sangre estaban en tres días y no aparecen. Es la segunda vez que escribo. ¿Me ayudan?",resultados,normal,,r06,r06-c4
+c0113,"Hola, necesito la autorización para la resonancia y nadie contesta el teléfono. Quedo atento.",trámite,normal,,t08,t08-c2
+c0114,"Buen día, necesito cambiar la fecha de mi cita de ginecología. Es la segunda vez que escribo.",cita,normal,,c02,c02-c4
+c0115,Buenas tardes. Necesito una copia de mi historia clínica. Es la segunda vez que escribo. ¿Me ayudan?,trámite,normal,,t03,t03-c4
+c0116,El informe del examen de sangre llegó incompleto. Es la segunda vez que escribo.,resultados,normal,,r08,r08-c4
+c0117,"Hola, necesito una incapacidad que no me entregaron y necesito ayuda. Gracias.",trámite,normal,,t11,t11-c1
+c0118,Buenas tardes. Necesito una copia de mi historia clínica y nadie contesta el teléfono. Por favor.,trámite,normal,,t03,t03-c2
+c0119,Buenas tardes. Mi hijo tiene fiebre muy alta y no le baja. Es la segunda vez que escribo.,urgencia,normal,,u03,u03-c4
+c0120,Buenas tardes. Quiero recoger en la sede los resultados de la ecografía y necesito ayuda. ¿Me ayudan?,resultados,normal,,r09,r09-c1
+c0121,"Buen día, quiero inscribir a mi hijo como beneficiario y necesito ayuda. ¿Me ayudan?",trámite,normal,,t12,t12-c1
+c0122,Buenas tardes. Busco una cita de medicina general en la tarde y nadie contesta el teléfono. Quedo atento.,cita,normal,,c11,c11-c2
+c0123,Quiero saber si ya están los resultados del examen de orina. Gracias.,resultados,normal,,r01,r01-c0
+c0124,Buenas tardes. No es una urgencia: quiero cambiar mi cita de optometría. ¿Qué debo hacer?,cita,negación,,n02,n02-c3
+c0125,"Buen día, me corté y la herida no deja de sangrar y nadie contesta el teléfono. Por favor.",urgencia,normal,,u04,u04-c2
+c0126,"Buen día, necesito un certificado de asistencia a la consulta y necesito ayuda. ¿Me ayudan?",trámite,normal,,t01,t01-c1
+c0127,Buenas tardes. Quiero adelantar mi cita de dermatología. ¿Qué debo hacer? Quedo atento.,cita,normal,,c10,c10-c3
+c0128,Buenas tardes. Quiero cancelar la cita de medicina general que tengo mañana y necesito ayuda.,cita,normal,,c03,c03-c1
+c0129,"Buen día, pedí la resonancia y me entregaron resultados que no son míos y nadie contesta el teléfono.",resultados,normal,,r11,r11-c2
+c0130,"Hola, no pude asistir a mi cita de optometría y quiero reprogramarla. Es la segunda vez que escribo.",cita,normal,,c05,c05-c4
+c0131,"Hola, mi mamá se desmayó y no reacciona bien y nadie contesta el teléfono. ¿Me ayudan?",urgencia,normal,,u05,u05-c2
+c0132,Buenas tardes. Quiero cancelar la cita de dermatología que tengo mañana y necesito ayuda.,cita,normal,,c03,c03-c1
+c0133,No puedo esperar a la cita de ginecología: tengo un dolor fuerte en el pecho. Es la segunda vez que escribo. Gracias.,urgencia,negación,,n04,n04-c4
+c0134,Hola. Necesito confirmar la hora de mi cita de pediatría y necesito ayuda. Gracias.,cita,normal,,c09,c09-c1
+c0135,"Buen día, necesito una copia de los resultados de la radiografía. Es la segunda vez que escribo.",resultados,normal,,r03,r03-c4
+c0136,"Buen día, no puedo descargar el informe de la ecografía y nadie contesta el teléfono. Por favor.",resultados,normal,,r04,r04-c2
+c0137,Necesito una cita de control de ginecología y necesito ayuda. Por favor.,cita,normal,,c06,c06-c1
+c0138,Quiero saber el horario de atención de la sede y nadie contesta el teléfono. Quedo atento.,trámite,normal,,t09,t09-c2
+c0139,Buenas tardes. Necesito la factura de la consulta de pediatría y necesito ayuda.,trámite,normal,,t06,t06-c1
+c0140,hola. se me durmió la mitad de la cara y no puedo hablar bien. es la segunda vez que escribo. gracias.,urgencia,normal,,u06,u06-c4
+c0141,"Buen día, necesito confirmar la hora de mi cita de odontología. ¿Qué debo hacer?",cita,normal,,c09,c09-c3
+c0142,"Hola, me cuesta respirar desde hace una hora. Quedo atento.",urgencia,normal,,u02,u02-c0
+c0143,Buenas tardes. Quiero agendar una consulta de medicina general para mi hija y nadie contesta el teléfono. Gracias.,cita,normal,,c07,c07-c2
+c0144,Quiero poner una queja por la atención en recepción y nadie contesta el teléfono. Quedo atento.,trámite,normal,,t10,t10-c2
+c0145,"Hola, no puedo descargar el informe del examen de orina. ¿Qué debo hacer? ¿Me ayudan?",resultados,normal,,r04,r04-c3
+c0146,Quiero saber cuánto cuesta la consulta de pediatría. Quedo atento.,trámite,normal,,t02,t02-c0
+c0147,Hola. No me llegó el recordatorio de mi cita de pediatría y necesito ayuda. Gracias.,cita,normal,,c12,c12-c1
+c0148,Buenas tardes. Quiero recoger en la sede los resultados del examen de orina y nadie contesta el teléfono.,resultados,normal,,r09,r09-c2
+c0149,No puedo descargar el informe del examen de sangre y nadie contesta el teléfono.,resultados,normal,,r04,r04-c2
+c0150,Hola. Me corté y la herida no deja de sangrar y necesito ayuda.,urgencia,normal,,u04,u04-c1
+c0151,"Buen día, quiero saber si atienden con mi seguro. ¿Qué debo hacer?",trámite,normal,,t07,t07-c3
+c0152,Buenas tardes. Tengo un dolor fuerte en el pecho y nadie contesta el teléfono.,urgencia,normal,,u01,u01-c2
+c0153,Buenas tardes. Quiero poner una queja por la atención en recepción. ¿Qué debo hacer? Por favor.,trámite,normal,,t10,t10-c3
+c0154,Buenas tardes. Me caí y no puedo mover el brazo. ¿Qué debo hacer?,urgencia,normal,,u07,u07-c3
+c0155,Quiero adelantar mi cita de ginecología. Es la segunda vez que escribo. Gracias.,cita,normal,,c10,c10-c4
+c0156,No es una urgencia: quiero cambiar mi cita de optometría y nadie contesta el teléfono. ¿Me ayudan?,cita,negación,,n02,n02-c2
+c0157,Buenas tardes. Quiero que un médico me explique el resultado del examen de orina. ¿Qué debo hacer? Gracias.,resultados,ambiguo,cita,x01,x01-c3
+c0158,Buenas tardes. Tengo una reacción alérgica y se me está hinchando la garganta. Es la segunda vez que escribo.,urgencia,normal,,u08,u08-c4
+c0159,"Buen dia, quiero recoger en la sede los resultados de la radiografia. ¿Que debo hacer? ¿Me ayudan?",resultados,normal,,r09,r09-c3
+c0160,Quiero saber el horario de atencion de la sede y nadie contesta el telefono. ¿Me ayudan?,trámite,normal,,t09,t09-c2
+c0161,Hola. Quiero que un médico me explique el resultado de la radiografía. Es la segunda vez que escribo. ¿Me ayudan?,resultados,ambiguo,cita,x01,x01-c4
+c0162,Quiero adelantar mi cita de optometría y necesito ayuda. ¿Me ayudan?,cita,normal,,c10,c10-c1
+c0163,Hola. Necesito una incapacidad que no me entregaron. ¿Qué debo hacer?,trámite,normal,,t11,t11-c3
+c0164,No es una urgencia: quiero cambiar mi cita de dermatologia y nadie contesta el telefono.,cita,negación,,n02,n02-c2
+c0165,Me asignaron la cita de odontología en una sede muy lejana y quiero otra y nadie contesta el teléfono. Por favor.,cita,normal,,c08,c08-c2
+c0166,"Buen día, quiero cancelar la cita de odontología que tengo mañana. Por favor.",cita,normal,,c03,c03-c0
+c0167,Buenas tardes. Quiero saber cuánto cuesta la consulta de odontología y necesito ayuda.,trámite,normal,,t02,t02-c1
+c0168,Hola. Quiero que me envíen de nuevo los resultados del examen de orina y nadie contesta el teléfono. Quedo atento.,resultados,normal,,r12,r12-c2
+c0169,Buenas tardes. Me cobraron dos veces el copago. Es la segunda vez que escribo.,trámite,normal,,t05,t05-c4
+c0170,Quiero saber el horario de atención de la sede y nadie contesta el teléfono. Gracias.,trámite,normal,,t09,t09-c2
+c0171,Quiero saber si atienden con mi seguro y nadie contesta el teléfono. Gracias.,trámite,normal,,t07,t07-c2
+c0172,Hola. Los resultados del examen de sangre salieron con mi nombre mal escrito.,resultados,normal,,r05,r05-c0
+c0173,Buenas tardes. Necesito confirmar la hora de mi cita de ginecología y nadie contesta el teléfono. ¿Me ayudan?,cita,normal,,c09,c09-c2
+c0174,Hola. Busco una cita de pediatría en la tarde y nadie contesta el teléfono.,cita,normal,,c11,c11-c2
+c0175,Hola. Quiero saber el horario de atención de la sede y nadie contesta el teléfono. Por favor.,trámite,normal,,t09,t09-c2
+c0176,"Hola, quiero inscribir a mi hijo como beneficiario y nadie contesta el teléfono. Quedo atento.",trámite,normal,,t12,t12-c2
+c0177,Buenas tardes. Mi mamá se desmayó y no reacciona bien. ¿Qué debo hacer? Quedo atento.,urgencia,normal,,u05,u05-c3
+c0178,"Buen día, me caí y no puedo mover el brazo y necesito ayuda. Quedo atento.",urgencia,normal,,u07,u07-c1
+c0179,Necesito cambiar la fecha de mi cita de odontología y necesito ayuda. ¿Me ayudan?,cita,normal,,c02,c02-c1
+c0180,Buenas tardes. Me dijeron que los resultados del examen de orina estaban en tres días y no aparecen. Es la segunda vez que escribo. Gracias.,resultados,normal,,r06,r06-c4
+c0181,necesito cambiar la fecha de mi cita de dermatología. ¿qué debo hacer? quedo atento.,cita,normal,,c02,c02-c3
+c0182,"Hola, busco una cita de pediatría en la tarde. Es la segunda vez que escribo. Gracias.",cita,normal,,c11,c11-c4
+c0183,"Hola, me cuesta respirar desde hace una hora. Es la segunda vez que escribo. Por favor.",urgencia,normal,,u02,u02-c4
+c0184,No puedo descargar el informe de la radiografía y necesito ayuda. Por favor.,resultados,normal,,r04,r04-c1
+c0185,Buenas tardes. Quiero pedir una cita de odontología. ¿Qué debo hacer?,cita,normal,,c01,c01-c3
+c0186,Busco una cita de medicina general en la tarde. ¿Me ayudan?,cita,normal,,c11,c11-c0
+c0187,Hola. Necesito cambiar la fecha de mi cita de pediatría y nadie contesta el teléfono.,cita,normal,,c02,c02-c2
+c0188,Hola. No me llegó el recordatorio de mi cita de dermatología y nadie contesta el teléfono. ¿Me ayudan?,cita,normal,,c12,c12-c2
+c0189,Necesito una copia de los resultados del examen de orina y necesito ayuda. Por favor.,resultados,normal,,r03,r03-c1
+c0190,"Hola, necesito una cita de control de optometria. ¿Que debo hacer? Por favor.",cita,normal,,c06,c06-c3
+c0191,Buenas tardes. Quiero saber cuánto cuesta la consulta de medicina general y nadie contesta el teléfono. Por favor.,trámite,normal,,t02,t02-c2
+c0192,Hola. Los resultados de la ecografia salieron con mi nombre mal escrito. Es la segunda vez que escribo. Gracias.,resultados,normal,,r05,r05-c4
+c0193,Quiero que un médico me explique el resultado del examen de sangre y nadie contesta el teléfono. ¿Me ayudan?,resultados,ambiguo,cita,x01,x01-c2
+c0194,Hola. No pude asistir a mi cita de pediatría y quiero reprogramarla. Es la segunda vez que escribo. Por favor.,cita,normal,,c05,c05-c4
+c0195,"Hola, quiero inscribir a mi hijo como beneficiario y necesito ayuda.",trámite,normal,,t12,t12-c1
+c0196,Quiero saber el horario de atencion de la sede. Es la segunda vez que escribo. Quedo atento.,trámite,normal,,t09,t09-c4
+c0197,Buenas tardes. Quiero cancelar la cita de medicina general que tengo mañana. ¿Qué debo hacer?,cita,normal,,c03,c03-c3
+c0198,"Hola, quiero cancelar la cita de odontología que tengo mañana y nadie contesta el teléfono. ¿Me ayudan?",cita,normal,,c03,c03-c2
+c0199,Hola. Necesito la factura de la consulta de ginecologia. Gracias.,trámite,normal,,t06,t06-c0
+c0200,"Buen día, me dijeron que los resultados de la ecografía estaban en tres días y no aparecen. ¿Qué debo hacer?",resultados,normal,,r06,r06-c3
+c0201,hola. tengo un dolor fuerte en el pecho.,urgencia,normal,,u01,u01-c0
+c0202,Quiero pedir una cita de dermatología y necesito ayuda. Por favor.,cita,normal,,c01,c01-c1
+c0203,hola. me asignaron la cita de dermatología en una sede muy lejana y quiero otra y necesito ayuda. gracias.,cita,normal,,c08,c08-c1
+c0204,Quiero saber si atienden con mi seguro y necesito ayuda. Por favor.,trámite,normal,,t07,t07-c1
+c0205,"Buen día, necesito un certificado de asistencia a la consulta y necesito ayuda. Por favor.",trámite,normal,,t01,t01-c1
+c0206,"Buen día, quiero saber si atienden con mi seguro y necesito ayuda. Quedo atento.",trámite,normal,,t07,t07-c1
+c0207,quiero saber cuánto cuesta la consulta de ginecología. ¿qué debo hacer? por favor.,trámite,normal,,t02,t02-c3
+c0208,Quiero adelantar mi cita de medicina general y necesito ayuda.,cita,normal,,c10,c10-c1
+c0209,Mi bebé respira muy rápido y no quiere comer. Es la segunda vez que escribo. Por favor.,urgencia,normal,,u11,u11-c4
+c0210,"Hola, quiero saber cuánto cuesta la consulta de dermatología y necesito ayuda. Quedo atento.",trámite,normal,,t02,t02-c1
+c0211,Buenas tardes. El informe del examen de orina llegó incompleto y nadie contesta el teléfono. Por favor.,resultados,normal,,r08,r08-c2
+c0212,"No necesito los resultados, necesito la factura de la ecografia y nadie contesta el telefono.",trámite,negación,,n05,n05-c2
+c0213,"Hola, necesito confirmar la hora de mi cita de ginecología.",cita,normal,,c09,c09-c0
+c0214,"Hola, quiero agendar una consulta de pediatría para mi hija.",cita,normal,,c07,c07-c0
+c0215,Tengo dolor desde hace una semana y quiero una cita de pediatria pronto.,cita,ambiguo,urgencia,x03,x03-c0
+c0216,Buenas tardes. Quiero adelantar mi cita de dermatología.,cita,normal,,c10,c10-c0
+c0217,"Buen día, quiero saber cuánto cuesta la consulta de dermatología y nadie contesta el teléfono. Gracias.",trámite,normal,,t02,t02-c2
+c0218,"Hola, mi mamá se desmayó y no reacciona bien y necesito ayuda.",urgencia,normal,,u05,u05-c1
+c0219,Buenas tardes. Necesito la factura de la consulta de odontologia y nadie contesta el telefono. Gracias.,trámite,normal,,t06,t06-c2
+c0220,Quiero saber si ya estan los resultados de la resonancia. ¿Que debo hacer? Gracias.,resultados,normal,,r01,r01-c3
+c0221,Hola. Quiero saber si hay citas de pediatria esta semana. Gracias.,cita,normal,,c04,c04-c0
+c0222,Buenas tardes. Quiero saber si hay citas de dermatología esta semana y nadie contesta el teléfono.,cita,normal,,c04,c04-c2
+c0223,Quiero pedir una cita de ginecología y necesito ayuda. Quedo atento.,cita,normal,,c01,c01-c1
+c0224,Hola. Necesito una cita de control de pediatría. ¿Qué debo hacer? ¿Me ayudan?,cita,normal,,c06,c06-c3
+c0225,Necesito una copia de mi historia clínica y necesito ayuda.,trámite,normal,,t03,t03-c1
+c0226,Mi bebé respira muy rápido y no quiere comer. Es la segunda vez que escribo. ¿Me ayudan?,urgencia,normal,,u11,u11-c4
+c0227,"no quiero una cita, solo necesito los resultados de la radiografía. es la segunda vez que escribo. quedo atento.",resultados,negación,,n01,n01-c4
+c0228,"Hola, busco una cita de dermatología en la tarde. Es la segunda vez que escribo.",cita,normal,,c11,c11-c4
+c0229,Necesito la autorizacion para la resonancia y nadie contesta el telefono.,trámite,normal,,t08,t08-c2
+c0230,Hola. Necesito renovar la fórmula de mis medicamentos y necesito ayuda.,trámite,ambiguo,cita,x02,x02-c1
+c0231,Quiero actualizar mis datos de contacto. Es la segunda vez que escribo.,trámite,normal,,t04,t04-c4
+c0232,Buenas tardes. Se me durmio la mitad de la cara y no puedo hablar bien.,urgencia,normal,,u06,u06-c0
+c0233,"Buen día, necesito una cita de control de dermatología y necesito ayuda.",cita,normal,,c06,c06-c1
+c0234,"Hola, no me han llegado al correo los resultados del examen de orina. Es la segunda vez que escribo.",resultados,normal,,r02,r02-c4
+c0235,No pude asistir a mi cita de medicina general y quiero reprogramarla. ¿Que debo hacer? Por favor.,cita,normal,,c05,c05-c3
+c0236,"Hola, necesito cambiar la fecha de mi cita de medicina general. Es la segunda vez que escribo.",cita,normal,,c02,c02-c4
+c0237,"Hola, no puedo descargar el informe de la resonancia y nadie contesta el teléfono. Por favor.",resultados,normal,,r04,r04-c2
+c0238,Hola. No puedo esperar a la cita de pediatria: tengo un dolor fuerte en el pecho. ¿Que debo hacer? Gracias.,urgencia,negación,,n04,n04-c3
+c0239,Hola. Necesito una incapacidad que no me entregaron y necesito ayuda. Gracias.,trámite,normal,,t11,t11-c1
+c0240,"Buen dia, ya no tengo dolor, solo quiero el certificado de la consulta y necesito ayuda. Gracias.",trámite,negación,,n06,n06-c1
+c0241,"Buen día, quiero adelantar mi cita de odontología. ¿Qué debo hacer?",cita,normal,,c10,c10-c3
+c0242,Hola. No me han llegado al correo los resultados de la ecografía. ¿Qué debo hacer? Quedo atento.,resultados,normal,,r02,r02-c3
+c0243,"buen día, no es para pedir cita: mi hijo no puede respirar bien. es la segunda vez que escribo. por favor.",urgencia,negación,,n03,n03-c4
+c0244,"Buen día, necesito la factura de la consulta de optometría. Gracias.",trámite,normal,,t06,t06-c0
+c0245,Hola. Mi papá está muy confundido y con un dolor de cabeza intenso. ¿Me ayudan?,urgencia,normal,,u09,u09-c0
+c0246,"Buen día, necesito la factura de la consulta de odontología y necesito ayuda. Por favor.",trámite,normal,,t06,t06-c1
+c0247,Mi mamá se desmayó y no reacciona bien y necesito ayuda.,urgencia,normal,,u05,u05-c1
+c0248,"Buen día, no quiero una cita, solo necesito los resultados de la resonancia. ¿Qué debo hacer?",resultados,negación,,n01,n01-c3
+c0249,Buenas tardes. Quiero saber si ya están los resultados de la resonancia y nadie contesta el teléfono. Por favor.,resultados,normal,,r01,r01-c2
+c0250,Hola. Necesito un certificado de asistencia a la consulta y nadie contesta el telefono.,trámite,normal,,t01,t01-c2
+c0251,Me corté y la herida no deja de sangrar. Es la segunda vez que escribo. Por favor.,urgencia,normal,,u04,u04-c4
+c0252,Buenas tardes. No pude asistir a mi cita de pediatría y quiero reprogramarla. ¿Qué debo hacer? Quedo atento.,cita,normal,,c05,c05-c3
+c0253,Quiero saber si hay citas de odontología esta semana. ¿Qué debo hacer? ¿Me ayudan?,cita,normal,,c04,c04-c3
+c0254,Tengo un dolor fuerte en el pecho. Quedo atento.,urgencia,normal,,u01,u01-c0
+c0255,Hola. Los resultados de la resonancia salieron con mi nombre mal escrito. Es la segunda vez que escribo. Quedo atento.,resultados,normal,,r05,r05-c4
+c0256,Hola. Quiero saber si atienden con mi seguro. Por favor.,trámite,normal,,t07,t07-c0
+c0257,"Buen día, no puedo descargar el informe de la radiografía. ¿Qué debo hacer? Quedo atento.",resultados,normal,,r04,r04-c3
+c0258,El informe del examen de orina llego incompleto y necesito ayuda. Quedo atento.,resultados,normal,,r08,r08-c1
+c0259,Quiero saber cuánto cuesta la consulta de dermatología. ¿Qué debo hacer? Gracias.,trámite,normal,,t02,t02-c3
+c0260,Buenas tardes. Quiero saber si atienden con mi seguro. ¿Me ayudan?,trámite,normal,,t07,t07-c0
+c0261,Buenas tardes. Necesito una copia de los resultados del examen de orina. ¿Me ayudan?,resultados,normal,,r03,r03-c0
+c0262,Buenas tardes. No me han llegado al correo los resultados de la resonancia y necesito ayuda.,resultados,normal,,r02,r02-c1
+c0263,"Buen dia, me corte y la herida no deja de sangrar. Es la segunda vez que escribo. Por favor.",urgencia,normal,,u04,u04-c4
+c0264,"Hola, quiero saber el horario de atención de la sede. Es la segunda vez que escribo. ¿Me ayudan?",trámite,normal,,t09,t09-c4
+c0265,Buenas tardes. Necesito una cita de control de medicina general. Es la segunda vez que escribo.,cita,normal,,c06,c06-c4
+c0266,Hola. Quiero agendar una consulta de medicina general para mi hija. Gracias.,cita,normal,,c07,c07-c0
+c0267,"Hola, quiero cancelar la cita de medicina general que tengo mañana. Es la segunda vez que escribo.",cita,normal,,c03,c03-c4
+c0268,Quiero saber si ya están los resultados del examen de sangre.,resultados,normal,,r01,r01-c0
+c0269,Me asignaron la cita de medicina general en una sede muy lejana y quiero otra y necesito ayuda. Quedo atento.,cita,normal,,c08,c08-c1
+c0270,"Hola, quiero adelantar mi cita de optometría. Por favor.",cita,normal,,c10,c10-c0
+c0271,"buen día, no me han llegado al correo los resultados del examen de orina. gracias.",resultados,normal,,r02,r02-c0
+c0272,"Hola, no me han llegado al correo los resultados de la ecografía. ¿Qué debo hacer?",resultados,normal,,r02,r02-c3
+c0273,"Hola, me cobraron dos veces el copago. ¿Qué debo hacer? Gracias.",trámite,normal,,t05,t05-c3
+c0274,Hola. Quiero saber si atienden con mi seguro y necesito ayuda. ¿Me ayudan?,trámite,normal,,t07,t07-c1
+c0275,"buen día, me asignaron la cita de dermatología en una sede muy lejana y quiero otra y necesito ayuda. quedo atento.",cita,normal,,c08,c08-c1
+c0276,Necesito cambiar la fecha de mi cita de optometría. ¿Me ayudan?,cita,normal,,c02,c02-c0
+c0277,Necesito la autorización para el examen de sangre. Es la segunda vez que escribo.,trámite,normal,,t08,t08-c4
+c0278,"Buen día, no me llegó el recordatorio de mi cita de ginecología. Es la segunda vez que escribo.",cita,normal,,c12,c12-c4
+c0279,Hola. Necesito una copia de mi historia clínica. ¿Qué debo hacer? ¿Me ayudan?,trámite,normal,,t03,t03-c3
+c0280,"Hola, quiero saber si hay citas de optometría esta semana y nadie contesta el teléfono. Gracias.",cita,normal,,c04,c04-c2
+c0281,No puedo descargar el informe de la radiografía. ¿Qué debo hacer? Gracias.,resultados,normal,,r04,r04-c3
+c0282,"Buen día, no necesito los resultados, necesito la factura de la resonancia y nadie contesta el teléfono. Por favor.",trámite,negación,,n05,n05-c2
+c0283,Hola. Quiero pedir una cita de ginecología. Es la segunda vez que escribo.,cita,normal,,c01,c01-c4
+c0284,"Buenas tardes. No quiero una cita, solo necesito los resultados de la ecografía y nadie contesta el teléfono. ¿Me ayudan?",resultados,negación,,n01,n01-c2
+c0285,Quiero que me envíen de nuevo los resultados del examen de orina.,resultados,normal,,r12,r12-c0
+c0286,Hola. Me cuesta respirar desde hace una hora y nadie contesta el teléfono. Por favor.,urgencia,normal,,u02,u02-c2
+c0287,Hola. No puedo esperar a la cita de pediatría: tengo un dolor fuerte en el pecho. Por favor.,urgencia,negación,,n04,n04-c0
+c0288,"Buen día, quiero adelantar mi cita de dermatología y necesito ayuda. Gracias.",cita,normal,,c10,c10-c1
+c0289,Hola. Me asignaron la cita de pediatría en una sede muy lejana y quiero otra. Es la segunda vez que escribo.,cita,normal,,c08,c08-c4
+c0290,Se me durmió la mitad de la cara y no puedo hablar bien. Es la segunda vez que escribo. ¿Me ayudan?,urgencia,normal,,u06,u06-c4
+c0291,necesito los resultados de la resonancia para llevarlos a otro médico y necesito ayuda. por favor.,resultados,normal,,r07,r07-c1
+c0292,"Buen día, me cobraron dos veces el copago. ¿Qué debo hacer? Por favor.",trámite,normal,,t05,t05-c3
+c0293,Quiero saber si atienden con mi seguro.,trámite,normal,,t07,t07-c0
+c0294,Se me durmió la mitad de la cara y no puedo hablar bien. ¿Qué debo hacer? ¿Me ayudan?,urgencia,normal,,u06,u06-c3
+c0295,Buenas tardes. Quiero saber si ya están los resultados de la radiografía. ¿Qué debo hacer?,resultados,normal,,r01,r01-c3
+c0296,Buenas tardes. El informe de la resonancia llegó incompleto y necesito ayuda. ¿Me ayudan?,resultados,normal,,r08,r08-c1
+c0297,"hola, quiero adelantar mi cita de odontología. por favor.",cita,normal,,c10,c10-c0
+c0298,"Hola, necesito la factura de la consulta de odontología. ¿Qué debo hacer?",trámite,normal,,t06,t06-c3
+c0299,Buenas tardes. Pedi la ecografia y me entregaron resultados que no son mios. Es la segunda vez que escribo.,resultados,normal,,r11,r11-c4
+c0300,Necesito confirmar la hora de mi cita de dermatología. Quedo atento.,cita,normal,,c09,c09-c0
+c0301,"Hola, necesito los resultados de la radiografía para llevarlos a otro médico. Es la segunda vez que escribo.",resultados,normal,,r07,r07-c4
+c0302,"Buen día, mi bebé respira muy rápido y no quiere comer y nadie contesta el teléfono. Por favor.",urgencia,normal,,u11,u11-c2
+c0303,Necesito una copia de mi historia clínica.,trámite,normal,,t03,t03-c0
+c0304,"Hola, me asignaron la cita de ginecología en una sede muy lejana y quiero otra y nadie contesta el teléfono.",cita,normal,,c08,c08-c2
+c0305,necesito los resultados del examen de sangre para llevarlos a otro médico. es la segunda vez que escribo.,resultados,normal,,r07,r07-c4
+c0306,Quiero saber si hay citas de ginecologia esta semana. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c04,c04-c4
+c0307,"Hola, no necesito los resultados, necesito la factura del examen de sangre y necesito ayuda. Gracias.",trámite,negación,,n05,n05-c1
+c0308,"Hola, el informe de la radiografia llego incompleto y nadie contesta el telefono. Gracias.",resultados,normal,,r08,r08-c2
+c0309,"Hola, quiero pedir una cita de medicina general. Es la segunda vez que escribo. Por favor.",cita,normal,,c01,c01-c4
+c0310,No me llego el recordatorio de mi cita de medicina general. ¿Que debo hacer?,cita,normal,,c12,c12-c3
+c0311,Buenas tardes. Necesito renovar la fórmula de mis medicamentos. Es la segunda vez que escribo.,trámite,ambiguo,cita,x02,x02-c4
+c0312,"Buen día, me cuesta respirar desde hace una hora. ¿Me ayudan?",urgencia,normal,,u02,u02-c0
+c0313,Buenas tardes. Quiero poner una queja por la atencion en recepcion. ¿Que debo hacer? Por favor.,trámite,normal,,t10,t10-c3
+c0314,Buenas tardes. Quiero saber el horario de atencion de la sede. ¿Que debo hacer? Gracias.,trámite,normal,,t09,t09-c3
+c0315,Los resultados de la ecografía salieron con mi nombre mal escrito. ¿Qué debo hacer? Gracias.,resultados,normal,,r05,r05-c3
+c0316,Buenas tardes. Quiero saber si atienden con mi seguro. Es la segunda vez que escribo. Gracias.,trámite,normal,,t07,t07-c4
+c0317,Hola. Necesito la autorización para el examen de orina. Es la segunda vez que escribo. ¿Me ayudan?,trámite,normal,,t08,t08-c4
+c0318,"Buen día, necesito una cita de control de dermatología. ¿Qué debo hacer? ¿Me ayudan?",cita,normal,,c06,c06-c3
+c0319,Se me durmió la mitad de la cara y no puedo hablar bien. Es la segunda vez que escribo.,urgencia,normal,,u06,u06-c4
+c0320,"Hola, quiero adelantar mi cita de medicina general.",cita,normal,,c10,c10-c0
+c0321,"Buenas tardes. Ya no tengo dolor, solo quiero el certificado de la consulta. ¿Qué debo hacer? Gracias.",trámite,negación,,n06,n06-c3
+c0322,"Buen día, el portal dice que no tengo resultados de la radiografía. ¿Qué debo hacer?",resultados,normal,,r10,r10-c3
+c0323,"ya no tengo dolor, solo quiero el certificado de la consulta y necesito ayuda.",trámite,negación,,n06,n06-c1
+c0324,quiero recoger en la sede los resultados de la radiografía. quedo atento.,resultados,normal,,r09,r09-c0
+c0325,"Buen día, necesito una copia de mi historia clínica. ¿Qué debo hacer? ¿Me ayudan?",trámite,normal,,t03,t03-c3
+c0326,"Buen día, no puedo esperar a la cita de odontología: tengo un dolor fuerte en el pecho y nadie contesta el teléfono. Gracias.",urgencia,negación,,n04,n04-c2
+c0327,me asignaron la cita de ginecología en una sede muy lejana y quiero otra. ¿qué debo hacer? ¿me ayudan?,cita,normal,,c08,c08-c3
+c0328,"Hola, quiero saber si atienden con mi seguro. ¿Qué debo hacer? Por favor.",trámite,normal,,t07,t07-c3
+c0329,Buenas tardes. Necesito cambiar la fecha de mi cita de ginecología. Es la segunda vez que escribo. Gracias.,cita,normal,,c02,c02-c4
+c0330,"Buen día, necesito una incapacidad que no me entregaron. ¿Qué debo hacer? ¿Me ayudan?",trámite,normal,,t11,t11-c3
+c0331,"Buen día, mi bebé respira muy rápido y no quiere comer. Por favor.",urgencia,normal,,u11,u11-c0
+c0332,Buenas tardes. No puedo descargar el informe de la radiografía y necesito ayuda. Gracias.,resultados,normal,,r04,r04-c1
+c0333,Quiero que me envíen de nuevo los resultados del examen de orina. Por favor.,resultados,normal,,r12,r12-c0
+c0334,Hola. Me corté y la herida no deja de sangrar.,urgencia,normal,,u04,u04-c0
+c0335,"Buen día, quiero saber si hay citas de ginecología esta semana y necesito ayuda. Por favor.",cita,normal,,c04,c04-c1
+c0336,Buenas tardes. Quiero saber el horario de atención de la sede. Gracias.,trámite,normal,,t09,t09-c0
+c0337,Hola. Se me durmió la mitad de la cara y no puedo hablar bien y nadie contesta el teléfono. Gracias.,urgencia,normal,,u06,u06-c2
+c0338,No puedo esperar a la cita de medicina general: tengo un dolor fuerte en el pecho. Gracias.,urgencia,negación,,n04,n04-c0
+c0339,"Hola, tengo un dolor fuerte en el pecho y nadie contesta el teléfono. Por favor.",urgencia,normal,,u01,u01-c2
+c0340,"Hola, tengo una reacción alérgica y se me está hinchando la garganta y nadie contesta el teléfono.",urgencia,normal,,u08,u08-c2
+c0341,"Hola, necesito una copia de mi historia clinica. ¿Que debo hacer?",trámite,normal,,t03,t03-c3
+c0342,Buenas tardes. Los resultados de la ecografía salieron con mi nombre mal escrito y nadie contesta el teléfono.,resultados,normal,,r05,r05-c2
+c0343,"Buen día, quiero recoger en la sede los resultados del examen de orina. ¿Qué debo hacer? Gracias.",resultados,normal,,r09,r09-c3
+c0344,Pedí la radiografía y me entregaron resultados que no son míos y nadie contesta el teléfono.,resultados,normal,,r11,r11-c2
+c0345,necesito cambiar la fecha de mi cita de medicina general. ¿qué debo hacer?,cita,normal,,c02,c02-c3
+c0346,"Hola, quiero saber si atienden con mi seguro y nadie contesta el teléfono.",trámite,normal,,t07,t07-c2
+c0347,Buenas tardes. No me llegó el recordatorio de mi cita de dermatología y necesito ayuda. Por favor.,cita,normal,,c12,c12-c1
+c0348,Busco una cita de optometría en la tarde. ¿Qué debo hacer?,cita,normal,,c11,c11-c3
+c0349,Hola. No pude asistir a mi cita de ginecología y quiero reprogramarla y necesito ayuda.,cita,normal,,c05,c05-c1
+c0350,Quiero saber el horario de atención de la sede. Quedo atento.,trámite,normal,,t09,t09-c0
+c0351,"Hola, quiero que me envíen de nuevo los resultados del examen de orina y necesito ayuda. Quedo atento.",resultados,normal,,r12,r12-c1
+c0352,"Buen día, ya no tengo dolor, solo quiero el certificado de la consulta. ¿Qué debo hacer? Gracias.",trámite,negación,,n06,n06-c3
+c0353,Buenas tardes. Quiero pedir una cita de medicina general y nadie contesta el teléfono.,cita,normal,,c01,c01-c2
+c0354,"hola, busco una cita de odontologia en la tarde. ¿que debo hacer?",cita,normal,,c11,c11-c3
+c0355,No pude asistir a mi cita de dermatología y quiero reprogramarla. Gracias.,cita,normal,,c05,c05-c0
+c0356,Los resultados de la radiografía salieron con mi nombre mal escrito y nadie contesta el teléfono.,resultados,normal,,r05,r05-c2
+c0357,"Buenas tardes. No necesito los resultados, necesito la factura de la ecografía. ¿Qué debo hacer? Gracias.",trámite,negación,,n05,n05-c3
+c0358,Hola. Necesito la factura de la consulta de ginecología y necesito ayuda. Gracias.,trámite,normal,,t06,t06-c1
+c0359,Necesito los resultados del examen de sangre para llevarlos a otro médico. Quedo atento.,resultados,normal,,r07,r07-c0
+c0360,Hola. Me dijeron que los resultados del examen de sangre estaban en tres días y no aparecen y nadie contesta el teléfono. Por favor.,resultados,normal,,r06,r06-c2
+c0361,"Buen día, quiero cancelar la cita de ginecología que tengo mañana. Gracias.",cita,normal,,c03,c03-c0
+c0362,Necesito los resultados de la ecografía para llevarlos a otro médico. ¿Me ayudan?,resultados,normal,,r07,r07-c0
+c0363,Quiero saber cuanto cuesta la consulta de odontologia. ¿Que debo hacer? Por favor.,trámite,normal,,t02,t02-c3
+c0364,Buenas tardes. Tengo un dolor abdominal insoportable. Es la segunda vez que escribo. Quedo atento.,urgencia,normal,,u12,u12-c4
+c0365,"Buenas tardes. No necesito los resultados, necesito la factura de la radiografía y nadie contesta el teléfono. ¿Me ayudan?",trámite,negación,,n05,n05-c2
+c0366,Necesito cambiar la fecha de mi cita de dermatología. ¿Qué debo hacer? Por favor.,cita,normal,,c02,c02-c3
+c0367,"Buen día, quiero pedir una cita de odontología y necesito ayuda.",cita,normal,,c01,c01-c1
+c0368,"Buen dia, quiero que me envien de nuevo los resultados del examen de orina. Por favor.",resultados,normal,,r12,r12-c0
+c0369,"Buen día, necesito cambiar la fecha de mi cita de odontología. ¿Me ayudan?",cita,normal,,c02,c02-c0
+c0370,"Hola, busco una cita de ginecología en la tarde. Gracias.",cita,normal,,c11,c11-c0
+c0371,"Buen día, necesito los resultados del examen de orina para llevarlos a otro médico. Es la segunda vez que escribo. Quedo atento.",resultados,normal,,r07,r07-c4
+c0372,"buen día, necesito los resultados de la resonancia para llevarlos a otro médico y nadie contesta el teléfono. gracias.",resultados,normal,,r07,r07-c2
+c0373,Buenas tardes. Tengo una reacción alérgica y se me está hinchando la garganta y necesito ayuda.,urgencia,normal,,u08,u08-c1
+c0374,Buenas tardes. Quiero que me envíen de nuevo los resultados del examen de orina y necesito ayuda.,resultados,normal,,r12,r12-c1
+c0375,"Buen día, mi hijo tiene fiebre muy alta y no le baja. Es la segunda vez que escribo. Por favor.",urgencia,normal,,u03,u03-c4
+c0376,Me dijeron que los resultados del examen de sangre estaban en tres días y no aparecen. ¿Qué debo hacer? Por favor.,resultados,normal,,r06,r06-c3
+c0377,"Hola, quiero poner una queja por la atención en recepción. Por favor.",trámite,normal,,t10,t10-c0
+c0378,Necesito confirmar la hora de mi cita de odontología. ¿Qué debo hacer? Quedo atento.,cita,normal,,c09,c09-c3
+c0379,Necesito una incapacidad que no me entregaron. ¿Qué debo hacer?,trámite,normal,,t11,t11-c3
+c0380,"hola, necesito una copia de los resultados del examen de sangre y nadie contesta el teléfono. quedo atento.",resultados,normal,,r03,r03-c2
+c0381,"Hola, no me llegó el recordatorio de mi cita de pediatría. ¿Qué debo hacer? Gracias.",cita,normal,,c12,c12-c3
+c0382,Quiero saber si ya están los resultados del examen de orina. ¿Me ayudan?,resultados,normal,,r01,r01-c0
+c0383,Necesito una incapacidad que no me entregaron. ¿Qué debo hacer? Gracias.,trámite,normal,,t11,t11-c3
+c0384,"hola, quiero pedir una cita de ginecología y nadie contesta el teléfono. gracias.",cita,normal,,c01,c01-c2
+c0385,Hola. El informe de la ecografía llegó incompleto y nadie contesta el teléfono.,resultados,normal,,r08,r08-c2
+c0386,Quiero agendar una consulta de optometría para mi hija.,cita,normal,,c07,c07-c0
+c0387,quiero que me envíen de nuevo los resultados de la radiografía.,resultados,normal,,r12,r12-c0
+c0388,Quiero saber si ya están los resultados de la radiografía y necesito ayuda. Quedo atento.,resultados,normal,,r01,r01-c1
+c0389,Necesito una copia de los resultados del examen de sangre y necesito ayuda.,resultados,normal,,r03,r03-c1
+c0390,Buenas tardes. Necesito la factura de la consulta de ginecología. Es la segunda vez que escribo. Gracias.,trámite,normal,,t06,t06-c4
+c0391,Quiero poner una queja por la atención en recepción. Es la segunda vez que escribo.,trámite,normal,,t10,t10-c4
+c0392,"Hola, me asignaron la cita de medicina general en una sede muy lejana y quiero otra. ¿Qué debo hacer? Por favor.",cita,normal,,c08,c08-c3
+c0393,Hola. Quiero actualizar mis datos de contacto. Quedo atento.,trámite,normal,,t04,t04-c0
+c0394,Buenas tardes. No me han llegado al correo los resultados del examen de sangre. Es la segunda vez que escribo.,resultados,normal,,r02,r02-c4
+c0395,buenas tardes. busco una cita de medicina general en la tarde y nadie contesta el teléfono.,cita,normal,,c11,c11-c2
+c0396,"Hola, tengo una reacción alérgica y se me está hinchando la garganta y necesito ayuda. Por favor.",urgencia,normal,,u08,u08-c1
+c0397,"Buen día, quiero saber si hay citas de odontología esta semana y nadie contesta el teléfono.",cita,normal,,c04,c04-c2
+c0398,Quiero que me envíen de nuevo los resultados del examen de sangre. Es la segunda vez que escribo. Gracias.,resultados,normal,,r12,r12-c4
+c0399,"Hola, quiero pedir una cita de odontología y necesito ayuda. Por favor.",cita,normal,,c01,c01-c1
+c0400,Buenas tardes. Necesito los resultados de la radiografía para llevarlos a otro médico.,resultados,normal,,r07,r07-c0
+c0401,Hola. Quiero saber si atienden con mi seguro. ¿Qué debo hacer? Gracias.,trámite,normal,,t07,t07-c3
+c0402,Necesito una cita de control de odontología y necesito ayuda. Por favor.,cita,normal,,c06,c06-c1
+c0403,"buen día, quiero inscribir a mi hijo como beneficiario y necesito ayuda. por favor.",trámite,normal,,t12,t12-c1
+c0404,Me caí y no puedo mover el brazo. ¿Qué debo hacer? ¿Me ayudan?,urgencia,normal,,u07,u07-c3
+c0405,Hola. Quiero adelantar mi cita de pediatría. Es la segunda vez que escribo. Por favor.,cita,normal,,c10,c10-c4
+c0406,"Ya no tengo dolor, solo quiero el certificado de la consulta. Es la segunda vez que escribo. Gracias.",trámite,negación,,n06,n06-c4
+c0407,"Hola, quiero agendar una consulta de dermatología para mi hija. Es la segunda vez que escribo.",cita,normal,,c07,c07-c4
+c0408,Mi papá está muy confundido y con un dolor de cabeza intenso y necesito ayuda.,urgencia,normal,,u09,u09-c1
+c0409,No me llegó el recordatorio de mi cita de pediatría. ¿Qué debo hacer?,cita,normal,,c12,c12-c3
+c0410,Quiero poner una queja por la atención en recepción. Es la segunda vez que escribo. Por favor.,trámite,normal,,t10,t10-c4
+c0411,Quiero inscribir a mi hijo como beneficiario. Es la segunda vez que escribo.,trámite,normal,,t12,t12-c4
+c0412,"Hola, no quiero una cita, solo necesito los resultados de la resonancia. ¿Qué debo hacer? Gracias.",resultados,negación,,n01,n01-c3
+c0413,Necesito una copia de mi historia clínica. Quedo atento.,trámite,normal,,t03,t03-c0
+c0414,"Buen día, no puedo esperar a la cita de dermatología: tengo un dolor fuerte en el pecho.",urgencia,negación,,n04,n04-c0
+c0415,Buenas tardes. Los resultados de la resonancia salieron con mi nombre mal escrito y necesito ayuda. Quedo atento.,resultados,normal,,r05,r05-c1
+c0416,Buenas tardes. Quiero saber el horario de atención de la sede y necesito ayuda. Quedo atento.,trámite,normal,,t09,t09-c1
+c0417,"Hola, busco una cita de odontología en la tarde. ¿Qué debo hacer? Quedo atento.",cita,normal,,c11,c11-c3
+c0418,Hola. No pude asistir a mi cita de dermatología y quiero reprogramarla. ¿Qué debo hacer? Gracias.,cita,normal,,c05,c05-c3
+c0419,"Hola, me dijeron que los resultados del examen de orina estaban en tres días y no aparecen. ¿Qué debo hacer?",resultados,normal,,r06,r06-c3
+c0420,Me cobraron dos veces el copago.,trámite,normal,,t05,t05-c0
+c0421,buenas tardes. no me han llegado al correo los resultados del examen de orina. es la segunda vez que escribo. gracias.,resultados,normal,,r02,r02-c4
+c0422,"Hola, quiero poner una queja por la atención en recepción y necesito ayuda.",trámite,normal,,t10,t10-c1
+c0423,No puedo esperar a la cita de optometría: tengo un dolor fuerte en el pecho. Es la segunda vez que escribo. Quedo atento.,urgencia,negación,,n04,n04-c4
+c0424,"Hola, quiero saber si atienden con mi seguro. Gracias.",trámite,normal,,t07,t07-c0
+c0425,Hola. Quiero actualizar mis datos de contacto y necesito ayuda. Por favor.,trámite,normal,,t04,t04-c1
+c0426,"Buen día, necesito una copia de los resultados de la resonancia. ¿Qué debo hacer? Por favor.",resultados,normal,,r03,r03-c3
+c0427,"Hola, quiero actualizar mis datos de contacto y nadie contesta el teléfono. Por favor.",trámite,normal,,t04,t04-c2
+c0428,"Buen día, quiero que me envíen de nuevo los resultados de la resonancia. ¿Qué debo hacer? Por favor.",resultados,normal,,r12,r12-c3
+c0429,No pude asistir a mi cita de odontología y quiero reprogramarla. Es la segunda vez que escribo.,cita,normal,,c05,c05-c4
+c0430,"Hola, me dijeron que los resultados de la resonancia estaban en tres días y no aparecen y necesito ayuda. ¿Me ayudan?",resultados,normal,,r06,r06-c1
+c0431,necesito una copia de mi historia clínica. gracias.,trámite,normal,,t03,t03-c0
+c0432,"Buen día, mi papá está muy confundido y con un dolor de cabeza intenso. Es la segunda vez que escribo.",urgencia,normal,,u09,u09-c4
+c0433,Buenas tardes. Necesito la factura de la consulta de dermatología. Es la segunda vez que escribo. Por favor.,trámite,normal,,t06,t06-c4
+c0434,"Buen día, quiero actualizar mis datos de contacto y necesito ayuda. Quedo atento.",trámite,normal,,t04,t04-c1
+c0435,"Hola, quiero recoger en la sede los resultados del examen de sangre y necesito ayuda. Quedo atento.",resultados,normal,,r09,r09-c1
+c0436,Necesito un certificado de asistencia a la consulta. ¿Qué debo hacer? ¿Me ayudan?,trámite,normal,,t01,t01-c3
+c0437,"Buen día, quiero saber si hay citas de ginecología esta semana. Es la segunda vez que escribo. Quedo atento.",cita,normal,,c04,c04-c4
+c0438,"Hola. No necesito los resultados, necesito la factura de la resonancia.",trámite,negación,,n05,n05-c0
+c0439,"Buen día, mi papá está muy confundido y con un dolor de cabeza intenso y necesito ayuda. ¿Me ayudan?",urgencia,normal,,u09,u09-c1
+c0440,buenas tardes. necesito una copia de mi historia clínica y necesito ayuda.,trámite,normal,,t03,t03-c1
+c0441,Quiero que me envíen de nuevo los resultados del examen de sangre. Es la segunda vez que escribo.,resultados,normal,,r12,r12-c4
+c0442,"Buen día, necesito los resultados de la ecografía para llevarlos a otro médico. ¿Qué debo hacer? Por favor.",resultados,normal,,r07,r07-c3
+c0443,"Buen día, necesito una copia de mi historia clínica. Quedo atento.",trámite,normal,,t03,t03-c0
+c0444,Hola. No me llegó el recordatorio de mi cita de ginecología. Es la segunda vez que escribo. Quedo atento.,cita,normal,,c12,c12-c4
+c0445,"Buen día, me asignaron la cita de odontología en una sede muy lejana y quiero otra. Es la segunda vez que escribo.",cita,normal,,c08,c08-c4
+c0446,Hola. Quiero cancelar la cita de medicina general que tengo mañana y nadie contesta el teléfono.,cita,normal,,c03,c03-c2
+c0447,hola. me cobraron dos veces el copago. es la segunda vez que escribo. quedo atento.,trámite,normal,,t05,t05-c4
+c0448,Hola. Quiero inscribir a mi hijo como beneficiario. ¿Qué debo hacer?,trámite,normal,,t12,t12-c3
+c0449,Me cuesta respirar desde hace una hora. ¿Que debo hacer? Quedo atento.,urgencia,normal,,u02,u02-c3
+c0450,"Buen día, necesito una copia de los resultados del examen de orina. ¿Qué debo hacer? Quedo atento.",resultados,normal,,r03,r03-c3
+c0451,"Hola, me dijeron que los resultados de la resonancia estaban en tres días y no aparecen y nadie contesta el teléfono.",resultados,normal,,r06,r06-c2
+c0452,Necesito la autorización para la resonancia y necesito ayuda.,trámite,normal,,t08,t08-c1
+c0453,"Buen día, necesito un certificado de asistencia a la consulta. ¿Qué debo hacer? ¿Me ayudan?",trámite,normal,,t01,t01-c3
+c0454,Me corté y la herida no deja de sangrar y nadie contesta el teléfono. Por favor.,urgencia,normal,,u04,u04-c2
+c0455,Hola. Quiero recoger en la sede los resultados del examen de sangre. ¿Qué debo hacer? Por favor.,resultados,normal,,r09,r09-c3
+c0456,Me asignaron la cita de ginecologia en una sede muy lejana y quiero otra. Es la segunda vez que escribo.,cita,normal,,c08,c08-c4
+c0457,Hola. Quiero cancelar la cita de odontología que tengo mañana y nadie contesta el teléfono.,cita,normal,,c03,c03-c2
+c0458,Buenas tardes. No pude asistir a mi cita de ginecología y quiero reprogramarla. Es la segunda vez que escribo.,cita,normal,,c05,c05-c4
+c0459,Quiero pedir una cita de dermatología. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c01,c01-c4
+c0460,no es una urgencia: quiero cambiar mi cita de pediatría. es la segunda vez que escribo. por favor.,cita,negación,,n02,n02-c4
+c0461,Quiero agendar una consulta de pediatría para mi hija. Por favor.,cita,normal,,c07,c07-c0
+c0462,buenas tardes. quiero inscribir a mi hijo como beneficiario. por favor.,trámite,normal,,t12,t12-c0
+c0463,Quiero poner una queja por la atención en recepción y necesito ayuda. ¿Me ayudan?,trámite,normal,,t10,t10-c1
+c0464,Buenas tardes. Me dijeron que los resultados del examen de sangre estaban en tres días y no aparecen y nadie contesta el teléfono. Gracias.,resultados,normal,,r06,r06-c2
+c0465,Quiero cancelar la cita de odontología que tengo mañana.,cita,normal,,c03,c03-c0
+c0466,"Hola, ya no tengo dolor, solo quiero el certificado de la consulta. ¿Qué debo hacer? ¿Me ayudan?",trámite,negación,,n06,n06-c3
+c0467,Necesito la autorización para el examen de sangre. Es la segunda vez que escribo. ¿Me ayudan?,trámite,normal,,t08,t08-c4
+c0468,Quiero saber si atienden con mi seguro y nadie contesta el telefono. Quedo atento.,trámite,normal,,t07,t07-c2
+c0469,No es una urgencia: quiero cambiar mi cita de optometría. Es la segunda vez que escribo. Por favor.,cita,negación,,n02,n02-c4
+c0470,"Hola, tengo una reacción alérgica y se me está hinchando la garganta. ¿Qué debo hacer? ¿Me ayudan?",urgencia,normal,,u08,u08-c3
+c0471,Hola. Necesito una copia de mi historia clínica. Quedo atento.,trámite,normal,,t03,t03-c0
+c0472,"Buen día, pedí la radiografía y me entregaron resultados que no son míos y necesito ayuda.",resultados,normal,,r11,r11-c1
+c0473,Quiero poner una queja por la atención en recepción y necesito ayuda. Gracias.,trámite,normal,,t10,t10-c1
+c0474,Hola. Me cai y no puedo mover el brazo.,urgencia,normal,,u07,u07-c0
+c0475,No puedo descargar el informe de la resonancia. ¿Qué debo hacer?,resultados,normal,,r04,r04-c3
+c0476,Hola. Necesito un certificado de asistencia a la consulta y nadie contesta el teléfono.,trámite,normal,,t01,t01-c2
+c0477,"Buen día, no necesito los resultados, necesito la factura del examen de sangre. Es la segunda vez que escribo. Por favor.",trámite,negación,,n05,n05-c4
+c0478,Quiero saber si hay citas de optometría esta semana. Es la segunda vez que escribo. Por favor.,cita,normal,,c04,c04-c4
+c0479,"Hola, los resultados de la resonancia salieron con mi nombre mal escrito y nadie contesta el teléfono. Quedo atento.",resultados,normal,,r05,r05-c2
+c0480,"Hola, el portal dice que no tengo resultados de la resonancia. Es la segunda vez que escribo.",resultados,normal,,r10,r10-c4
+c0481,Buenas tardes. Quiero recoger en la sede los resultados de la resonancia. Es la segunda vez que escribo. ¿Me ayudan?,resultados,normal,,r09,r09-c4
+c0482,Buenas tardes. Mi hijo tiene fiebre muy alta y no le baja y nadie contesta el teléfono. ¿Me ayudan?,urgencia,normal,,u03,u03-c2
+c0483,No me llegó el recordatorio de mi cita de medicina general. Es la segunda vez que escribo. Quedo atento.,cita,normal,,c12,c12-c4
+c0484,Hola. Quiero poner una queja por la atención en recepción. Es la segunda vez que escribo. Gracias.,trámite,normal,,t10,t10-c4
+c0485,Me caí y no puedo mover el brazo. Es la segunda vez que escribo. ¿Me ayudan?,urgencia,normal,,u07,u07-c4
+c0486,"Buen día, quiero cancelar la cita de pediatría que tengo mañana. ¿Qué debo hacer? ¿Me ayudan?",cita,normal,,c03,c03-c3
+c0487,"Hola, los resultados de la resonancia salieron con mi nombre mal escrito y nadie contesta el telefono.",resultados,normal,,r05,r05-c2
+c0488,"Hola, quiero que me envíen de nuevo los resultados de la resonancia. ¿Qué debo hacer?",resultados,normal,,r12,r12-c3
+c0489,Quiero saber si hay citas de pediatría esta semana y nadie contesta el teléfono.,cita,normal,,c04,c04-c2
+c0490,Buenas tardes. Busco una cita de dermatología en la tarde. Es la segunda vez que escribo. Por favor.,cita,normal,,c11,c11-c4
+c0491,Hola. Quiero adelantar mi cita de pediatría y necesito ayuda. ¿Me ayudan?,cita,normal,,c10,c10-c1
+c0492,Buenas tardes. Necesito una cita de control de pediatría. Es la segunda vez que escribo. Por favor.,cita,normal,,c06,c06-c4
+c0493,Necesito la factura de la consulta de ginecología. Es la segunda vez que escribo.,trámite,normal,,t06,t06-c4
+c0494,"Buen día, el portal dice que no tengo resultados de la resonancia y necesito ayuda. ¿Me ayudan?",resultados,normal,,r10,r10-c1
+c0495,"Hola, el informe de la ecografía llegó incompleto y necesito ayuda. Gracias.",resultados,normal,,r08,r08-c1
+c0496,Hola. Busco una cita de optometría en la tarde. ¿Qué debo hacer?,cita,normal,,c11,c11-c3
+c0497,Necesito una copia de mi historia clínica y nadie contesta el teléfono. Quedo atento.,trámite,normal,,t03,t03-c2
+c0498,"Buen día, me cobraron dos veces el copago y necesito ayuda.",trámite,normal,,t05,t05-c1
+c0499,"Hola, quiero agendar una consulta de optometría para mi hija y nadie contesta el teléfono.",cita,normal,,c07,c07-c2
+c0500,"Hola, necesito la autorización para la resonancia y nadie contesta el teléfono. Por favor.",trámite,normal,,t08,t08-c2
+c0501,Hola. Los resultados del examen de sangre salieron con mi nombre mal escrito. ¿Qué debo hacer? ¿Me ayudan?,resultados,normal,,r05,r05-c3
+c0502,Necesito un certificado de asistencia a la consulta. Es la segunda vez que escribo.,trámite,normal,,t01,t01-c4
+c0503,Hola. Quiero saber si hay citas de pediatría esta semana. Por favor.,cita,normal,,c04,c04-c0
+c0504,Buenas tardes. Quiero pedir una cita de dermatología y necesito ayuda. ¿Me ayudan?,cita,normal,,c01,c01-c1
+c0505,Quiero pedir una cita de dermatologia. Es la segunda vez que escribo.,cita,normal,,c01,c01-c4
+c0506,No es una urgencia: quiero cambiar mi cita de ginecología y nadie contesta el teléfono.,cita,negación,,n02,n02-c2
+c0507,Buenas tardes. El informe de la radiografía llegó incompleto. ¿Qué debo hacer? Gracias.,resultados,normal,,r08,r08-c3
+c0508,"Buen día, quiero que me envíen de nuevo los resultados del examen de orina y nadie contesta el teléfono.",resultados,normal,,r12,r12-c2
+c0509,"Hola, no me han llegado al correo los resultados de la ecografia y nadie contesta el telefono. Gracias.",resultados,normal,,r02,r02-c2
+c0510,"Hola, pedi la radiografia y me entregaron resultados que no son mios. ¿Que debo hacer? Por favor.",resultados,normal,,r11,r11-c3
+c0511,"Buen día, necesito una copia de los resultados de la radiografía y necesito ayuda. ¿Me ayudan?",resultados,normal,,r03,r03-c1
+c0512,Quiero saber cuanto cuesta la consulta de medicina general y nadie contesta el telefono.,trámite,normal,,t02,t02-c2
+c0513,"Hola, quiero actualizar mis datos de contacto y nadie contesta el teléfono.",trámite,normal,,t04,t04-c2
+c0514,Quiero poner una queja por la atencion en recepcion. ¿Que debo hacer?,trámite,normal,,t10,t10-c3
+c0515,"Buen dia, no quiero una cita, solo necesito los resultados del examen de sangre y necesito ayuda. Gracias.",resultados,negación,,n01,n01-c1
+c0516,Me cobraron dos veces el copago y nadie contesta el teléfono. Quedo atento.,trámite,normal,,t05,t05-c2
+c0517,No me llegó el recordatorio de mi cita de dermatología y nadie contesta el teléfono.,cita,normal,,c12,c12-c2
+c0518,"Hola, el portal dice que no tengo resultados de la ecografía.",resultados,normal,,r10,r10-c0
+c0519,Buenas tardes. Necesito cambiar la fecha de mi cita de optometria. ¿Que debo hacer?,cita,normal,,c02,c02-c3
+c0520,Quiero saber si ya están los resultados de la resonancia. Es la segunda vez que escribo.,resultados,normal,,r01,r01-c4
+c0521,Me caí y no puedo mover el brazo y necesito ayuda.,urgencia,normal,,u07,u07-c1
+c0522,El portal dice que no tengo resultados de la ecografía y nadie contesta el teléfono. Por favor.,resultados,normal,,r10,r10-c2
+c0523,quiero inscribir a mi hijo como beneficiario y necesito ayuda.,trámite,normal,,t12,t12-c1
+c0524,"Hola. No quiero una cita, solo necesito los resultados de la ecografía y necesito ayuda.",resultados,negación,,n01,n01-c1
+c0525,Necesito cambiar la fecha de mi cita de optometría. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c02,c02-c4
+c0526,"Hola, quiero saber cuánto cuesta la consulta de dermatología. Es la segunda vez que escribo. Quedo atento.",trámite,normal,,t02,t02-c4
+c0527,Quiero que un médico me explique el resultado del examen de orina. ¿Qué debo hacer? Quedo atento.,resultados,ambiguo,cita,x01,x01-c3
+c0528,Buenas tardes. Necesito un certificado de asistencia a la consulta. Es la segunda vez que escribo. Por favor.,trámite,normal,,t01,t01-c4
+c0529,"Ya no tengo dolor, solo quiero el certificado de la consulta y nadie contesta el teléfono. Quedo atento.",trámite,negación,,n06,n06-c2
+c0530,Hola. Quiero saber cuánto cuesta la consulta de pediatría. Es la segunda vez que escribo. Quedo atento.,trámite,normal,,t02,t02-c4
+c0531,"Hola, quiero saber si atienden con mi seguro y necesito ayuda. Gracias.",trámite,normal,,t07,t07-c1
+c0532,"Hola, necesito una copia de mi historia clínica y nadie contesta el teléfono.",trámite,normal,,t03,t03-c2
+c0533,Buenas tardes. No pude asistir a mi cita de medicina general y quiero reprogramarla y necesito ayuda.,cita,normal,,c05,c05-c1
+c0534,"Hola, necesito la autorización para la ecografía. Es la segunda vez que escribo. ¿Me ayudan?",trámite,normal,,t08,t08-c4
+c0535,Necesito la factura de la consulta de medicina general. ¿Me ayudan?,trámite,normal,,t06,t06-c0
+c0536,"Hola, necesito cambiar la fecha de mi cita de dermatologia y nadie contesta el telefono.",cita,normal,,c02,c02-c2
+c0537,Necesito una cita de control de ginecología y necesito ayuda.,cita,normal,,c06,c06-c1
+c0538,Hola. Quiero cancelar la cita de dermatología que tengo mañana. ¿Qué debo hacer? ¿Me ayudan?,cita,normal,,c03,c03-c3
+c0539,Me cobraron dos veces el copago. ¿Qué debo hacer? Gracias.,trámite,normal,,t05,t05-c3
+c0540,Busco una cita de ginecología en la tarde y nadie contesta el teléfono. Gracias.,cita,normal,,c11,c11-c2
+c0541,Busco una cita de dermatología en la tarde y necesito ayuda. Gracias.,cita,normal,,c11,c11-c1
+c0542,Hola. Necesito los resultados del examen de orina para llevarlos a otro médico. Es la segunda vez que escribo.,resultados,normal,,r07,r07-c4
+c0543,Buenas tardes. Necesito confirmar la hora de mi cita de medicina general. ¿Qué debo hacer? ¿Me ayudan?,cita,normal,,c09,c09-c3
+c0544,"Hola, no es una urgencia: quiero cambiar mi cita de optometría y necesito ayuda.",cita,negación,,n02,n02-c1
+c0545,"Hola, quiero pedir una cita de optometría. ¿Me ayudan?",cita,normal,,c01,c01-c0
+c0546,"hola, mi bebé respira muy rápido y no quiere comer. ¿qué debo hacer?",urgencia,normal,,u11,u11-c3
+c0547,Buenas tardes. Mi hijo tiene fiebre muy alta y no le baja. Es la segunda vez que escribo. Por favor.,urgencia,normal,,u03,u03-c4
+c0548,"Hola, el informe de la ecografía llegó incompleto y nadie contesta el teléfono. ¿Me ayudan?",resultados,normal,,r08,r08-c2
+c0549,"Hola, necesito cambiar la fecha de mi cita de optometría y necesito ayuda.",cita,normal,,c02,c02-c1
+c0550,Buenas tardes. Quiero pedir una cita de ginecologia. ¿Que debo hacer? ¿Me ayudan?,cita,normal,,c01,c01-c3
+c0551,Hola. Quiero agendar una consulta de dermatología para mi hija y necesito ayuda.,cita,normal,,c07,c07-c1
+c0552,"Buen día, el portal dice que no tengo resultados del examen de sangre. Por favor.",resultados,normal,,r10,r10-c0
+c0553,"No necesito los resultados, necesito la factura de la ecografía. ¿Qué debo hacer?",trámite,negación,,n05,n05-c3
+c0554,hola. necesito confirmar la hora de mi cita de dermatología y necesito ayuda.,cita,normal,,c09,c09-c1
+c0555,Hola. Quiero saber si hay citas de medicina general esta semana y nadie contesta el teléfono.,cita,normal,,c04,c04-c2
+c0556,Buenas tardes. No puedo descargar el informe de la ecografia. ¿Que debo hacer? Quedo atento.,resultados,normal,,r04,r04-c3
+c0557,Necesito una cita de control de optometría. Quedo atento.,cita,normal,,c06,c06-c0
+c0558,"No quiero una cita, solo necesito los resultados de la resonancia. Quedo atento.",resultados,negación,,n01,n01-c0
+c0559,Hola. No pude asistir a mi cita de odontología y quiero reprogramarla. Es la segunda vez que escribo. Quedo atento.,cita,normal,,c05,c05-c4
+c0560,Hola. Mi mamá se desmayó y no reacciona bien y nadie contesta el teléfono.,urgencia,normal,,u05,u05-c2
+c0561,"Buen día, necesito la factura de la consulta de ginecología y nadie contesta el teléfono. ¿Me ayudan?",trámite,normal,,t06,t06-c2
+c0562,Buenas tardes. Necesito la autorización para el examen de sangre y necesito ayuda. ¿Me ayudan?,trámite,normal,,t08,t08-c1
+c0563,"hola, necesito la autorización para el examen de sangre. ¿qué debo hacer? gracias.",trámite,normal,,t08,t08-c3
+c0564,Me cobraron dos veces el copago. ¿Qué debo hacer? Quedo atento.,trámite,normal,,t05,t05-c3
+c0565,"buenas tardes. ya no tengo dolor, solo quiero el certificado de la consulta. es la segunda vez que escribo.",trámite,negación,,n06,n06-c4
+c0566,Buenas tardes. No pude asistir a mi cita de ginecología y quiero reprogramarla. Gracias.,cita,normal,,c05,c05-c0
+c0567,"Hola, necesito una copia de mi historia clínica.",trámite,normal,,t03,t03-c0
+c0568,Buenas tardes. Quiero saber cuánto cuesta la consulta de ginecología y necesito ayuda.,trámite,normal,,t02,t02-c1
+c0569,No me llegó el recordatorio de mi cita de odontología. ¿Qué debo hacer?,cita,normal,,c12,c12-c3
+c0570,Buenas tardes. Mi bebé respira muy rápido y no quiere comer y necesito ayuda.,urgencia,normal,,u11,u11-c1
+c0571,Buenas tardes. No es para pedir cita: mi hijo no puede respirar bien y necesito ayuda. Quedo atento.,urgencia,negación,,n03,n03-c1
+c0572,Tengo un dolor fuerte en el pecho.,urgencia,normal,,u01,u01-c0
+c0573,necesito una copia de los resultados de la radiografía. ¿me ayudan?,resultados,normal,,r03,r03-c0
+c0574,"Hola, quiero saber si ya están los resultados de la radiografía y necesito ayuda.",resultados,normal,,r01,r01-c1
+c0575,buenas tardes. quiero adelantar mi cita de ginecología y nadie contesta el teléfono.,cita,normal,,c10,c10-c2
+c0576,"Buen día, tengo dolor desde hace una semana y quiero una cita de ginecología pronto. ¿Qué debo hacer?",cita,ambiguo,urgencia,x03,x03-c3
+c0577,Hola. Los resultados de la radiografía salieron con mi nombre mal escrito. ¿Qué debo hacer?,resultados,normal,,r05,r05-c3
+c0578,Quiero inscribir a mi hijo como beneficiario. Es la segunda vez que escribo. Por favor.,trámite,normal,,t12,t12-c4
+c0579,No pude asistir a mi cita de pediatría y quiero reprogramarla y necesito ayuda.,cita,normal,,c05,c05-c1
+c0580,Buenas tardes. No pude asistir a mi cita de ginecología y quiero reprogramarla y nadie contesta el teléfono. Gracias.,cita,normal,,c05,c05-c2
+c0581,Hola. No es una urgencia: quiero cambiar mi cita de optometría.,cita,negación,,n02,n02-c0
+c0582,"Buen día, necesito la factura de la consulta de medicina general y nadie contesta el teléfono. Por favor.",trámite,normal,,t06,t06-c2
+c0583,el portal dice que no tengo resultados del examen de sangre. gracias.,resultados,normal,,r10,r10-c0
+c0584,No me han llegado al correo los resultados de la resonancia. Por favor.,resultados,normal,,r02,r02-c0
+c0585,"Buen día, quiero saber el horario de atención de la sede y necesito ayuda.",trámite,normal,,t09,t09-c1
+c0586,Tengo un dolor fuerte en el pecho y nadie contesta el teléfono. Gracias.,urgencia,normal,,u01,u01-c2
+c0587,Buenas tardes. No es para pedir cita: mi hijo no puede respirar bien y necesito ayuda. Por favor.,urgencia,negación,,n03,n03-c1
+c0588,Quiero actualizar mis datos de contacto. ¿Me ayudan?,trámite,normal,,t04,t04-c0
+c0589,Buenas tardes. Necesito la autorización para la ecografía. Es la segunda vez que escribo. Por favor.,trámite,normal,,t08,t08-c4
+c0590,Quiero pedir una cita de pediatría y necesito ayuda. ¿Me ayudan?,cita,normal,,c01,c01-c1
+c0591,"Hola, el informe del examen de sangre llego incompleto y nadie contesta el telefono. Gracias.",resultados,normal,,r08,r08-c2
+c0592,Necesito una copia de mi historia clínica. Es la segunda vez que escribo.,trámite,normal,,t03,t03-c4
+c0593,No puedo descargar el informe de la radiografía y nadie contesta el teléfono. Quedo atento.,resultados,normal,,r04,r04-c2
+c0594,Hola. Me dijeron que los resultados de la ecografía estaban en tres días y no aparecen. ¿Qué debo hacer? Quedo atento.,resultados,normal,,r06,r06-c3
+c0595,Hola. Quiero saber si atienden con mi seguro. Es la segunda vez que escribo. ¿Me ayudan?,trámite,normal,,t07,t07-c4
+c0596,"Buen día, mi bebé respira muy rápido y no quiere comer. ¿Me ayudan?",urgencia,normal,,u11,u11-c0
+c0597,El portal dice que no tengo resultados de la resonancia.,resultados,normal,,r10,r10-c0
+c0598,Buenas tardes. Quiero saber el horario de atención de la sede y nadie contesta el teléfono. Gracias.,trámite,normal,,t09,t09-c2
+c0599,Quiero saber si hay citas de odontologia esta semana y nadie contesta el telefono. Por favor.,cita,normal,,c04,c04-c2
+c0600,Hola. No es una urgencia: quiero cambiar mi cita de optometria y nadie contesta el telefono. Por favor.,cita,negación,,n02,n02-c2
+c0601,"Hola, quiero adelantar mi cita de ginecología.",cita,normal,,c10,c10-c0
+c0602,Hola. Necesito confirmar la hora de mi cita de optometria.,cita,normal,,c09,c09-c0
+c0603,Hola. No pude asistir a mi cita de medicina general y quiero reprogramarla. ¿Qué debo hacer?,cita,normal,,c05,c05-c3
+c0604,Tengo un dolor abdominal insoportable. Es la segunda vez que escribo. Quedo atento.,urgencia,normal,,u12,u12-c4
+c0605,No me han llegado al correo los resultados de la radiografía. Es la segunda vez que escribo.,resultados,normal,,r02,r02-c4
+c0606,Me cobraron dos veces el copago. Es la segunda vez que escribo. Quedo atento.,trámite,normal,,t05,t05-c4
+c0607,Buenas tardes. Me dijeron que los resultados de la ecografía estaban en tres días y no aparecen. Es la segunda vez que escribo.,resultados,normal,,r06,r06-c4
+c0608,"Buen día, necesito una cita de control de optometría y necesito ayuda. ¿Me ayudan?",cita,normal,,c06,c06-c1
+c0609,Buenas tardes. Quiero adelantar mi cita de ginecología. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c10,c10-c4
+c0610,Necesito los resultados del examen de sangre para llevarlos a otro médico y necesito ayuda.,resultados,normal,,r07,r07-c1
+c0611,quiero actualizar mis datos de contacto. es la segunda vez que escribo.,trámite,normal,,t04,t04-c4
+c0612,Hola. Necesito renovar la fórmula de mis medicamentos. Es la segunda vez que escribo. Por favor.,trámite,ambiguo,cita,x02,x02-c4
+c0613,Buenas tardes. Quiero recoger en la sede los resultados del examen de orina. ¿Me ayudan?,resultados,normal,,r09,r09-c0
+c0614,Buenas tardes. Quiero recoger en la sede los resultados de la resonancia. ¿Qué debo hacer? Gracias.,resultados,normal,,r09,r09-c3
+c0615,"Buen día, quiero poner una queja por la atención en recepción y necesito ayuda. Por favor.",trámite,normal,,t10,t10-c1
+c0616,Quiero que me envien de nuevo los resultados de la resonancia y necesito ayuda. Por favor.,resultados,normal,,r12,r12-c1
+c0617,"buen día, estoy vomitando sangre y nadie contesta el teléfono. por favor.",urgencia,normal,,u10,u10-c2
+c0618,El portal dice que no tengo resultados del examen de sangre y nadie contesta el teléfono. Gracias.,resultados,normal,,r10,r10-c2
+c0619,quiero actualizar mis datos de contacto. ¿que debo hacer? quedo atento.,trámite,normal,,t04,t04-c3
+c0620,Hola. Quiero saber el horario de atención de la sede y necesito ayuda. Quedo atento.,trámite,normal,,t09,t09-c1
+c0621,"Hola, quiero saber si ya están los resultados de la radiografía.",resultados,normal,,r01,r01-c0
+c0622,Buenas tardes. Quiero saber si ya están los resultados del examen de sangre. ¿Qué debo hacer? Gracias.,resultados,normal,,r01,r01-c3
+c0623,"Hola, los resultados de la resonancia salieron con mi nombre mal escrito. Es la segunda vez que escribo. ¿Me ayudan?",resultados,normal,,r05,r05-c4
+c0624,"Buen día, me cobraron dos veces el copago. Por favor.",trámite,normal,,t05,t05-c0
+c0625,Necesito una copia de los resultados de la ecografía y nadie contesta el teléfono. Gracias.,resultados,normal,,r03,r03-c2
+c0626,Quiero saber cuánto cuesta la consulta de odontología. ¿Qué debo hacer? Gracias.,trámite,normal,,t02,t02-c3
+c0627,Quiero cancelar la cita de medicina general que tengo mañana y nadie contesta el teléfono.,cita,normal,,c03,c03-c2
+c0628,Hola. Necesito cambiar la fecha de mi cita de ginecología. Es la segunda vez que escribo. Gracias.,cita,normal,,c02,c02-c4
+c0629,Necesito un certificado de asistencia a la consulta y nadie contesta el teléfono.,trámite,normal,,t01,t01-c2
+c0630,Buenas tardes. Busco una cita de optometría en la tarde. Es la segunda vez que escribo. Gracias.,cita,normal,,c11,c11-c4
+c0631,"Hola, el portal dice que no tengo resultados de la radiografía. ¿Qué debo hacer? ¿Me ayudan?",resultados,normal,,r10,r10-c3
+c0632,Quiero saber si hay citas de medicina general esta semana y necesito ayuda. Quedo atento.,cita,normal,,c04,c04-c1
+c0633,"No quiero una cita, solo necesito los resultados de la ecografía y nadie contesta el teléfono.",resultados,negación,,n01,n01-c2
+c0634,"Buen día, necesito una cita de control de odontología. Es la segunda vez que escribo. Gracias.",cita,normal,,c06,c06-c4
+c0635,hola. busco una cita de odontología en la tarde. es la segunda vez que escribo. quedo atento.,cita,normal,,c11,c11-c4
+c0636,Quiero saber si atienden con mi seguro y necesito ayuda.,trámite,normal,,t07,t07-c1
+c0637,No me han llegado al correo los resultados de la radiografía y nadie contesta el teléfono. Quedo atento.,resultados,normal,,r02,r02-c2
+c0638,Buenas tardes. Quiero saber si hay citas de medicina general esta semana y necesito ayuda. Por favor.,cita,normal,,c04,c04-c1
+c0639,Me dijeron que los resultados del examen de sangre estaban en tres días y no aparecen y necesito ayuda.,resultados,normal,,r06,r06-c1
+c0640,"Buen día, quiero saber si atienden con mi seguro. ¿Qué debo hacer? Por favor.",trámite,normal,,t07,t07-c3
+c0641,Hola. Quiero saber si hay citas de dermatología esta semana. ¿Qué debo hacer? Quedo atento.,cita,normal,,c04,c04-c3
+c0642,"hola, me caí y no puedo mover el brazo. ¿qué debo hacer? por favor.",urgencia,normal,,u07,u07-c3
+c0643,"Buen día, me caí y no puedo mover el brazo. Por favor.",urgencia,normal,,u07,u07-c0
+c0644,Hola. Quiero cancelar la cita de medicina general que tengo mañana. Es la segunda vez que escribo. Quedo atento.,cita,normal,,c03,c03-c4
+c0645,quiero saber cuanto cuesta la consulta de optometria. es la segunda vez que escribo. por favor.,trámite,normal,,t02,t02-c4
+c0646,Busco una cita de medicina general en la tarde. Es la segunda vez que escribo. Quedo atento.,cita,normal,,c11,c11-c4
+c0647,"hola, no pude asistir a mi cita de pediatría y quiero reprogramarla. ¿me ayudan?",cita,normal,,c05,c05-c0
+c0648,"Buen día, el informe de la ecografía llegó incompleto. Quedo atento.",resultados,normal,,r08,r08-c0
+c0649,Buenas tardes. Necesito la factura de la consulta de dermatología. Es la segunda vez que escribo.,trámite,normal,,t06,t06-c4
+c0650,Quiero adelantar mi cita de optometría y nadie contesta el teléfono. ¿Me ayudan?,cita,normal,,c10,c10-c2
+c0651,No es para pedir cita: mi hijo no puede respirar bien y nadie contesta el teléfono. Quedo atento.,urgencia,negación,,n03,n03-c2
+c0652,"Hola, mi papa esta muy confundido y con un dolor de cabeza intenso. Por favor.",urgencia,normal,,u09,u09-c0
+c0653,"Buen día, quiero inscribir a mi hijo como beneficiario. Es la segunda vez que escribo. ¿Me ayudan?",trámite,normal,,t12,t12-c4
+c0654,"Buen día, necesito una copia de mi historia clínica. ¿Qué debo hacer? Quedo atento.",trámite,normal,,t03,t03-c3
+c0655,"Hola, necesito un certificado de asistencia a la consulta y necesito ayuda. Quedo atento.",trámite,normal,,t01,t01-c1
+c0656,Buenas tardes. Quiero que me envíen de nuevo los resultados de la resonancia.,resultados,normal,,r12,r12-c0
+c0657,"buen día, el portal dice que no tengo resultados del examen de sangre.",resultados,normal,,r10,r10-c0
+c0658,Buenas tardes. Necesito una incapacidad que no me entregaron. Es la segunda vez que escribo. Quedo atento.,trámite,normal,,t11,t11-c4
+c0659,Quiero adelantar mi cita de medicina general y nadie contesta el teléfono.,cita,normal,,c10,c10-c2
+c0660,Buenas tardes. Me dijeron que los resultados del examen de orina estaban en tres días y no aparecen y nadie contesta el teléfono. ¿Me ayudan?,resultados,normal,,r06,r06-c2
+c0661,Buenas tardes. Necesito la factura de la consulta de odontología.,trámite,normal,,t06,t06-c0
+c0662,No pude asistir a mi cita de dermatología y quiero reprogramarla. ¿Qué debo hacer? Gracias.,cita,normal,,c05,c05-c3
+c0663,buenas tardes. los resultados del examen de orina salieron con mi nombre mal escrito. es la segunda vez que escribo.,resultados,normal,,r05,r05-c4
+c0664,Necesito la autorización para el examen de orina y necesito ayuda. ¿Me ayudan?,trámite,normal,,t08,t08-c1
+c0665,necesito una copia de mi historia clínica. quedo atento.,trámite,normal,,t03,t03-c0
+c0666,Tengo una reacción alérgica y se me está hinchando la garganta. Es la segunda vez que escribo.,urgencia,normal,,u08,u08-c4
+c0667,"Buen día, necesito cambiar la fecha de mi cita de medicina general y necesito ayuda. Por favor.",cita,normal,,c02,c02-c1
+c0668,Buenas tardes. Quiero pedir una cita de odontología. Es la segunda vez que escribo. ¿Me ayudan?,cita,normal,,c01,c01-c4
+c0669,"Hola, quiero actualizar mis datos de contacto.",trámite,normal,,t04,t04-c0
+c0670,buenas tardes. necesito confirmar la hora de mi cita de optometría. es la segunda vez que escribo. quedo atento.,cita,normal,,c09,c09-c4
+c0671,"Hola, busco una cita de optometría en la tarde y nadie contesta el teléfono.",cita,normal,,c11,c11-c2
+c0672,"Hola, quiero saber si hay citas de pediatria esta semana y nadie contesta el telefono.",cita,normal,,c04,c04-c2
+c0673,Buenas tardes. Quiero saber si ya están los resultados de la radiografía. ¿Qué debo hacer? Quedo atento.,resultados,normal,,r01,r01-c3
+c0674,Quiero saber si atienden con mi seguro. Es la segunda vez que escribo. Por favor.,trámite,normal,,t07,t07-c4
+c0675,"hola, necesito la autorización para el examen de orina y necesito ayuda.",trámite,normal,,t08,t08-c1
+c0676,"Hola, me cobraron dos veces el copago y nadie contesta el teléfono. ¿Me ayudan?",trámite,normal,,t05,t05-c2
+c0677,Buenas tardes. Quiero adelantar mi cita de medicina general y nadie contesta el teléfono. Gracias.,cita,normal,,c10,c10-c2
+c0678,"Hola, los resultados de la radiografía salieron con mi nombre mal escrito y nadie contesta el teléfono.",resultados,normal,,r05,r05-c2
+c0679,"Buen día, quiero saber si hay citas de medicina general esta semana. Quedo atento.",cita,normal,,c04,c04-c0
+c0680,"Buen día, quiero saber si ya están los resultados de la radiografía y necesito ayuda.",resultados,normal,,r01,r01-c1
+c0681,Buenas tardes. Me cobraron dos veces el copago y necesito ayuda. ¿Me ayudan?,trámite,normal,,t05,t05-c1
+c0682,Buenas tardes. Quiero saber si atienden con mi seguro. ¿Qué debo hacer? Gracias.,trámite,normal,,t07,t07-c3
+c0683,Necesito una cita de control de ginecología.,cita,normal,,c06,c06-c0
+c0684,Necesito la autorización para la resonancia. ¿Qué debo hacer?,trámite,normal,,t08,t08-c3
+c0685,Necesito un certificado de asistencia a la consulta. Es la segunda vez que escribo. ¿Me ayudan?,trámite,normal,,t01,t01-c4
+c0686,"Hola, el portal dice que no tengo resultados de la ecografia. Es la segunda vez que escribo.",resultados,normal,,r10,r10-c4
+c0687,buenas tardes. no me llego el recordatorio de mi cita de dermatologia y nadie contesta el telefono. quedo atento.,cita,normal,,c12,c12-c2
+c0688,Buenas tardes. Necesito un certificado de asistencia a la consulta y necesito ayuda.,trámite,normal,,t01,t01-c1
+c0689,Buenas tardes. Mi papá está muy confundido y con un dolor de cabeza intenso. ¿Qué debo hacer? Por favor.,urgencia,normal,,u09,u09-c3
+c0690,Buenas tardes. No me llegó el recordatorio de mi cita de medicina general. Quedo atento.,cita,normal,,c12,c12-c0
+c0691,"Hola, necesito confirmar la hora de mi cita de optometría y nadie contesta el teléfono. Por favor.",cita,normal,,c09,c09-c2
+c0692,Pedí la radiografía y me entregaron resultados que no son míos y necesito ayuda. Gracias.,resultados,normal,,r11,r11-c1
+c0693,"Buen día, quiero pedir una cita de odontología. Es la segunda vez que escribo.",cita,normal,,c01,c01-c4
+c0694,Quiero saber si atienden con mi seguro. ¿Qué debo hacer? Quedo atento.,trámite,normal,,t07,t07-c3
+c0695,Hola. Quiero saber el horario de atención de la sede.,trámite,normal,,t09,t09-c0
+c0696,"Buen día, no es una urgencia: quiero cambiar mi cita de pediatría. ¿Qué debo hacer?",cita,negación,,n02,n02-c3
+c0697,"Buen día, quiero actualizar mis datos de contacto. Gracias.",trámite,normal,,t04,t04-c0
+c0698,Hola. No puedo descargar el informe de la ecografía. ¿Qué debo hacer?,resultados,normal,,r04,r04-c3
+c0699,Hola. Quiero poner una queja por la atención en recepción. Gracias.,trámite,normal,,t10,t10-c0
+c0700,Busco una cita de dermatología en la tarde. Es la segunda vez que escribo.,cita,normal,,c11,c11-c4
+c0701,Buenas tardes. Necesito la autorización para la ecografía. ¿Qué debo hacer?,trámite,normal,,t08,t08-c3
+c0702,"Hola, quiero agendar una consulta de ginecología para mi hija y necesito ayuda. Quedo atento.",cita,normal,,c07,c07-c1
+c0703,"Hola, quiero poner una queja por la atención en recepción.",trámite,normal,,t10,t10-c0
+c0704,"Hola, el portal dice que no tengo resultados del examen de sangre. ¿Qué debo hacer?",resultados,normal,,r10,r10-c3
+c0705,Necesito cambiar la fecha de mi cita de medicina general y necesito ayuda. Quedo atento.,cita,normal,,c02,c02-c1
+c0706,"Buen día, tengo un dolor abdominal insoportable. ¿Qué debo hacer? ¿Me ayudan?",urgencia,normal,,u12,u12-c3
+c0707,Necesito los resultados de la radiografía para llevarlos a otro médico. Quedo atento.,resultados,normal,,r07,r07-c0
+c0708,"Buen día, quiero saber si atienden con mi seguro y necesito ayuda. Por favor.",trámite,normal,,t07,t07-c1
+c0709,Quiero saber si hay citas de odontología esta semana y nadie contesta el teléfono. Gracias.,cita,normal,,c04,c04-c2
+c0710,Hola. Quiero cancelar la cita de ginecología que tengo mañana y nadie contesta el teléfono. Por favor.,cita,normal,,c03,c03-c2
+c0711,Hola. Necesito los resultados de la ecografía para llevarlos a otro médico y necesito ayuda.,resultados,normal,,r07,r07-c1
+c0712,Necesito la factura de la consulta de ginecología y nadie contesta el teléfono. Por favor.,trámite,normal,,t06,t06-c2
+c0713,"Hola, me dijeron que los resultados de la ecografía estaban en tres días y no aparecen y necesito ayuda. Quedo atento.",resultados,normal,,r06,r06-c1
+c0714,"Hola, tengo un dolor abdominal insoportable y necesito ayuda.",urgencia,normal,,u12,u12-c1
+c0715,"Buenas tardes. Ya no tengo dolor, solo quiero el certificado de la consulta. Es la segunda vez que escribo.",trámite,negación,,n06,n06-c4
+c0716,Me cobraron dos veces el copago y nadie contesta el teléfono. Por favor.,trámite,normal,,t05,t05-c2
+c0717,Buenas tardes. Necesito una copia de mi historia clínica y nadie contesta el teléfono. Quedo atento.,trámite,normal,,t03,t03-c2
+c0718,Necesito la factura de la consulta de ginecología. Es la segunda vez que escribo. Por favor.,trámite,normal,,t06,t06-c4
+c0719,Quiero recoger en la sede los resultados de la resonancia. Es la segunda vez que escribo.,resultados,normal,,r09,r09-c4
+c0720,Necesito confirmar la hora de mi cita de optometría. ¿Me ayudan?,cita,normal,,c09,c09-c0
+c0721,Mi papá está muy confundido y con un dolor de cabeza intenso y nadie contesta el teléfono. ¿Me ayudan?,urgencia,normal,,u09,u09-c2
+c0722,Mi hijo tiene fiebre muy alta y no le baja. ¿Qué debo hacer? Por favor.,urgencia,normal,,u03,u03-c3
+c0723,Buenas tardes. Quiero saber si ya están los resultados de la resonancia y necesito ayuda. Por favor.,resultados,normal,,r01,r01-c1
+c0724,"No necesito los resultados, necesito la factura del examen de sangre.",trámite,negación,,n05,n05-c0
+c0725,"Buen día, busco una cita de medicina general en la tarde. Gracias.",cita,normal,,c11,c11-c0
+c0726,El informe del examen de orina llegó incompleto y nadie contesta el teléfono.,resultados,normal,,r08,r08-c2
+c0727,Necesito la autorización para el examen de orina. Gracias.,trámite,normal,,t08,t08-c0
+c0728,Necesito una cita de control de pediatria y necesito ayuda. ¿Me ayudan?,cita,normal,,c06,c06-c1
+c0729,"Hola, los resultados de la ecografía salieron con mi nombre mal escrito. Es la segunda vez que escribo.",resultados,normal,,r05,r05-c4
+c0730,Me dijeron que los resultados de la resonancia estaban en tres días y no aparecen. ¿Qué debo hacer?,resultados,normal,,r06,r06-c3
+c0731,Quiero recoger en la sede los resultados de la ecografía. Es la segunda vez que escribo.,resultados,normal,,r09,r09-c4
+c0732,"Hola, el informe de la resonancia llegó incompleto. Es la segunda vez que escribo. Gracias.",resultados,normal,,r08,r08-c4
+c0733,Buenas tardes. Quiero saber cuánto cuesta la consulta de medicina general y necesito ayuda.,trámite,normal,,t02,t02-c1
+c0734,"Buen día, quiero saber cuánto cuesta la consulta de pediatría y necesito ayuda.",trámite,normal,,t02,t02-c1
+c0735,Hola. Los resultados del examen de orina salieron con mi nombre mal escrito. Por favor.,resultados,normal,,r05,r05-c0
+c0736,Buenas tardes. Necesito una copia de los resultados del examen de sangre y nadie contesta el teléfono. Gracias.,resultados,normal,,r03,r03-c2
+c0737,"Hola, estoy vomitando sangre. Es la segunda vez que escribo. Quedo atento.",urgencia,normal,,u10,u10-c4
+c0738,"Buen dia, necesito la autorizacion para la ecografia y necesito ayuda.",trámite,normal,,t08,t08-c1
+c0739,Quiero adelantar mi cita de medicina general y nadie contesta el teléfono. Gracias.,cita,normal,,c10,c10-c2
+c0740,Hola. Me dijeron que los resultados de la ecografía estaban en tres días y no aparecen. Es la segunda vez que escribo. Por favor.,resultados,normal,,r06,r06-c4
+c0741,Quiero saber si ya están los resultados de la resonancia y nadie contesta el teléfono. Gracias.,resultados,normal,,r01,r01-c2
+c0742,"Hola, mi papa esta muy confundido y con un dolor de cabeza intenso y nadie contesta el telefono. Gracias.",urgencia,normal,,u09,u09-c2
+c0743,"Hola, mi bebé respira muy rápido y no quiere comer. Es la segunda vez que escribo.",urgencia,normal,,u11,u11-c4
+c0744,Buenas tardes. Me cobraron dos veces el copago. Quedo atento.,trámite,normal,,t05,t05-c0
+c0745,"Buen día, quiero actualizar mis datos de contacto. Por favor.",trámite,normal,,t04,t04-c0
+c0746,Hola. Mi hijo tiene fiebre muy alta y no le baja. Es la segunda vez que escribo. Gracias.,urgencia,normal,,u03,u03-c4
+c0747,Necesito una incapacidad que no me entregaron y nadie contesta el teléfono.,trámite,normal,,t11,t11-c2
+c0748,"No necesito los resultados, necesito la factura de la radiografia y necesito ayuda. ¿Me ayudan?",trámite,negación,,n05,n05-c1
+c0749,Buenas tardes. Quiero pedir una cita de dermatología y necesito ayuda. Gracias.,cita,normal,,c01,c01-c1
+c0750,"Buen día, quiero cancelar la cita de odontología que tengo mañana y necesito ayuda.",cita,normal,,c03,c03-c1
+c0751,Me asignaron la cita de dermatología en una sede muy lejana y quiero otra. Por favor.,cita,normal,,c08,c08-c0
+c0752,Necesito la autorización para la ecografía y nadie contesta el teléfono. Quedo atento.,trámite,normal,,t08,t08-c2
+c0753,Hola. Quiero inscribir a mi hijo como beneficiario. Es la segunda vez que escribo.,trámite,normal,,t12,t12-c4
+c0754,"hola, pedí la resonancia y me entregaron resultados que no son míos. ¿qué debo hacer? gracias.",resultados,normal,,r11,r11-c3
+c0755,Me caí y no puedo mover el brazo.,urgencia,normal,,u07,u07-c0
+c0756,"Hola, no quiero una cita, solo necesito los resultados de la ecografía. ¿Qué debo hacer?",resultados,negación,,n01,n01-c3
+c0757,Buenas tardes. Pedí la radiografía y me entregaron resultados que no son míos. Es la segunda vez que escribo. Gracias.,resultados,normal,,r11,r11-c4
+c0758,"Buen dia, mi mama se desmayo y no reacciona bien. Quedo atento.",urgencia,normal,,u05,u05-c0
+c0759,Hola. Necesito cambiar la fecha de mi cita de optometría. Es la segunda vez que escribo. Gracias.,cita,normal,,c02,c02-c4
+c0760,"Hola, necesito una incapacidad que no me entregaron. Es la segunda vez que escribo. Gracias.",trámite,normal,,t11,t11-c4
+c0761,"Hola, tengo un dolor abdominal insoportable y nadie contesta el teléfono.",urgencia,normal,,u12,u12-c2
+c0762,Quiero saber cuanto cuesta la consulta de pediatria. ¿Que debo hacer?,trámite,normal,,t02,t02-c3
+c0763,Buenas tardes. El informe del examen de sangre llego incompleto. Es la segunda vez que escribo.,resultados,normal,,r08,r08-c4
+c0764,Buenas tardes. Tengo un dolor fuerte en el pecho. ¿Qué debo hacer?,urgencia,normal,,u01,u01-c3
+c0765,"Buen día, necesito una incapacidad que no me entregaron. Es la segunda vez que escribo. Por favor.",trámite,normal,,t11,t11-c4
+c0766,Hola. Me caí y no puedo mover el brazo y nadie contesta el teléfono. ¿Me ayudan?,urgencia,normal,,u07,u07-c2
+c0767,"Hola, quiero pedir una cita de optometría. Gracias.",cita,normal,,c01,c01-c0
+c0768,Los resultados del examen de orina salieron con mi nombre mal escrito. Es la segunda vez que escribo.,resultados,normal,,r05,r05-c4
+c0769,Buenas tardes. Me asignaron la cita de medicina general en una sede muy lejana y quiero otra. ¿Qué debo hacer?,cita,normal,,c08,c08-c3
+c0770,"Buen día, me dijeron que los resultados del examen de orina estaban en tres días y no aparecen y necesito ayuda.",resultados,normal,,r06,r06-c1
+c0771,Necesito un certificado de asistencia a la consulta y nadie contesta el teléfono. Gracias.,trámite,normal,,t01,t01-c2
+c0772,"Hola, no quiero una cita, solo necesito los resultados del examen de sangre. Es la segunda vez que escribo.",resultados,negación,,n01,n01-c4
+c0773,Quiero pedir una cita de medicina general. ¿Qué debo hacer? Gracias.,cita,normal,,c01,c01-c3
+c0774,"Buen dia, quiero recoger en la sede los resultados de la resonancia. Es la segunda vez que escribo. Por favor.",resultados,normal,,r09,r09-c4
+c0775,necesito una cita de control de pediatría y nadie contesta el teléfono. gracias.,cita,normal,,c06,c06-c2
+c0776,necesito una cita de control de dermatología.,cita,normal,,c06,c06-c0
+c0777,Quiero inscribir a mi hijo como beneficiario y nadie contesta el teléfono. Por favor.,trámite,normal,,t12,t12-c2
+c0778,Tengo dolor desde hace una semana y quiero una cita de pediatría pronto. Gracias.,cita,ambiguo,urgencia,x03,x03-c0
+c0779,Hola. Necesito la factura de la consulta de medicina general.,trámite,normal,,t06,t06-c0
+c0780,Buenas tardes. El informe de la ecografía llegó incompleto. ¿Qué debo hacer? Quedo atento.,resultados,normal,,r08,r08-c3
+c0781,Buenas tardes. Necesito la autorización para la resonancia y nadie contesta el teléfono.,trámite,normal,,t08,t08-c2
+c0782,"hola, necesito la factura de la consulta de dermatología y necesito ayuda. por favor.",trámite,normal,,t06,t06-c1
+c0783,Buenas tardes. Quiero que me envíen de nuevo los resultados de la ecografía. Es la segunda vez que escribo. Por favor.,resultados,normal,,r12,r12-c4
+c0784,Mi mama se desmayo y no reacciona bien y nadie contesta el telefono. Gracias.,urgencia,normal,,u05,u05-c2
+c0785,"Buen día, necesito la factura de la consulta de ginecología. Es la segunda vez que escribo.",trámite,normal,,t06,t06-c4
+c0786,quiero adelantar mi cita de medicina general y nadie contesta el teléfono.,cita,normal,,c10,c10-c2
+c0787,me asignaron la cita de optometría en una sede muy lejana y quiero otra. es la segunda vez que escribo.,cita,normal,,c08,c08-c4
+c0788,"Buenas tardes. No necesito los resultados, necesito la factura de la resonancia y nadie contesta el teléfono.",trámite,negación,,n05,n05-c2
+c0789,"No necesito los resultados, necesito la factura de la radiografía y nadie contesta el teléfono. Quedo atento.",trámite,negación,,n05,n05-c2
+c0790,Quiero que un médico me explique el resultado de la resonancia. ¿Qué debo hacer? ¿Me ayudan?,resultados,ambiguo,cita,x01,x01-c3
+c0791,Hola. Necesito una cita de control de pediatría y necesito ayuda.,cita,normal,,c06,c06-c1
+c0792,"Buen día, quiero agendar una consulta de ginecología para mi hija. ¿Qué debo hacer?",cita,normal,,c07,c07-c3
+c0793,me dijeron que los resultados de la resonancia estaban en tres días y no aparecen.,resultados,normal,,r06,r06-c0
+c0794,No me han llegado al correo los resultados de la radiografia. Por favor.,resultados,normal,,r02,r02-c0
+c0795,Buenas tardes. Necesito los resultados de la radiografía para llevarlos a otro médico y nadie contesta el teléfono. Quedo atento.,resultados,normal,,r07,r07-c2
+c0796,Necesito una cita de control de optometria y necesito ayuda.,cita,normal,,c06,c06-c1
+c0797,"Buen día, necesito una incapacidad que no me entregaron y necesito ayuda. ¿Me ayudan?",trámite,normal,,t11,t11-c1
+c0798,"Hola. No quiero una cita, solo necesito los resultados del examen de orina.",resultados,negación,,n01,n01-c0
+c0799,"Buen día, los resultados del examen de sangre salieron con mi nombre mal escrito. Es la segunda vez que escribo. ¿Me ayudan?",resultados,normal,,r05,r05-c4
+c0800,Quiero agendar una consulta de odontología para mi hija. ¿Qué debo hacer?,cita,normal,,c07,c07-c3

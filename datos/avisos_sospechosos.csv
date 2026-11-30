@@ -1,0 +1,701 @@
+id,aviso,clase,dificultad,alternativa,frase,grupo
+a0001,Recordatorio: Tu factura ya está disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s6
+a0002,servicio al cliente: tu saldo disponible es de 1.250.000 pesos. gracias por preferirnos.,legítimo,normal,,g15,g15-s7
+a0003,Tu clave vencio. Enviala por este medio para renovarla. Gracias por preferirnos.,sospechoso,normal,,p13,p13-s0
+a0004,Estimado cliente: Tu factura de este mes ya esta disponible.,legítimo,normal,,g03,g03-s4
+a0005,Recordatorio: Tu paquete salió hoy a reparto. Atención las 24 horas.,legítimo,normal,,g06,g06-s6
+a0006,Tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s1
+a0007,Información: Tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s3
+a0008,Servicio al cliente: Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s7
+a0009,Servicio al cliente: Tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s7
+a0010,Servicio al cliente: Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace.,sospechoso,engañoso,,k03,k03-s7
+a0011,Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace. Mensaje automático.,sospechoso,engañoso,,k01,k01-s1
+a0012,Servicio al cliente: Trabaja desde casa y gana 45.000 pesos al día. Escríbenos para empezar. Atención las 24 horas.,sospechoso,normal,,p12,p12-s7
+a0013,Tu transferencia por 380.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s0
+a0014,Hola. Tu plan se renovó automáticamente. Gracias por preferirnos.,legítimo,normal,,g13,g13-s5
+a0015,Hola. Tu turno es el siguiente. Acércate a la ventanilla. Gracias por preferirnos.,legítimo,normal,,g16,g16-s5
+a0016,Aviso: Gracias por tu compra. Guardamos el recibo en tu cuenta. Atención las 24 horas.,legítimo,normal,,g12,g12-s2
+a0017,Aviso: Tienes un reembolso pendiente de 45.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s2
+a0018,Tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s1
+a0019,Servicio al cliente: El domiciliario esta en camino.,legítimo,normal,,g11,g11-s7
+a0020,Información: Tu factura ya está disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s3
+a0021,"Aviso: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Mensaje automático.",legítimo,engañoso,,h01,h01-s2
+a0022,Estimado cliente: Gracias por tu compra. Guardamos el recibo en tu cuenta. Mensaje automatico.,legítimo,normal,,g12,g12-s4
+a0023,Información: Tu cita quedó agendada para mañana a las 3 de la tarde. Gracias por preferirnos.,legítimo,normal,,g05,g05-s3
+a0024,Servicio al cliente: Se aprobó la compra por 380.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s7
+a0025,Aviso: Tu cuenta fue bloqueada. Ingresa al enlace para reactivarla.,sospechoso,normal,,p01,p01-s2
+a0026,Tu paquete salio hoy a reparto. Gracias por preferirnos.,legítimo,normal,,g06,g06-s1
+a0027,Información: Ganaste un premio de 380.000 pesos. Reclámalo en el enlace antes de que venza. Este es un mensaje informativo.,sospechoso,normal,,p02,p02-s3
+a0028,Servicio al cliente: Detectamos un movimiento extrano. Confirma tu clave en el enlace.,sospechoso,normal,,p04,p04-s7
+a0029,"Aviso: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Línea de atención disponible.",legítimo,engañoso,,h02,h02-s2
+a0030,aviso: tu factura ya está disponible. descárgala ingresando tu clave en el enlace. atención las 24 horas.,sospechoso,engañoso,,k03,k03-s2
+a0031,Informacion: Recuerda que tu factura vence el dia 15.,legítimo,normal,,g09,g09-s3
+a0032,Estimado cliente: Tu paquete salió hoy a reparto. Este es un mensaje informativo.,legítimo,normal,,g06,g06-s4
+a0033,Informacion: Tienes un credito aprobado por 1.250.000 pesos. Paga el estudio en el enlace para recibirlo. Este es un mensaje informativo.,sospechoso,normal,,p09,p09-s3
+a0034,Hoy es el último día para pagar tu factura sin recargo. Este es un mensaje informativo.,legítimo,engañoso,,h03,h03-s0
+a0035,Tu factura de este mes ya está disponible. Línea de atención disponible.,legítimo,normal,,g03,g03-s1
+a0036,Estimado cliente: Tu factura ya está disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s4
+a0037,Se aprobó la compra por 120.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s0
+a0038,Aviso: Tu solicitud fue recibida y será atendida en tres días hábiles.,legítimo,normal,,g10,g10-s2
+a0039,Estimado cliente: Tu transferencia por 380.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s4
+a0040,Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Gracias por preferirnos.,legítimo,engañoso,,h06,h06-s1
+a0041,Estimado cliente: Tu factura de este mes ya está disponible. Gracias por preferirnos.,legítimo,normal,,g03,g03-s4
+a0042,Aviso: Tu saldo disponible es de 45.000 pesos.,legítimo,normal,,g15,g15-s2
+a0043,Servicio al cliente: Tu pedido fue entregado. Este es un mensaje informativo.,legítimo,normal,,g02,g02-s7
+a0044,Hola. Tu paquete esta retenido. Paga 120.000 pesos en el enlace para liberarlo. Atencion las 24 horas.,sospechoso,normal,,p03,p03-s5
+a0045,Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Mensaje automático.,sospechoso,normal,,p14,p14-s1
+a0046,Nunca te pediremos tu clave por mensaje ni por llamada.,legítimo,engañoso,,h04,h04-s0
+a0047,Tu cita quedó agendada para mañana a las 3 de la tarde.,legítimo,normal,,g05,g05-s1
+a0048,aviso: tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s2
+a0049,Actualizamos nuestras condiciones. Confirma tus datos en el enlace para seguir usando el servicio.,sospechoso,engañoso,,k02,k02-s1
+a0050,Hola. Tu paquete está retenido. Paga 380.000 pesos en el enlace para liberarlo. Línea de atención disponible.,sospechoso,normal,,p03,p03-s5
+a0051,Información: El domiciliario está en camino. Atención las 24 horas.,legítimo,normal,,g11,g11-s3
+a0052,Tu código de verificación es 071554. No lo compartas con nadie. Atención las 24 horas.,legítimo,normal,,g01,g01-s0
+a0053,servicio al cliente: tu turno es el siguiente. acércate a la ventanilla.,legítimo,normal,,g16,g16-s7
+a0054,Recuerda que tu factura vence el día 15. Mensaje automático.,legítimo,normal,,g09,g09-s1
+a0055,Tu plan se renovó automáticamente. Atención las 24 horas.,legítimo,normal,,g13,g13-s0
+a0056,Servicio al cliente: Tu factura de este mes ya está disponible. Atención las 24 horas.,legítimo,normal,,g03,g03-s7
+a0057,Informacion: Tu saldo disponible es de 120.000 pesos. Atencion las 24 horas.,legítimo,normal,,g15,g15-s3
+a0058,Servicio al cliente: Tu plan se renovó automáticamente. Mensaje automático.,legítimo,normal,,g13,g13-s7
+a0059,Recordatorio: Tu recarga fue exitosa. Mensaje automático.,legítimo,normal,,g08,g08-s6
+a0060,Aviso: Tu plan se renovó automáticamente. Gracias por preferirnos.,legítimo,normal,,g13,g13-s2
+a0061,Tienes un crédito aprobado por 380.000 pesos. Paga el estudio en el enlace para recibirlo.,sospechoso,normal,,p09,p09-s0
+a0062,Tienes un reembolso pendiente de 380.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s0
+a0063,Estimado cliente: Detectamos un movimiento extraño. Confirma tu clave en el enlace. Gracias por preferirnos.,sospechoso,normal,,p04,p04-s4
+a0064,Hola. Responde con tu código de verificación para no perder tu cuenta.,sospechoso,normal,,p05,p05-s5
+a0065,Tu solicitud fue recibida y será atendida en tres días hábiles. Gracias por preferirnos.,legítimo,normal,,g10,g10-s1
+a0066,Hola. Tu saldo disponible es de 380.000 pesos. Gracias por preferirnos.,legítimo,normal,,g15,g15-s5
+a0067,Aviso: Nunca te pediremos tu clave por mensaje ni por llamada. Gracias por preferirnos.,legítimo,engañoso,,h04,h04-s2
+a0068,"Recordatorio: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Atención las 24 horas.",legítimo,engañoso,,h01,h01-s6
+a0069,Servicio al cliente: Tu recarga fue exitosa. Este es un mensaje informativo.,legítimo,normal,,g08,g08-s7
+a0070,Información: Recibimos tu pago por 380.000 pesos. Mensaje automático.,legítimo,normal,,g04,g04-s3
+a0071,Estimado cliente: Tu paquete salió hoy a reparto.,legítimo,normal,,g06,g06-s4
+a0072,"Aviso: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Mensaje automático.",legítimo,engañoso,,h02,h02-s2
+a0073,Hola. Tu paquete salió hoy a reparto.,legítimo,normal,,g06,g06-s5
+a0074,"Hola. Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Gracias por preferirnos.",legítimo,engañoso,,h02,h02-s5
+a0075,recordatorio: tu clave venció. envíala por este medio para renovarla.,sospechoso,normal,,p13,p13-s6
+a0076,tienes un credito aprobado por 45.000 pesos. paga el estudio en el enlace para recibirlo. gracias por preferirnos.,sospechoso,normal,,p09,p09-s1
+a0077,Estimado cliente: Recibimos tu pago por 1.250.000 pesos.,legítimo,normal,,g04,g04-s4
+a0078,Gracias por tu compra. Guardamos el recibo en tu cuenta.,legítimo,normal,,g12,g12-s0
+a0079,Servicio al cliente: Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo. Línea de atención disponible.,sospechoso,normal,,p10,p10-s7
+a0080,Tu código de verificación es 482913. No lo compartas con nadie. Este es un mensaje informativo.,legítimo,normal,,g01,g01-s0
+a0081,Servicio al cliente: Tu recarga fue exitosa.,legítimo,normal,,g08,g08-s7
+a0082,Servicio al cliente: Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo.,sospechoso,normal,,p10,p10-s7
+a0083,"Aviso: Tu clave fue cambiada con exito. Si no fuiste tu, llama a la linea que aparece en tu tarjeta. Atencion las 24 horas.",legítimo,engañoso,,h02,h02-s2
+a0084,Aviso: Recibimos tu pago por 120.000 pesos. Línea de atención disponible.,legítimo,normal,,g04,g04-s2
+a0085,Recordatorio: El domiciliario esta en camino. Mensaje automatico.,legítimo,normal,,g11,g11-s6
+a0086,tienes un reembolso pendiente de 380.000 pesos. ingresa tus datos bancarios para recibirlo. mensaje automático.,sospechoso,normal,,p07,p07-s0
+a0087,Recordatorio: Tu cita quedó agendada para mañana a las 3 de la tarde. Mensaje automático.,legítimo,normal,,g05,g05-s6
+a0088,Aviso: Recibimos tu pago por 1.250.000 pesos. Este es un mensaje informativo.,legítimo,normal,,g04,g04-s2
+a0089,aviso: tu factura de este mes ya está disponible. mensaje automático.,legítimo,normal,,g03,g03-s2
+a0090,Informacion: Tu cita quedo agendada para manana a las 3 de la tarde.,legítimo,normal,,g05,g05-s3
+a0091,Tu factura de este mes ya está disponible. Mensaje automático.,legítimo,normal,,g03,g03-s0
+a0092,Tu plan se renovó automáticamente. Gracias por preferirnos.,legítimo,normal,,g13,g13-s0
+a0093,Hola. Detectamos un movimiento extraño. Confirma tu clave en el enlace. Atención las 24 horas.,sospechoso,normal,,p04,p04-s5
+a0094,Hola. Ganaste un premio de 380.000 pesos. Reclámalo en el enlace antes de que venza. Este es un mensaje informativo.,sospechoso,normal,,p02,p02-s5
+a0095,Recordatorio: Tu paquete está retenido. Paga 45.000 pesos en el enlace para liberarlo.,sospechoso,normal,,p03,p03-s6
+a0096,Hola. Tu paquete salió hoy a reparto. Línea de atención disponible.,legítimo,normal,,g06,g06-s5
+a0097,Hola. Ganaste un premio de 120.000 pesos. Reclámalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s5
+a0098,Aviso: Tu recarga fue exitosa. Este es un mensaje informativo.,legítimo,normal,,g08,g08-s2
+a0099,Hola. Tu plan se renovo automaticamente. Gracias por preferirnos.,legítimo,normal,,g13,g13-s5
+a0100,Recordatorio: Ultimo aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Mensaje automatico.,sospechoso,normal,,p14,p14-s6
+a0101,Tu pedido fue entregado.,legítimo,normal,,g02,g02-s1
+a0102,Recordatorio: Se aprobó la compra por 380.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s6
+a0103,Información: Tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s3
+a0104,Hola. Tu pedido fue entregado. Mensaje automático.,legítimo,normal,,g02,g02-s5
+a0105,Estimado cliente: Tu clave venció. Envíala por este medio para renovarla.,sospechoso,normal,,p13,p13-s4
+a0106,Tu turno es el siguiente. Acércate a la ventanilla. Este es un mensaje informativo.,legítimo,normal,,g16,g16-s1
+a0107,Recordatorio: Tu factura de este mes ya está disponible. Gracias por preferirnos.,legítimo,normal,,g03,g03-s6
+a0108,Servicio al cliente: Tu código de verificación es 482913. No lo compartas con nadie. Línea de atención disponible.,legítimo,normal,,g01,g01-s7
+a0109,recordatorio: tu tarjeta será cancelada hoy. actualiza tus datos en el enlace. línea de atención disponible.,sospechoso,normal,,p06,p06-s6
+a0110,Aviso: Actualizamos nuestras condiciones. Confirma tus datos en el enlace para seguir usando el servicio. Atención las 24 horas.,sospechoso,engañoso,,k02,k02-s2
+a0111,Tu factura ya está disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s1
+a0112,Información: Se aprobó la compra por 380.000 pesos con tu tarjeta. Este es un mensaje informativo.,legítimo,normal,,g07,g07-s3
+a0113,Información: Se aprobó la compra por 380.000 pesos con tu tarjeta. Atención las 24 horas.,legítimo,normal,,g07,g07-s3
+a0114,Estimado cliente: Tu solicitud fue recibida y será atendida en tres días hábiles. Atención las 24 horas.,legítimo,normal,,g10,g10-s4
+a0115,Aviso: Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Atención las 24 horas.,sospechoso,normal,,p14,p14-s2
+a0116,"Servicio al cliente: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta.",legítimo,engañoso,,h02,h02-s7
+a0117,Estimado cliente: Tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s4
+a0118,Servicio al cliente: Tu turno es el siguiente. Acércate a la ventanilla.,legítimo,normal,,g16,g16-s7
+a0119,Aviso: Tu saldo disponible es de 1.250.000 pesos. Este es un mensaje informativo.,legítimo,normal,,g15,g15-s2
+a0120,Recordatorio: Se aprobó la compra por 45.000 pesos con tu tarjeta. Mensaje automático.,legítimo,normal,,g07,g07-s6
+a0121,"Recordatorio: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta.",legítimo,engañoso,,h02,h02-s6
+a0122,Recordatorio: Tu plan se renovó automáticamente. Línea de atención disponible.,legítimo,normal,,g13,g13-s6
+a0123,Estimado cliente: Recuerda que tu factura vence el día 15. Gracias por preferirnos.,legítimo,normal,,g09,g09-s4
+a0124,Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo.,sospechoso,normal,,p10,p10-s1
+a0125,Aviso: Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Mensaje automático.,sospechoso,normal,,p14,p14-s2
+a0126,Tu cita quedó agendada para mañana a las 3 de la tarde. Este es un mensaje informativo.,legítimo,normal,,g05,g05-s1
+a0127,Tu solicitud fue recibida y será atendida en tres días hábiles.,legítimo,normal,,g10,g10-s1
+a0128,Recordatorio: Tu solicitud fue recibida y será atendida en tres días hábiles.,legítimo,normal,,g10,g10-s6
+a0129,Servicio al cliente: Gracias por tu compra. Guardamos el recibo en tu cuenta. Gracias por preferirnos.,legítimo,normal,,g12,g12-s7
+a0130,Tu turno es el siguiente. Acércate a la ventanilla. Atención las 24 horas.,legítimo,normal,,g16,g16-s1
+a0131,Información: Tu turno es el siguiente. Acércate a la ventanilla. Este es un mensaje informativo.,legítimo,normal,,g16,g16-s3
+a0132,Recordatorio: Tu plan se renovó automáticamente. Mensaje automático.,legítimo,normal,,g13,g13-s6
+a0133,Información: Nunca te pediremos tu clave por mensaje ni por llamada.,legítimo,engañoso,,h04,h04-s3
+a0134,Aviso: Tu saldo disponible es de 380.000 pesos.,legítimo,normal,,g15,g15-s2
+a0135,Hola. Gracias por tu compra. Guardamos el recibo en tu cuenta. Gracias por preferirnos.,legítimo,normal,,g12,g12-s5
+a0136,Hola. Tu solicitud fue recibida y será atendida en tres días hábiles. Línea de atención disponible.,legítimo,normal,,g10,g10-s5
+a0137,Aviso: Tu turno es el siguiente. Acércate a la ventanilla. Gracias por preferirnos.,legítimo,normal,,g16,g16-s2
+a0138,Tu factura ya está disponible. Puedes verla en el enlace. Atención las 24 horas.,legítimo,engañoso,,h05,h05-s1
+a0139,Recordatorio: Trabaja desde casa y gana 1.250.000 pesos al día. Escríbenos para empezar.,sospechoso,normal,,p12,p12-s6
+a0140,"Estimado cliente: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Gracias por preferirnos.",legítimo,engañoso,,h01,h01-s4
+a0141,Estimado cliente: Tu código de verificación es 071554. No lo compartas con nadie. Atención las 24 horas.,legítimo,normal,,g01,g01-s4
+a0142,tu recarga fue exitosa. gracias por preferirnos.,legítimo,normal,,g08,g08-s1
+a0143,Información: Se aprobó la compra por 120.000 pesos con tu tarjeta. Atención las 24 horas.,legítimo,normal,,g07,g07-s3
+a0144,Hola. Tu turno es el siguiente. Acércate a la ventanilla.,legítimo,normal,,g16,g16-s5
+a0145,Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace.,sospechoso,engañoso,,k01,k01-s1
+a0146,Información: Se aprobó la compra por 45.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s3
+a0147,Recordatorio: Tienes un reembolso pendiente de 45.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s6
+a0148,Información: Tu factura de este mes ya está disponible. Gracias por preferirnos.,legítimo,normal,,g03,g03-s3
+a0149,Aviso: Tu clave vencio. Enviala por este medio para renovarla.,sospechoso,normal,,p13,p13-s2
+a0150,Recordatorio: Tu turno es el siguiente. Acércate a la ventanilla. Atención las 24 horas.,legítimo,normal,,g16,g16-s6
+a0151,Estimado cliente: Tu paquete está retenido. Paga 380.000 pesos en el enlace para liberarlo. Este es un mensaje informativo.,sospechoso,normal,,p03,p03-s4
+a0152,Estimado cliente: Se aprobó la compra por 1.250.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s4
+a0153,Información: Gracias por tu compra. Guardamos el recibo en tu cuenta. Línea de atención disponible.,legítimo,normal,,g12,g12-s3
+a0154,Aviso: Tu recarga fue exitosa.,legítimo,normal,,g08,g08-s2
+a0155,"Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Línea de atención disponible.",legítimo,engañoso,,h01,h01-s1
+a0156,Información: Hoy es el último día para pagar tu factura sin recargo. Mensaje automático.,legítimo,engañoso,,h03,h03-s3
+a0157,Estimado cliente: Tu solicitud fue recibida y será atendida en tres días hábiles.,legítimo,normal,,g10,g10-s4
+a0158,aviso: recuerda que tu factura vence el día 15. línea de atención disponible.,legítimo,normal,,g09,g09-s2
+a0159,Información: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Este es un mensaje informativo.,legítimo,engañoso,,h06,h06-s3
+a0160,Estimado cliente: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Atención las 24 horas.,legítimo,engañoso,,h06,h06-s4
+a0161,Aviso: Gracias por tu compra. Guardamos el recibo en tu cuenta. Gracias por preferirnos.,legítimo,normal,,g12,g12-s2
+a0162,Servicio al cliente: Tu código de verificación es 482913. No lo compartas con nadie. Gracias por preferirnos.,legítimo,normal,,g01,g01-s7
+a0163,El domiciliario está en camino. Atención las 24 horas.,legítimo,normal,,g11,g11-s1
+a0164,Servicio al cliente: Tu transferencia por 1.250.000 pesos fue exitosa. Atención las 24 horas.,legítimo,normal,,g14,g14-s7
+a0165,Tu factura tiene un recargo. Evita el corte pagando en el enlace.,sospechoso,normal,,p11,p11-s0
+a0166,Estimado cliente: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Línea de atención disponible.,legítimo,engañoso,,h06,h06-s4
+a0167,Servicio al cliente: Nunca te pediremos tu clave por mensaje ni por llamada. Este es un mensaje informativo.,legítimo,engañoso,,h04,h04-s7
+a0168,Tu transferencia por 1.250.000 pesos fue exitosa. Gracias por preferirnos.,legítimo,normal,,g14,g14-s0
+a0169,Información: Hoy es el último día para pagar tu factura sin recargo. Gracias por preferirnos.,legítimo,engañoso,,h03,h03-s3
+a0170,Tu recarga fue exitosa. Atencion las 24 horas.,legítimo,normal,,g08,g08-s0
+a0171,Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Línea de atención disponible.,legítimo,engañoso,,h06,h06-s0
+a0172,Estimado cliente: Hoy es el último día para pagar tu factura sin recargo. Atención las 24 horas.,legítimo,engañoso,,h03,h03-s4
+a0173,Tu solicitud fue recibida y será atendida en tres días hábiles. Mensaje automático.,legítimo,normal,,g10,g10-s1
+a0174,Ganaste un premio de 45.000 pesos. Reclámalo en el enlace antes de que venza. Línea de atención disponible.,sospechoso,normal,,p02,p02-s1
+a0175,Servicio al cliente: Hoy es el último día para pagar tu factura sin recargo. Atención las 24 horas.,legítimo,engañoso,,h03,h03-s7
+a0176,Nunca te pediremos tu clave por mensaje ni por llamada. Atención las 24 horas.,legítimo,engañoso,,h04,h04-s1
+a0177,Recordatorio: Tienes un crédito aprobado por 1.250.000 pesos. Paga el estudio en el enlace para recibirlo. Atención las 24 horas.,sospechoso,normal,,p09,p09-s6
+a0178,Información: Tu código de verificación es 071554. No lo compartas con nadie. Mensaje automático.,legítimo,normal,,g01,g01-s3
+a0179,Tu clave venció. Envíala por este medio para renovarla. Este es un mensaje informativo.,sospechoso,normal,,p13,p13-s1
+a0180,Información: Tu solicitud fue recibida y será atendida en tres días hábiles. Gracias por preferirnos.,legítimo,normal,,g10,g10-s3
+a0181,Estimado cliente: Tu código de verificación es 482913. No lo compartas con nadie. Este es un mensaje informativo.,legítimo,normal,,g01,g01-s4
+a0182,Recordatorio: Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s6
+a0183,Recordatorio: Recibimos tu pago por 45.000 pesos. Gracias por preferirnos.,legítimo,normal,,g04,g04-s6
+a0184,Aviso: Tu recarga fue exitosa. Mensaje automático.,legítimo,normal,,g08,g08-s2
+a0185,Recordatorio: Tu factura tiene un recargo. Evita el corte pagando en el enlace.,sospechoso,normal,,p11,p11-s6
+a0186,Información: Tienes un crédito aprobado por 120.000 pesos. Paga el estudio en el enlace para recibirlo.,sospechoso,normal,,p09,p09-s3
+a0187,Estimado cliente: Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s4
+a0188,Tu turno es el siguiente. Acércate a la ventanilla.,legítimo,normal,,g16,g16-s0
+a0189,Hola. Detectamos un movimiento extraño. Confirma tu clave en el enlace.,sospechoso,normal,,p04,p04-s5
+a0190,Estimado cliente: Tu codigo de verificacion es 650038. No lo compartas con nadie. Gracias por preferirnos.,legítimo,normal,,g01,g01-s4
+a0191,Recordatorio: Tu factura ya está disponible. Puedes verla en el enlace. Mensaje automático.,legítimo,engañoso,,h05,h05-s6
+a0192,Servicio al cliente: Tu turno es el siguiente. Acércate a la ventanilla. Gracias por preferirnos.,legítimo,normal,,g16,g16-s7
+a0193,Recibimos tu pago por 45.000 pesos. Línea de atención disponible.,legítimo,normal,,g04,g04-s0
+a0194,Aviso: Tu cita quedó agendada para mañana a las 3 de la tarde. Gracias por preferirnos.,legítimo,normal,,g05,g05-s2
+a0195,"Recordatorio: Tu clave fue cambiada con exito. Si no fuiste tu, llama a la linea que aparece en tu tarjeta. Gracias por preferirnos.",legítimo,engañoso,,h02,h02-s6
+a0196,Hola. Tu transferencia por 120.000 pesos fue exitosa. Gracias por preferirnos.,legítimo,normal,,g14,g14-s5
+a0197,Hola. Tienes un reembolso pendiente de 1.250.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s5
+a0198,"Información: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta.",legítimo,engañoso,,h02,h02-s3
+a0199,Estimado cliente: Tu código de verificación es 482913. No lo compartas con nadie. Mensaje automático.,legítimo,normal,,g01,g01-s4
+a0200,Tu recarga fue exitosa.,legítimo,normal,,g08,g08-s0
+a0201,Hola. Nunca te pediremos tu clave por mensaje ni por llamada. Este es un mensaje informativo.,legítimo,engañoso,,h04,h04-s5
+a0202,Servicio al cliente: Tu plan se renovó automáticamente. Este es un mensaje informativo.,legítimo,normal,,g13,g13-s7
+a0203,Hola. Tu cita quedó agendada para mañana a las 3 de la tarde. Atención las 24 horas.,legítimo,normal,,g05,g05-s5
+a0204,Tu código de verificación es 936201. No lo compartas con nadie. Este es un mensaje informativo.,legítimo,normal,,g01,g01-s1
+a0205,Información: Tu transferencia por 380.000 pesos fue exitosa. Línea de atención disponible.,legítimo,normal,,g14,g14-s3
+a0206,Información: Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo.,sospechoso,normal,,p08,p08-s3
+a0207,Estimado cliente: Tu paquete salió hoy a reparto. Mensaje automático.,legítimo,normal,,g06,g06-s4
+a0208,Nunca te pediremos tu clave por mensaje ni por llamada. Línea de atención disponible.,legítimo,engañoso,,h04,h04-s1
+a0209,Informacion: Fuiste seleccionado para un subsidio. Envia la foto de tu documento para recibirlo.,sospechoso,normal,,p10,p10-s3
+a0210,Responde con tu código de verificación para no perder tu cuenta. Línea de atención disponible.,sospechoso,normal,,p05,p05-s1
+a0211,Hola. Tienes un saldo a favor de 120.000 pesos. Indícanos el número de tu tarjeta para devolverlo.,sospechoso,engañoso,,k04,k04-s5
+a0212,Aviso: Ganaste un premio de 120.000 pesos. Reclamalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s2
+a0213,Aviso: Tu paquete salió hoy a reparto. Este es un mensaje informativo.,legítimo,normal,,g06,g06-s2
+a0214,estimado cliente: tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s4
+a0215,Hola. Tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s5
+a0216,Hola. Nunca te pediremos tu clave por mensaje ni por llamada.,legítimo,engañoso,,h04,h04-s5
+a0217,Estimado cliente: Hoy es el último día para pagar tu factura sin recargo. Línea de atención disponible.,legítimo,engañoso,,h03,h03-s4
+a0218,Información: Tu solicitud fue recibida y será atendida en tres días hábiles.,legítimo,normal,,g10,g10-s3
+a0219,el domiciliario está en camino. este es un mensaje informativo.,legítimo,normal,,g11,g11-s1
+a0220,recordatorio: responde con tu código de verificación para no perder tu cuenta.,sospechoso,normal,,p05,p05-s6
+a0221,Información: Tu solicitud fue recibida y será atendida en tres días hábiles. Atención las 24 horas.,legítimo,normal,,g10,g10-s3
+a0222,Recordatorio: El domiciliario está en camino.,legítimo,normal,,g11,g11-s6
+a0223,Hola. Tu cuenta fue bloqueada. Ingresa al enlace para reactivarla.,sospechoso,normal,,p01,p01-s5
+a0224,Hola. Se aprobó la compra por 380.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s5
+a0225,Recordatorio: Gracias por tu compra. Guardamos el recibo en tu cuenta.,legítimo,normal,,g12,g12-s6
+a0226,Aviso: Trabaja desde casa y gana 120.000 pesos al día. Escríbenos para empezar. Mensaje automático.,sospechoso,normal,,p12,p12-s2
+a0227,Hola. Tu transferencia por 45.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s5
+a0228,Aviso: Recibimos tu pago por 45.000 pesos. Gracias por preferirnos.,legítimo,normal,,g04,g04-s2
+a0229,Servicio al cliente: Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace.,sospechoso,engañoso,,k01,k01-s7
+a0230,Hola. Tu turno es el siguiente. Acércate a la ventanilla. Este es un mensaje informativo.,legítimo,normal,,g16,g16-s5
+a0231,Tu cita quedo agendada para manana a las 3 de la tarde. Mensaje automatico.,legítimo,normal,,g05,g05-s0
+a0232,Aviso: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Atención las 24 horas.,legítimo,engañoso,,h06,h06-s2
+a0233,Recordatorio: Hoy es el último día para pagar tu factura sin recargo.,legítimo,engañoso,,h03,h03-s6
+a0234,"Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta.",legítimo,engañoso,,h02,h02-s0
+a0235,Estimado cliente: Tienes un reembolso pendiente de 45.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s4
+a0236,Hola. El domiciliario está en camino. Línea de atención disponible.,legítimo,normal,,g11,g11-s5
+a0237,Tu paquete está retenido. Paga 380.000 pesos en el enlace para liberarlo.,sospechoso,normal,,p03,p03-s0
+a0238,Estimado cliente: Tu pedido fue entregado. Mensaje automático.,legítimo,normal,,g02,g02-s4
+a0239,Recordatorio: Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace. Línea de atención disponible.,sospechoso,engañoso,,k01,k01-s6
+a0240,Aviso: Tu plan se renovó automáticamente. Atención las 24 horas.,legítimo,normal,,g13,g13-s2
+a0241,servicio al cliente: tu factura de este mes ya está disponible. atención las 24 horas.,legítimo,normal,,g03,g03-s7
+a0242,Informacion: El domiciliario esta en camino.,legítimo,normal,,g11,g11-s3
+a0243,Aviso: Tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s2
+a0244,Hola. Responde con tu código de verificación para no perder tu cuenta. Línea de atención disponible.,sospechoso,normal,,p05,p05-s5
+a0245,Gracias por tu compra. Guardamos el recibo en tu cuenta. Mensaje automático.,legítimo,normal,,g12,g12-s1
+a0246,Aviso: Tu factura ya está disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s2
+a0247,Aviso: Tu cita quedó agendada para mañana a las 3 de la tarde. Mensaje automático.,legítimo,normal,,g05,g05-s2
+a0248,tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s0
+a0249,Nunca te pediremos tu clave por mensaje ni por llamada. Gracias por preferirnos.,legítimo,engañoso,,h04,h04-s1
+a0250,Recordatorio: Se aprobó la compra por 45.000 pesos con tu tarjeta. Atención las 24 horas.,legítimo,normal,,g07,g07-s6
+a0251,Recordatorio: Tu clave venció. Envíala por este medio para renovarla. Atención las 24 horas.,sospechoso,normal,,p13,p13-s6
+a0252,"Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje.",legítimo,engañoso,,h01,h01-s1
+a0253,Recordatorio: Actualizamos nuestras condiciones. Confirma tus datos en el enlace para seguir usando el servicio. Este es un mensaje informativo.,sospechoso,engañoso,,k02,k02-s6
+a0254,información: tu paquete está retenido. paga 45.000 pesos en el enlace para liberarlo. mensaje automático.,sospechoso,normal,,p03,p03-s3
+a0255,recordatorio: tu solicitud fue recibida y sera atendida en tres dias habiles.,legítimo,normal,,g10,g10-s6
+a0256,Estimado cliente: Tienes un crédito aprobado por 120.000 pesos. Paga el estudio en el enlace para recibirlo. Línea de atención disponible.,sospechoso,normal,,p09,p09-s4
+a0257,Servicio al cliente: Detectamos un movimiento extraño. Confirma tu clave en el enlace. Línea de atención disponible.,sospechoso,normal,,p04,p04-s7
+a0258,Información: Tu código de verificación es 482913. No lo compartas con nadie. Mensaje automático.,legítimo,normal,,g01,g01-s3
+a0259,Estimado cliente: Tu recarga fue exitosa.,legítimo,normal,,g08,g08-s4
+a0260,Información: Tu cita quedó agendada para mañana a las 3 de la tarde.,legítimo,normal,,g05,g05-s3
+a0261,Tu factura ya está disponible. Puedes verla en el enlace. Este es un mensaje informativo.,legítimo,engañoso,,h05,h05-s1
+a0262,Servicio al cliente: Tu código de verificación es 650038. No lo compartas con nadie.,legítimo,normal,,g01,g01-s7
+a0263,"Recordatorio: Tu clave fue cambiada con exito. Si no fuiste tu, llama a la linea que aparece en tu tarjeta.",legítimo,engañoso,,h02,h02-s6
+a0264,Servicio al cliente: Tu transferencia por 45.000 pesos fue exitosa. Gracias por preferirnos.,legítimo,normal,,g14,g14-s7
+a0265,Hola. Tu saldo disponible es de 120.000 pesos. Línea de atención disponible.,legítimo,normal,,g15,g15-s5
+a0266,Hola. Tu transferencia por 1.250.000 pesos fue exitosa. Gracias por preferirnos.,legítimo,normal,,g14,g14-s5
+a0267,Hola. Gracias por tu compra. Guardamos el recibo en tu cuenta. Este es un mensaje informativo.,legítimo,normal,,g12,g12-s5
+a0268,Hola. El domiciliario está en camino. Gracias por preferirnos.,legítimo,normal,,g11,g11-s5
+a0269,Hola. Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace. Gracias por preferirnos.,sospechoso,engañoso,,k01,k01-s5
+a0270,Hoy es el último día para pagar tu factura sin recargo.,legítimo,engañoso,,h03,h03-s0
+a0271,Aviso: Tu transferencia por 120.000 pesos fue exitosa. Mensaje automático.,legítimo,normal,,g14,g14-s2
+a0272,Estimado cliente: Fuiste seleccionado para un subsidio. Envia la foto de tu documento para recibirlo. Este es un mensaje informativo.,sospechoso,normal,,p10,p10-s4
+a0273,Recordatorio: Tu turno es el siguiente. Acercate a la ventanilla. Mensaje automatico.,legítimo,normal,,g16,g16-s6
+a0274,El domiciliario está en camino.,legítimo,normal,,g11,g11-s0
+a0275,hola. tu línea será suspendida hoy. dicta el código que te enviamos para evitarlo.,sospechoso,normal,,p08,p08-s5
+a0276,Recuerda que tu factura vence el día 15. Gracias por preferirnos.,legítimo,normal,,g09,g09-s1
+a0277,Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Gracias por preferirnos.,sospechoso,engañoso,,k03,k03-s1
+a0278,Recordatorio: Nunca te pediremos tu clave por mensaje ni por llamada. Gracias por preferirnos.,legítimo,engañoso,,h04,h04-s6
+a0279,Aviso: Tu turno es el siguiente. Acércate a la ventanilla. Línea de atención disponible.,legítimo,normal,,g16,g16-s2
+a0280,Servicio al cliente: Tu saldo disponible es de 380.000 pesos. Línea de atención disponible.,legítimo,normal,,g15,g15-s7
+a0281,Información: Tu factura de este mes ya está disponible. Este es un mensaje informativo.,legítimo,normal,,g03,g03-s3
+a0282,Hola. Tu factura ya está disponible. Puedes verla en el enlace. Línea de atención disponible.,legítimo,engañoso,,h05,h05-s5
+a0283,"servicio al cliente: tu clave fue cambiada con exito. si no fuiste tu, llama a la linea que aparece en tu tarjeta. este es un mensaje informativo.",legítimo,engañoso,,h02,h02-s7
+a0284,Recordatorio: Se aprobo la compra por 120.000 pesos con tu tarjeta. Linea de atencion disponible.,legítimo,normal,,g07,g07-s6
+a0285,Recordatorio: Ganaste un premio de 120.000 pesos. Reclámalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s6
+a0286,Estimado cliente: Ganaste un premio de 380.000 pesos. Reclámalo en el enlace antes de que venza. Atención las 24 horas.,sospechoso,normal,,p02,p02-s4
+a0287,Hola. Tu codigo de verificacion es 650038. No lo compartas con nadie.,legítimo,normal,,g01,g01-s5
+a0288,Servicio al cliente: Tu factura ya está disponible. Puedes verla en el enlace. Mensaje automático.,legítimo,engañoso,,h05,h05-s7
+a0289,Servicio al cliente: Recibimos tu pago por 380.000 pesos. Atención las 24 horas.,legítimo,normal,,g04,g04-s7
+a0290,Información: Hoy es el último día para pagar tu factura sin recargo. Este es un mensaje informativo.,legítimo,engañoso,,h03,h03-s3
+a0291,Información: Tu cita quedó agendada para mañana a las 3 de la tarde. Línea de atención disponible.,legítimo,normal,,g05,g05-s3
+a0292,estimado cliente: tu recarga fue exitosa.,legítimo,normal,,g08,g08-s4
+a0293,"Estimado cliente: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Atención las 24 horas.",legítimo,engañoso,,h01,h01-s4
+a0294,Estimado cliente: Ganaste un premio de 380.000 pesos. Reclamalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s4
+a0295,Información: Tu saldo disponible es de 1.250.000 pesos.,legítimo,normal,,g15,g15-s3
+a0296,Responde con tu código de verificación para no perder tu cuenta. Atención las 24 horas.,sospechoso,normal,,p05,p05-s0
+a0297,Aviso: Tu código de verificación es 936201. No lo compartas con nadie. Línea de atención disponible.,legítimo,normal,,g01,g01-s2
+a0298,Estimado cliente: Ganaste un premio de 45.000 pesos. Reclámalo en el enlace antes de que venza. Mensaje automático.,sospechoso,normal,,p02,p02-s4
+a0299,Aviso: Tu solicitud fue recibida y será atendida en tres días hábiles. Línea de atención disponible.,legítimo,normal,,g10,g10-s2
+a0300,Hola. Recibimos tu pago por 45.000 pesos. Línea de atención disponible.,legítimo,normal,,g04,g04-s5
+a0301,Servicio al cliente: Tu factura ya esta disponible. Descargala ingresando tu clave en el enlace.,sospechoso,engañoso,,k03,k03-s7
+a0302,Información: Tu saldo disponible es de 380.000 pesos.,legítimo,normal,,g15,g15-s3
+a0303,Tu factura ya está disponible. Puedes verla en el enlace. Gracias por preferirnos.,legítimo,engañoso,,h05,h05-s1
+a0304,Tu paquete salió hoy a reparto. Gracias por preferirnos.,legítimo,normal,,g06,g06-s0
+a0305,Estimado cliente: Tu codigo de verificacion es 650038. No lo compartas con nadie. Linea de atencion disponible.,legítimo,normal,,g01,g01-s4
+a0306,Aviso: Tu clave venció. Envíala por este medio para renovarla. Mensaje automático.,sospechoso,normal,,p13,p13-s2
+a0307,Recordatorio: Recibimos tu pago por 380.000 pesos.,legítimo,normal,,g04,g04-s6
+a0308,Información: Ganaste un premio de 120.000 pesos. Reclámalo en el enlace antes de que venza. Línea de atención disponible.,sospechoso,normal,,p02,p02-s3
+a0309,aviso: último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. mensaje automático.,sospechoso,normal,,p14,p14-s2
+a0310,Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace. Línea de atención disponible.,sospechoso,engañoso,,k01,k01-s1
+a0311,Servicio al cliente: Tu plan se renovo automaticamente. Este es un mensaje informativo.,legítimo,normal,,g13,g13-s7
+a0312,Tu saldo disponible es de 45.000 pesos.,legítimo,normal,,g15,g15-s0
+a0313,Información: Tu factura tiene un recargo. Evita el corte pagando en el enlace. Mensaje automático.,sospechoso,normal,,p11,p11-s3
+a0314,Tienes un saldo a favor de 120.000 pesos. Indícanos el número de tu tarjeta para devolverlo. Gracias por preferirnos.,sospechoso,engañoso,,k04,k04-s1
+a0315,Servicio al cliente: Tu turno es el siguiente. Acércate a la ventanilla. Este es un mensaje informativo.,legítimo,normal,,g16,g16-s7
+a0316,Información: Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Gracias por preferirnos.,sospechoso,engañoso,,k03,k03-s3
+a0317,Recordatorio: Tu código de verificación es 071554. No lo compartas con nadie. Mensaje automático.,legítimo,normal,,g01,g01-s6
+a0318,Información: Tu factura de este mes ya está disponible. Mensaje automático.,legítimo,normal,,g03,g03-s3
+a0319,Servicio al cliente: Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Línea de atención disponible.,sospechoso,normal,,p14,p14-s7
+a0320,Información: Tienes un crédito aprobado por 45.000 pesos. Paga el estudio en el enlace para recibirlo. Atención las 24 horas.,sospechoso,normal,,p09,p09-s3
+a0321,aviso: tienes un saldo a favor de 45.000 pesos. indícanos el número de tu tarjeta para devolverlo.,sospechoso,engañoso,,k04,k04-s2
+a0322,Estimado cliente: Recuerda que tu factura vence el día 15. Mensaje automático.,legítimo,normal,,g09,g09-s4
+a0323,Información: Tienes un reembolso pendiente de 120.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s3
+a0324,Recordatorio: Ganaste un premio de 380.000 pesos. Reclámalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s6
+a0325,Recordatorio: Tu plan se renovó automáticamente. Atención las 24 horas.,legítimo,normal,,g13,g13-s6
+a0326,Tu recarga fue exitosa. Gracias por preferirnos.,legítimo,normal,,g08,g08-s1
+a0327,Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Gracias por preferirnos.,sospechoso,normal,,p14,p14-s1
+a0328,Servicio al cliente: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Atención las 24 horas.,legítimo,engañoso,,h06,h06-s7
+a0329,Informacion: Tu paquete salio hoy a reparto. Atencion las 24 horas.,legítimo,normal,,g06,g06-s3
+a0330,Recordatorio: Tu transferencia por 120.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s6
+a0331,Tienes un crédito aprobado por 45.000 pesos. Paga el estudio en el enlace para recibirlo.,sospechoso,normal,,p09,p09-s1
+a0332,Recordatorio: Tu transferencia por 1.250.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s6
+a0333,Estimado cliente: Se aprobó la compra por 380.000 pesos con tu tarjeta. Gracias por preferirnos.,legítimo,normal,,g07,g07-s4
+a0334,Información: Tu transferencia por 45.000 pesos fue exitosa. Este es un mensaje informativo.,legítimo,normal,,g14,g14-s3
+a0335,Aviso: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento.,legítimo,engañoso,,h06,h06-s2
+a0336,información: tu plan se renovó automáticamente. atención las 24 horas.,legítimo,normal,,g13,g13-s3
+a0337,tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s0
+a0338,Tu código de verificación es 650038. No lo compartas con nadie. Atención las 24 horas.,legítimo,normal,,g01,g01-s0
+a0339,Información: Responde con tu código de verificación para no perder tu cuenta. Este es un mensaje informativo.,sospechoso,normal,,p05,p05-s3
+a0340,hola. detectamos un movimiento extraño. confirma tu clave en el enlace. este es un mensaje informativo.,sospechoso,normal,,p04,p04-s5
+a0341,Informacion: Tu paquete salio hoy a reparto.,legítimo,normal,,g06,g06-s3
+a0342,Hola. Se aprobó la compra por 1.250.000 pesos con tu tarjeta. Atención las 24 horas.,legítimo,normal,,g07,g07-s5
+a0343,Aviso: Tu turno es el siguiente. Acercate a la ventanilla. Mensaje automatico.,legítimo,normal,,g16,g16-s2
+a0344,Aviso: Tu transferencia por 380.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s2
+a0345,Información: Tu pedido fue entregado.,legítimo,normal,,g02,g02-s3
+a0346,Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Este es un mensaje informativo.,legítimo,engañoso,,h06,h06-s0
+a0347,información: ganaste un premio de 1.250.000 pesos. reclámalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s3
+a0348,recordatorio: tu código de verificación es 482913. no lo compartas con nadie. atención las 24 horas.,legítimo,normal,,g01,g01-s6
+a0349,Recordatorio: Tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s6
+a0350,Recordatorio: Nunca te pediremos tu clave por mensaje ni por llamada. Línea de atención disponible.,legítimo,engañoso,,h04,h04-s6
+a0351,tu factura ya está disponible. puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s0
+a0352,Estimado cliente: Se aprobó la compra por 45.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s4
+a0353,Tu factura de este mes ya está disponible. Gracias por preferirnos.,legítimo,normal,,g03,g03-s1
+a0354,Servicio al cliente: Hoy es el último día para pagar tu factura sin recargo. Gracias por preferirnos.,legítimo,engañoso,,h03,h03-s7
+a0355,Recordatorio: Se aprobó la compra por 1.250.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s6
+a0356,Recibimos tu pago por 45.000 pesos. Gracias por preferirnos.,legítimo,normal,,g04,g04-s0
+a0357,Aviso: Gracias por tu compra. Guardamos el recibo en tu cuenta. Este es un mensaje informativo.,legítimo,normal,,g12,g12-s2
+a0358,Estimado cliente: Tu factura tiene un recargo. Evita el corte pagando en el enlace.,sospechoso,normal,,p11,p11-s4
+a0359,El domiciliario esta en camino. Atencion las 24 horas.,legítimo,normal,,g11,g11-s0
+a0360,Aviso: Tu plan se renovó automáticamente. Este es un mensaje informativo.,legítimo,normal,,g13,g13-s2
+a0361,Información: Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s3
+a0362,Hola. Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Atención las 24 horas.,sospechoso,engañoso,,k03,k03-s5
+a0363,Hola. Tu solicitud fue recibida y será atendida en tres días hábiles.,legítimo,normal,,g10,g10-s5
+a0364,"Tu clave fue cambiada con exito. Si no fuiste tu, llama a la linea que aparece en tu tarjeta. Atencion las 24 horas.",legítimo,engañoso,,h02,h02-s0
+a0365,Recibimos tu pago por 45.000 pesos.,legítimo,normal,,g04,g04-s0
+a0366,Tu transferencia por 120.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s1
+a0367,Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo. Mensaje automático.,sospechoso,normal,,p10,p10-s0
+a0368,Estimado cliente: El domiciliario está en camino.,legítimo,normal,,g11,g11-s4
+a0369,servicio al cliente: responde con tu código de verificación para no perder tu cuenta. atención las 24 horas.,sospechoso,normal,,p05,p05-s7
+a0370,Aviso: El domiciliario está en camino. Línea de atención disponible.,legítimo,normal,,g11,g11-s2
+a0371,Recordatorio: Tu recarga fue exitosa. Este es un mensaje informativo.,legítimo,normal,,g08,g08-s6
+a0372,Gracias por tu compra. Guardamos el recibo en tu cuenta. Línea de atención disponible.,legítimo,normal,,g12,g12-s0
+a0373,Aviso: Tu pedido fue entregado. Gracias por preferirnos.,legítimo,normal,,g02,g02-s2
+a0374,Información: Tu código de verificación es 936201. No lo compartas con nadie. Mensaje automático.,legítimo,normal,,g01,g01-s3
+a0375,Tu factura ya esta disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s0
+a0376,Servicio al cliente: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Gracias por preferirnos.,legítimo,engañoso,,h06,h06-s7
+a0377,Estimado cliente: Tu transferencia por 120.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s4
+a0378,Hola. Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo. Mensaje automático.,sospechoso,normal,,p08,p08-s5
+a0379,Información: Tienes un saldo a favor de 45.000 pesos. Indícanos el número de tu tarjeta para devolverlo.,sospechoso,engañoso,,k04,k04-s3
+a0380,Aviso: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Gracias por preferirnos.,legítimo,engañoso,,h06,h06-s2
+a0381,Tu paquete salió hoy a reparto.,legítimo,normal,,g06,g06-s1
+a0382,Estimado cliente: Tu código de verificación es 650038. No lo compartas con nadie. Gracias por preferirnos.,legítimo,normal,,g01,g01-s4
+a0383,Aviso: Recibimos tu pago por 380.000 pesos. Este es un mensaje informativo.,legítimo,normal,,g04,g04-s2
+a0384,Tu saldo disponible es de 1.250.000 pesos. Atención las 24 horas.,legítimo,normal,,g15,g15-s1
+a0385,Servicio al cliente: Tu paquete salió hoy a reparto. Este es un mensaje informativo.,legítimo,normal,,g06,g06-s7
+a0386,Nunca te pediremos tu clave por mensaje ni por llamada. Este es un mensaje informativo.,legítimo,engañoso,,h04,h04-s1
+a0387,Aviso: Tienes un crédito aprobado por 120.000 pesos. Paga el estudio en el enlace para recibirlo. Atención las 24 horas.,sospechoso,normal,,p09,p09-s2
+a0388,Aviso: Tu plan se renovo automaticamente. Linea de atencion disponible.,legítimo,normal,,g13,g13-s2
+a0389,Aviso: Gracias por tu compra. Guardamos el recibo en tu cuenta.,legítimo,normal,,g12,g12-s2
+a0390,Información: El domiciliario está en camino. Gracias por preferirnos.,legítimo,normal,,g11,g11-s3
+a0391,servicio al cliente: gracias por tu compra. guardamos el recibo en tu cuenta.,legítimo,normal,,g12,g12-s7
+a0392,Tu saldo disponible es de 120.000 pesos. Mensaje automático.,legítimo,normal,,g15,g15-s1
+a0393,Hola. Tu recarga fue exitosa. Línea de atención disponible.,legítimo,normal,,g08,g08-s5
+a0394,Información: Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo.,sospechoso,normal,,p10,p10-s3
+a0395,Hola. Tu código de verificación es 936201. No lo compartas con nadie.,legítimo,normal,,g01,g01-s5
+a0396,Servicio al cliente: Tu saldo disponible es de 45.000 pesos. Atención las 24 horas.,legítimo,normal,,g15,g15-s7
+a0397,Recordatorio: Tu saldo disponible es de 120.000 pesos.,legítimo,normal,,g15,g15-s6
+a0398,Servicio al cliente: Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Atención las 24 horas.,sospechoso,normal,,p14,p14-s7
+a0399,Aviso: Trabaja desde casa y gana 1.250.000 pesos al día. Escríbenos para empezar. Atención las 24 horas.,sospechoso,normal,,p12,p12-s2
+a0400,"Servicio al cliente: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Línea de atención disponible.",legítimo,engañoso,,h02,h02-s7
+a0401,Trabaja desde casa y gana 1.250.000 pesos al día. Escríbenos para empezar. Línea de atención disponible.,sospechoso,normal,,p12,p12-s0
+a0402,Tu cita quedó agendada para mañana a las 3 de la tarde. Gracias por preferirnos.,legítimo,normal,,g05,g05-s0
+a0403,Aviso: Tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s2
+a0404,Servicio al cliente: Tu factura tiene un recargo. Evita el corte pagando en el enlace.,sospechoso,normal,,p11,p11-s7
+a0405,Información: Ganaste un premio de 45.000 pesos. Reclámalo en el enlace antes de que venza. Gracias por preferirnos.,sospechoso,normal,,p02,p02-s3
+a0406,Aviso: Tu transferencia por 45.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s2
+a0407,Estimado cliente: Tienes un crédito aprobado por 45.000 pesos. Paga el estudio en el enlace para recibirlo.,sospechoso,normal,,p09,p09-s4
+a0408,"Aviso: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Este es un mensaje informativo.",legítimo,engañoso,,h02,h02-s2
+a0409,Aviso: Tu saldo disponible es de 1.250.000 pesos.,legítimo,normal,,g15,g15-s2
+a0410,Aviso: Tu turno es el siguiente. Acércate a la ventanilla.,legítimo,normal,,g16,g16-s2
+a0411,Información: Ganaste un premio de 120.000 pesos. Reclámalo en el enlace antes de que venza.,sospechoso,normal,,p02,p02-s3
+a0412,hola. tu turno es el siguiente. acércate a la ventanilla.,legítimo,normal,,g16,g16-s5
+a0413,Hola. Tienes un saldo a favor de 45.000 pesos. Indicanos el numero de tu tarjeta para devolverlo.,sospechoso,engañoso,,k04,k04-s5
+a0414,Tu pedido fue entregado. Linea de atencion disponible.,legítimo,normal,,g02,g02-s0
+a0415,aviso: tu cita quedó agendada para mañana a las 3 de la tarde.,legítimo,normal,,g05,g05-s2
+a0416,Estimado cliente: Gracias por tu compra. Guardamos el recibo en tu cuenta. Gracias por preferirnos.,legítimo,normal,,g12,g12-s4
+a0417,Estimado cliente: Tu tarjeta sera cancelada hoy. Actualiza tus datos en el enlace.,sospechoso,normal,,p06,p06-s4
+a0418,Se aprobó la compra por 1.250.000 pesos con tu tarjeta. Atención las 24 horas.,legítimo,normal,,g07,g07-s0
+a0419,Hola. Tu saldo disponible es de 45.000 pesos.,legítimo,normal,,g15,g15-s5
+a0420,Estimado cliente: Hoy es el último día para pagar tu factura sin recargo.,legítimo,engañoso,,h03,h03-s4
+a0421,Hola. Tu transferencia por 380.000 pesos fue exitosa. Gracias por preferirnos.,legítimo,normal,,g14,g14-s5
+a0422,Responde con tu código de verificación para no perder tu cuenta.,sospechoso,normal,,p05,p05-s0
+a0423,Hola. Tu solicitud fue recibida y será atendida en tres días hábiles. Mensaje automático.,legítimo,normal,,g10,g10-s5
+a0424,Hola. Tienes un credito aprobado por 380.000 pesos. Paga el estudio en el enlace para recibirlo. Atencion las 24 horas.,sospechoso,normal,,p09,p09-s5
+a0425,tu solicitud fue recibida y sera atendida en tres dias habiles. atencion las 24 horas.,legítimo,normal,,g10,g10-s1
+a0426,Tu clave venció. Envíala por este medio para renovarla. Mensaje automático.,sospechoso,normal,,p13,p13-s0
+a0427,"Información: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Este es un mensaje informativo.",legítimo,engañoso,,h01,h01-s3
+a0428,"Servicio al cliente: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Atención las 24 horas.",legítimo,engañoso,,h02,h02-s7
+a0429,Servicio al cliente: Recuerda que tu factura vence el día 15. Línea de atención disponible.,legítimo,normal,,g09,g09-s7
+a0430,Tu turno es el siguiente. Acércate a la ventanilla. Gracias por preferirnos.,legítimo,normal,,g16,g16-s0
+a0431,"Estimado cliente: Detectamos un inicio de sesion nuevo. Si fuiste tu, ignora este mensaje. Mensaje automatico.",legítimo,engañoso,,h01,h01-s4
+a0432,Estimado cliente: Tu factura tiene un recargo. Evita el corte pagando en el enlace. Mensaje automático.,sospechoso,normal,,p11,p11-s4
+a0433,Servicio al cliente: Tu cita quedó agendada para mañana a las 3 de la tarde. Atención las 24 horas.,legítimo,normal,,g05,g05-s7
+a0434,aviso: tu solicitud fue recibida y será atendida en tres días hábiles. atención las 24 horas.,legítimo,normal,,g10,g10-s2
+a0435,Recordatorio: Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo. Gracias por preferirnos.,sospechoso,normal,,p08,p08-s6
+a0436,Recordatorio: Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo. Atención las 24 horas.,sospechoso,normal,,p10,p10-s6
+a0437,Tu factura ya está disponible. Puedes verla en el enlace. Mensaje automático.,legítimo,engañoso,,h05,h05-s0
+a0438,Información: Tu saldo disponible es de 380.000 pesos. Gracias por preferirnos.,legítimo,normal,,g15,g15-s3
+a0439,Servicio al cliente: Recibimos tu pago por 380.000 pesos.,legítimo,normal,,g04,g04-s7
+a0440,Recordatorio: Tu pedido fue entregado. Gracias por preferirnos.,legítimo,normal,,g02,g02-s6
+a0441,Información: Tu clave venció. Envíala por este medio para renovarla. Gracias por preferirnos.,sospechoso,normal,,p13,p13-s3
+a0442,Hola. Trabaja desde casa y gana 1.250.000 pesos al dia. Escribenos para empezar. Este es un mensaje informativo.,sospechoso,normal,,p12,p12-s5
+a0443,Recordatorio: Tu codigo de verificacion es 482913. No lo compartas con nadie.,legítimo,normal,,g01,g01-s6
+a0444,"Estimado cliente: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Atención las 24 horas.",legítimo,engañoso,,h02,h02-s4
+a0445,Estimado cliente: Hoy es el ultimo dia para pagar tu factura sin recargo. Linea de atencion disponible.,legítimo,engañoso,,h03,h03-s4
+a0446,Hola. Tu pedido fue entregado. Línea de atención disponible.,legítimo,normal,,g02,g02-s5
+a0447,Ultimo aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Atencion las 24 horas.,sospechoso,normal,,p14,p14-s1
+a0448,Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo. Atención las 24 horas.,sospechoso,normal,,p10,p10-s0
+a0449,Hola. Detectamos un movimiento extraño. Confirma tu clave en el enlace. Mensaje automático.,sospechoso,normal,,p04,p04-s5
+a0450,Tu transferencia por 380.000 pesos fue exitosa. Gracias por preferirnos.,legítimo,normal,,g14,g14-s1
+a0451,Recordatorio: Tu turno es el siguiente. Acercate a la ventanilla. Gracias por preferirnos.,legítimo,normal,,g16,g16-s6
+a0452,Tu codigo de verificacion es 650038. No lo compartas con nadie. Gracias por preferirnos.,legítimo,normal,,g01,g01-s0
+a0453,Tu paquete salió hoy a reparto. Atención las 24 horas.,legítimo,normal,,g06,g06-s1
+a0454,Información: Detectamos un movimiento extraño. Confirma tu clave en el enlace.,sospechoso,normal,,p04,p04-s3
+a0455,Hola. Tu solicitud fue recibida y sera atendida en tres dias habiles.,legítimo,normal,,g10,g10-s5
+a0456,Información: Tu turno es el siguiente. Acércate a la ventanilla.,legítimo,normal,,g16,g16-s3
+a0457,Responde con tu codigo de verificacion para no perder tu cuenta. Atencion las 24 horas.,sospechoso,normal,,p05,p05-s0
+a0458,Tu transferencia por 380.000 pesos fue exitosa. Atención las 24 horas.,legítimo,normal,,g14,g14-s0
+a0459,aviso: tu pedido fue entregado.,legítimo,normal,,g02,g02-s2
+a0460,Aviso: Recuerda que tu factura vence el día 15. Mensaje automático.,legítimo,normal,,g09,g09-s2
+a0461,Hola. Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace.,sospechoso,engañoso,,k03,k03-s5
+a0462,Servicio al cliente: Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo. Mensaje automático.,sospechoso,normal,,p08,p08-s7
+a0463,Hola. Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Línea de atención disponible.,sospechoso,engañoso,,k03,k03-s5
+a0464,Aviso: Tu transferencia por 1.250.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s2
+a0465,Información: Tu pedido fue entregado. Línea de atención disponible.,legítimo,normal,,g02,g02-s3
+a0466,aviso: bloqueamos tu tarjeta por seguridad. acercate a una oficina con tu documento. linea de atencion disponible.,legítimo,engañoso,,h06,h06-s2
+a0467,Recordatorio: Tu saldo disponible es de 1.250.000 pesos.,legítimo,normal,,g15,g15-s6
+a0468,Recordatorio: Tu código de verificación es 650038. No lo compartas con nadie. Atención las 24 horas.,legítimo,normal,,g01,g01-s6
+a0469,Estimado cliente: Recibimos tu pago por 1.250.000 pesos. Este es un mensaje informativo.,legítimo,normal,,g04,g04-s4
+a0470,Tu recarga fue exitosa. Línea de atención disponible.,legítimo,normal,,g08,g08-s1
+a0471,Información: Tu cuenta fue bloqueada. Ingresa al enlace para reactivarla. Este es un mensaje informativo.,sospechoso,normal,,p01,p01-s3
+a0472,Servicio al cliente: Tu factura ya está disponible. Puedes verla en el enlace. Atención las 24 horas.,legítimo,engañoso,,h05,h05-s7
+a0473,Información: Se aprobó la compra por 380.000 pesos con tu tarjeta. Mensaje automático.,legítimo,normal,,g07,g07-s3
+a0474,Tu tarjeta será cancelada hoy. Actualiza tus datos en el enlace.,sospechoso,normal,,p06,p06-s1
+a0475,Hola. El domiciliario está en camino. Mensaje automático.,legítimo,normal,,g11,g11-s5
+a0476,hola. se aprobó la compra por 120.000 pesos con tu tarjeta. mensaje automático.,legítimo,normal,,g07,g07-s5
+a0477,Hola. Recuerda que tu factura vence el día 15. Este es un mensaje informativo.,legítimo,normal,,g09,g09-s5
+a0478,Estimado cliente: Gracias por tu compra. Guardamos el recibo en tu cuenta.,legítimo,normal,,g12,g12-s4
+a0479,Se aprobó la compra por 1.250.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s0
+a0480,Recordatorio: Tu paquete está retenido. Paga 1.250.000 pesos en el enlace para liberarlo. Atención las 24 horas.,sospechoso,normal,,p03,p03-s6
+a0481,Información: Trabaja desde casa y gana 45.000 pesos al día. Escríbenos para empezar.,sospechoso,normal,,p12,p12-s3
+a0482,Aviso: Tu pedido fue entregado. Atención las 24 horas.,legítimo,normal,,g02,g02-s2
+a0483,Tu código de verificación es 071554. No lo compartas con nadie.,legítimo,normal,,g01,g01-s1
+a0484,"Información: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje.",legítimo,engañoso,,h01,h01-s3
+a0485,Tu paquete salió hoy a reparto. Mensaje automático.,legítimo,normal,,g06,g06-s1
+a0486,Servicio al cliente: Tu cita quedó agendada para mañana a las 3 de la tarde.,legítimo,normal,,g05,g05-s7
+a0487,Aviso: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Este es un mensaje informativo.,legítimo,engañoso,,h06,h06-s2
+a0488,Recordatorio: Detectamos un movimiento extraño. Confirma tu clave en el enlace. Mensaje automático.,sospechoso,normal,,p04,p04-s6
+a0489,Detectamos un movimiento extraño. Confirma tu clave en el enlace. Este es un mensaje informativo.,sospechoso,normal,,p04,p04-s1
+a0490,Detectamos un movimiento extraño. Confirma tu clave en el enlace. Atención las 24 horas.,sospechoso,normal,,p04,p04-s0
+a0491,hola. tu pedido fue entregado. gracias por preferirnos.,legítimo,normal,,g02,g02-s5
+a0492,Hola. Se aprobó la compra por 380.000 pesos con tu tarjeta. Gracias por preferirnos.,legítimo,normal,,g07,g07-s5
+a0493,hola. tu cita quedó agendada para mañana a las 3 de la tarde.,legítimo,normal,,g05,g05-s5
+a0494,Estimado cliente: Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Este es un mensaje informativo.,legítimo,engañoso,,h06,h06-s4
+a0495,Recordatorio: Tu pedido fue entregado.,legítimo,normal,,g02,g02-s6
+a0496,recibimos tu pago por 1.250.000 pesos. mensaje automático.,legítimo,normal,,g04,g04-s0
+a0497,tienes un crédito aprobado por 1.250.000 pesos. paga el estudio en el enlace para recibirlo.,sospechoso,normal,,p09,p09-s1
+a0498,Recuerda que tu factura vence el día 15. Este es un mensaje informativo.,legítimo,normal,,g09,g09-s1
+a0499,Información: Responde con tu código de verificación para no perder tu cuenta. Línea de atención disponible.,sospechoso,normal,,p05,p05-s3
+a0500,Información: Se aprobó la compra por 45.000 pesos con tu tarjeta. Mensaje automático.,legítimo,normal,,g07,g07-s3
+a0501,Servicio al cliente: Tienes un reembolso pendiente de 1.250.000 pesos. Ingresa tus datos bancarios para recibirlo. Línea de atención disponible.,sospechoso,normal,,p07,p07-s7
+a0502,Estimado cliente: Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo. Mensaje automático.,sospechoso,normal,,p10,p10-s4
+a0503,Hola. Tienes un saldo a favor de 1.250.000 pesos. Indícanos el número de tu tarjeta para devolverlo.,sospechoso,engañoso,,k04,k04-s5
+a0504,Aviso: Tu pedido fue entregado.,legítimo,normal,,g02,g02-s2
+a0505,Recordatorio: Tu recarga fue exitosa. Atención las 24 horas.,legítimo,normal,,g08,g08-s6
+a0506,Aviso: Tu código de verificación es 071554. No lo compartas con nadie.,legítimo,normal,,g01,g01-s2
+a0507,Servicio al cliente: Recibimos tu pago por 45.000 pesos.,legítimo,normal,,g04,g04-s7
+a0508,"Información: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Mensaje automático.",legítimo,engañoso,,h01,h01-s3
+a0509,Servicio al cliente: Nunca te pediremos tu clave por mensaje ni por llamada. Gracias por preferirnos.,legítimo,engañoso,,h04,h04-s7
+a0510,Hola. Tu factura de este mes ya está disponible. Mensaje automático.,legítimo,normal,,g03,g03-s5
+a0511,Tu código de verificación es 650038. No lo compartas con nadie.,legítimo,normal,,g01,g01-s1
+a0512,Recordatorio: Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace.,sospechoso,engañoso,,k03,k03-s6
+a0513,Bloqueamos tu tarjeta por seguridad. Acercate a una oficina con tu documento.,legítimo,engañoso,,h06,h06-s1
+a0514,Información: Tienes un saldo a favor de 1.250.000 pesos. Indícanos el número de tu tarjeta para devolverlo. Gracias por preferirnos.,sospechoso,engañoso,,k04,k04-s3
+a0515,Aviso: Tu recarga fue exitosa. Línea de atención disponible.,legítimo,normal,,g08,g08-s2
+a0516,Se aprobó la compra por 1.250.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s0
+a0517,Servicio al cliente: Tu cita quedó agendada para mañana a las 3 de la tarde. Gracias por preferirnos.,legítimo,normal,,g05,g05-s7
+a0518,nunca te pediremos tu clave por mensaje ni por llamada. línea de atención disponible.,legítimo,engañoso,,h04,h04-s1
+a0519,Trabaja desde casa y gana 380.000 pesos al día. Escríbenos para empezar.,sospechoso,normal,,p12,p12-s1
+a0520,Se aprobó la compra por 380.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s1
+a0521,Estimado cliente: Tienes un reembolso pendiente de 120.000 pesos. Ingresa tus datos bancarios para recibirlo. Mensaje automático.,sospechoso,normal,,p07,p07-s4
+a0522,tu transferencia por 1.250.000 pesos fue exitosa. atencion las 24 horas.,legítimo,normal,,g14,g14-s1
+a0523,Servicio al cliente: Tu plan se renovó automáticamente.,legítimo,normal,,g13,g13-s7
+a0524,estimado cliente: ganaste un premio de 45.000 pesos. reclamalo en el enlace antes de que venza. atencion las 24 horas.,sospechoso,normal,,p02,p02-s4
+a0525,Recordatorio: Tu cuenta fue bloqueada. Ingresa al enlace para reactivarla.,sospechoso,normal,,p01,p01-s6
+a0526,Estimado cliente: Tu código de verificación es 650038. No lo compartas con nadie.,legítimo,normal,,g01,g01-s4
+a0527,Recordatorio: Tu tarjeta sera cancelada hoy. Actualiza tus datos en el enlace.,sospechoso,normal,,p06,p06-s6
+a0528,Información: Responde con tu código de verificación para no perder tu cuenta. Atención las 24 horas.,sospechoso,normal,,p05,p05-s3
+a0529,Recordatorio: Tu saldo disponible es de 45.000 pesos. Atención las 24 horas.,legítimo,normal,,g15,g15-s6
+a0530,Recordatorio: Tu turno es el siguiente. Acércate a la ventanilla. Gracias por preferirnos.,legítimo,normal,,g16,g16-s6
+a0531,el domiciliario está en camino. gracias por preferirnos.,legítimo,normal,,g11,g11-s0
+a0532,Estimado cliente: Detectamos un movimiento extraño. Confirma tu clave en el enlace. Mensaje automático.,sospechoso,normal,,p04,p04-s4
+a0533,Recordatorio: Tu solicitud fue recibida y será atendida en tres días hábiles. Gracias por preferirnos.,legítimo,normal,,g10,g10-s6
+a0534,Hola. Tu cita quedó agendada para mañana a las 3 de la tarde. Este es un mensaje informativo.,legítimo,normal,,g05,g05-s5
+a0535,Tu solicitud fue recibida y será atendida en tres días hábiles. Este es un mensaje informativo.,legítimo,normal,,g10,g10-s1
+a0536,Servicio al cliente: Tu recarga fue exitosa. Línea de atención disponible.,legítimo,normal,,g08,g08-s7
+a0537,Aviso: Tu turno es el siguiente. Acércate a la ventanilla. Mensaje automático.,legítimo,normal,,g16,g16-s2
+a0538,información: tu cita quedó agendada para mañana a las 3 de la tarde.,legítimo,normal,,g05,g05-s3
+a0539,Recordatorio: Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo.,sospechoso,normal,,p08,p08-s6
+a0540,Tu turno es el siguiente. Acércate a la ventanilla. Mensaje automático.,legítimo,normal,,g16,g16-s1
+a0541,"Recordatorio: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Este es un mensaje informativo.",legítimo,engañoso,,h02,h02-s6
+a0542,Estimado cliente: Tu saldo disponible es de 45.000 pesos.,legítimo,normal,,g15,g15-s4
+a0543,Aviso: Tu pedido fue entregado. Este es un mensaje informativo.,legítimo,normal,,g02,g02-s2
+a0544,Tu pedido fue entregado. Este es un mensaje informativo.,legítimo,normal,,g02,g02-s1
+a0545,Recuerda que tu factura vence el dia 15.,legítimo,normal,,g09,g09-s0
+a0546,Recibimos tu pago por 380.000 pesos.,legítimo,normal,,g04,g04-s0
+a0547,Recordatorio: Nunca te pediremos tu clave por mensaje ni por llamada. Atencion las 24 horas.,legítimo,engañoso,,h04,h04-s6
+a0548,Estimado cliente: Tu cita quedó agendada para mañana a las 3 de la tarde. Línea de atención disponible.,legítimo,normal,,g05,g05-s4
+a0549,Estimado cliente: Tu turno es el siguiente. Acércate a la ventanilla. Línea de atención disponible.,legítimo,normal,,g16,g16-s4
+a0550,Hola. Tu clave venció. Envíala por este medio para renovarla.,sospechoso,normal,,p13,p13-s5
+a0551,Estimado cliente: Tu recarga fue exitosa. Este es un mensaje informativo.,legítimo,normal,,g08,g08-s4
+a0552,Aviso: Tu solicitud fue recibida y sera atendida en tres dias habiles.,legítimo,normal,,g10,g10-s2
+a0553,servicio al cliente: tu saldo disponible es de 45.000 pesos.,legítimo,normal,,g15,g15-s7
+a0554,Recordatorio: Tu transferencia por 1.250.000 pesos fue exitosa. Línea de atención disponible.,legítimo,normal,,g14,g14-s6
+a0555,Aviso: Recuerda que tu factura vence el día 15. Atención las 24 horas.,legítimo,normal,,g09,g09-s2
+a0556,Hola. Último aviso: tu cuenta se elimina hoy si no verificas tus datos en el enlace. Este es un mensaje informativo.,sospechoso,normal,,p14,p14-s5
+a0557,información: responde con tu código de verificación para no perder tu cuenta. atención las 24 horas.,sospechoso,normal,,p05,p05-s3
+a0558,Recibimos tu pago por 120.000 pesos. Línea de atención disponible.,legítimo,normal,,g04,g04-s0
+a0559,Estimado cliente: Tu código de verificación es 482913. No lo compartas con nadie.,legítimo,normal,,g01,g01-s4
+a0560,Estimado cliente: Tu factura de este mes ya está disponible. Línea de atención disponible.,legítimo,normal,,g03,g03-s4
+a0561,Servicio al cliente: Tu tarjeta será cancelada hoy. Actualiza tus datos en el enlace. Este es un mensaje informativo.,sospechoso,normal,,p06,p06-s7
+a0562,Estimado cliente: Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo. Mensaje automático.,sospechoso,normal,,p08,p08-s4
+a0563,Tu código de verificación es 936201. No lo compartas con nadie.,legítimo,normal,,g01,g01-s0
+a0564,"Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta. Mensaje automático.",legítimo,engañoso,,h02,h02-s1
+a0565,Estimado cliente: Tu transferencia por 45.000 pesos fue exitosa. Línea de atención disponible.,legítimo,normal,,g14,g14-s4
+a0566,Estimado cliente: Se aprobó la compra por 1.250.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s4
+a0567,Aviso: Tu factura de este mes ya está disponible. Atención las 24 horas.,legítimo,normal,,g03,g03-s2
+a0568,Servicio al cliente: Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace. Atención las 24 horas.,sospechoso,engañoso,,k01,k01-s7
+a0569,Aviso: Fuiste seleccionado para un subsidio. Envia la foto de tu documento para recibirlo.,sospechoso,normal,,p10,p10-s2
+a0570,Hola. Tienes un crédito aprobado por 1.250.000 pesos. Paga el estudio en el enlace para recibirlo. Gracias por preferirnos.,sospechoso,normal,,p09,p09-s5
+a0571,Hola. Actualizamos nuestras condiciones. Confirma tus datos en el enlace para seguir usando el servicio. Este es un mensaje informativo.,sospechoso,engañoso,,k02,k02-s5
+a0572,Gracias por tu compra. Guardamos el recibo en tu cuenta. Gracias por preferirnos.,legítimo,normal,,g12,g12-s1
+a0573,Servicio al cliente: Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Gracias por preferirnos.,sospechoso,engañoso,,k03,k03-s7
+a0574,Recordatorio: Nunca te pediremos tu clave por mensaje ni por llamada. Mensaje automático.,legítimo,engañoso,,h04,h04-s6
+a0575,Aviso: Tu saldo disponible es de 45.000 pesos. Este es un mensaje informativo.,legítimo,normal,,g15,g15-s2
+a0576,Estimado cliente: Tu código de verificación es 482913. No lo compartas con nadie. Gracias por preferirnos.,legítimo,normal,,g01,g01-s4
+a0577,Información: Tienes un reembolso pendiente de 120.000 pesos. Ingresa tus datos bancarios para recibirlo. Atención las 24 horas.,sospechoso,normal,,p07,p07-s3
+a0578,Aviso: Recibimos tu pago por 1.250.000 pesos.,legítimo,normal,,g04,g04-s2
+a0579,"Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Mensaje automático.",legítimo,engañoso,,h01,h01-s0
+a0580,Servicio al cliente: Hoy es el último día para pagar tu factura sin recargo. Línea de atención disponible.,legítimo,engañoso,,h03,h03-s7
+a0581,Bloqueamos tu tarjeta por seguridad. Acércate a una oficina con tu documento. Atención las 24 horas.,legítimo,engañoso,,h06,h06-s0
+a0582,Tu pedido no pudo ser entregado. Programa una nueva entrega en el enlace. Gracias por preferirnos.,sospechoso,engañoso,,k01,k01-s0
+a0583,Hola. Tu factura de este mes ya está disponible. Gracias por preferirnos.,legítimo,normal,,g03,g03-s5
+a0584,Aviso: El domiciliario está en camino. Mensaje automático.,legítimo,normal,,g11,g11-s2
+a0585,Hola. Tu cita quedó agendada para mañana a las 3 de la tarde. Línea de atención disponible.,legítimo,normal,,g05,g05-s5
+a0586,Servicio al cliente: Tu paquete salió hoy a reparto. Gracias por preferirnos.,legítimo,normal,,g06,g06-s7
+a0587,Tu cita quedó agendada para mañana a las 3 de la tarde. Línea de atención disponible.,legítimo,normal,,g05,g05-s1
+a0588,Información: Recuerda que tu factura vence el día 15. Mensaje automático.,legítimo,normal,,g09,g09-s3
+a0589,Aviso: Tu saldo disponible es de 120.000 pesos. Línea de atención disponible.,legítimo,normal,,g15,g15-s2
+a0590,Aviso: Tu recarga fue exitosa. Gracias por preferirnos.,legítimo,normal,,g08,g08-s2
+a0591,Servicio al cliente: Tu solicitud fue recibida y será atendida en tres días hábiles. Gracias por preferirnos.,legítimo,normal,,g10,g10-s7
+a0592,Servicio al cliente: Recuerda que tu factura vence el día 15. Atención las 24 horas.,legítimo,normal,,g09,g09-s7
+a0593,Recordatorio: Recibimos tu pago por 120.000 pesos. Gracias por preferirnos.,legítimo,normal,,g04,g04-s6
+a0594,Servicio al cliente: Tu cita quedó agendada para mañana a las 3 de la tarde. Este es un mensaje informativo.,legítimo,normal,,g05,g05-s7
+a0595,Servicio al cliente: Recibimos tu pago por 120.000 pesos. Gracias por preferirnos.,legítimo,normal,,g04,g04-s7
+a0596,Hola. Gracias por tu compra. Guardamos el recibo en tu cuenta.,legítimo,normal,,g12,g12-s5
+a0597,"Servicio al cliente: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Este es un mensaje informativo.",legítimo,engañoso,,h01,h01-s7
+a0598,Gracias por tu compra. Guardamos el recibo en tu cuenta. Este es un mensaje informativo.,legítimo,normal,,g12,g12-s0
+a0599,Estimado cliente: Se aprobó la compra por 380.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s4
+a0600,tu pedido fue entregado. este es un mensaje informativo.,legítimo,normal,,g02,g02-s0
+a0601,Servicio al cliente: Gracias por tu compra. Guardamos el recibo en tu cuenta. Atención las 24 horas.,legítimo,normal,,g12,g12-s7
+a0602,Detectamos un movimiento extrano. Confirma tu clave en el enlace. Mensaje automatico.,sospechoso,normal,,p04,p04-s1
+a0603,"Aviso: Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje.",legítimo,engañoso,,h01,h01-s2
+a0604,Hola. Tu codigo de verificacion es 482913. No lo compartas con nadie. Gracias por preferirnos.,legítimo,normal,,g01,g01-s5
+a0605,Información: Tu plan se renovó automáticamente. Línea de atención disponible.,legítimo,normal,,g13,g13-s3
+a0606,Información: Ganaste un premio de 380.000 pesos. Reclámalo en el enlace antes de que venza. Mensaje automático.,sospechoso,normal,,p02,p02-s3
+a0607,Hola. Tu saldo disponible es de 1.250.000 pesos. Atención las 24 horas.,legítimo,normal,,g15,g15-s5
+a0608,Servicio al cliente: Tu pedido fue entregado.,legítimo,normal,,g02,g02-s7
+a0609,Tu transferencia por 1.250.000 pesos fue exitosa.,legítimo,normal,,g14,g14-s0
+a0610,informacion: tu saldo disponible es de 380.000 pesos. atencion las 24 horas.,legítimo,normal,,g15,g15-s3
+a0611,Se aprobó la compra por 380.000 pesos con tu tarjeta. Mensaje automático.,legítimo,normal,,g07,g07-s1
+a0612,Hola. Se aprobó la compra por 1.250.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s5
+a0613,Recordatorio: Tu saldo disponible es de 45.000 pesos.,legítimo,normal,,g15,g15-s6
+a0614,estimado cliente: tu línea será suspendida hoy. dicta el código que te enviamos para evitarlo.,sospechoso,normal,,p08,p08-s4
+a0615,Recibimos tu pago por 380.000 pesos. Mensaje automático.,legítimo,normal,,g04,g04-s0
+a0616,Servicio al cliente: Tu turno es el siguiente. Acércate a la ventanilla. Mensaje automático.,legítimo,normal,,g16,g16-s7
+a0617,Estimado cliente: Tu clave venció. Envíala por este medio para renovarla. Este es un mensaje informativo.,sospechoso,normal,,p13,p13-s4
+a0618,Recordatorio: Tu saldo disponible es de 1.250.000 pesos. Mensaje automatico.,legítimo,normal,,g15,g15-s6
+a0619,aviso: nunca te pediremos tu clave por mensaje ni por llamada.,legítimo,engañoso,,h04,h04-s2
+a0620,Tu factura ya esta disponible. Puedes verla en el enlace. Mensaje automatico.,legítimo,engañoso,,h05,h05-s1
+a0621,Hola. Tu cuenta fue bloqueada. Ingresa al enlace para reactivarla. Línea de atención disponible.,sospechoso,normal,,p01,p01-s5
+a0622,Recordatorio: Tu tarjeta será cancelada hoy. Actualiza tus datos en el enlace. Este es un mensaje informativo.,sospechoso,normal,,p06,p06-s6
+a0623,Tu factura de este mes ya está disponible. Atención las 24 horas.,legítimo,normal,,g03,g03-s0
+a0624,Estimado cliente: Tu transferencia por 1.250.000 pesos fue exitosa. Atención las 24 horas.,legítimo,normal,,g14,g14-s4
+a0625,Aviso: Gracias por tu compra. Guardamos el recibo en tu cuenta. Atencion las 24 horas.,legítimo,normal,,g12,g12-s2
+a0626,Hola. Tu factura de este mes ya esta disponible. Atencion las 24 horas.,legítimo,normal,,g03,g03-s5
+a0627,Tu recarga fue exitosa. Mensaje automático.,legítimo,normal,,g08,g08-s1
+a0628,Estimado cliente: Se aprobó la compra por 45.000 pesos con tu tarjeta. Atención las 24 horas.,legítimo,normal,,g07,g07-s4
+a0629,Información: Se aprobó la compra por 380.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s3
+a0630,Aviso: Tu paquete está retenido. Paga 45.000 pesos en el enlace para liberarlo. Línea de atención disponible.,sospechoso,normal,,p03,p03-s2
+a0631,Servicio al cliente: Tu factura ya está disponible. Puedes verla en el enlace. Este es un mensaje informativo.,legítimo,engañoso,,h05,h05-s7
+a0632,Servicio al cliente: Tu recarga fue exitosa. Gracias por preferirnos.,legítimo,normal,,g08,g08-s7
+a0633,Información: Ganaste un premio de 1.250.000 pesos. Reclámalo en el enlace antes de que venza. Gracias por preferirnos.,sospechoso,normal,,p02,p02-s3
+a0634,Recordatorio: Tu paquete salió hoy a reparto. Línea de atención disponible.,legítimo,normal,,g06,g06-s6
+a0635,Información: Detectamos un movimiento extraño. Confirma tu clave en el enlace. Este es un mensaje informativo.,sospechoso,normal,,p04,p04-s3
+a0636,"Estimado cliente: Tu clave fue cambiada con éxito. Si no fuiste tú, llama a la línea que aparece en tu tarjeta.",legítimo,engañoso,,h02,h02-s4
+a0637,Hola. Hoy es el último día para pagar tu factura sin recargo. Atención las 24 horas.,legítimo,engañoso,,h03,h03-s5
+a0638,Aviso: Tu factura ya está disponible. Puedes verla en el enlace. Línea de atención disponible.,legítimo,engañoso,,h05,h05-s2
+a0639,Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Mensaje automático.,sospechoso,engañoso,,k03,k03-s1
+a0640,Aviso: Actualizamos nuestras condiciones. Confirma tus datos en el enlace para seguir usando el servicio. Línea de atención disponible.,sospechoso,engañoso,,k02,k02-s2
+a0641,Información: Tu paquete salió hoy a reparto. Este es un mensaje informativo.,legítimo,normal,,g06,g06-s3
+a0642,Aviso: Se aprobó la compra por 380.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s2
+a0643,Información: Nunca te pediremos tu clave por mensaje ni por llamada. Gracias por preferirnos.,legítimo,engañoso,,h04,h04-s3
+a0644,Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s0
+a0645,recordatorio: tu cita quedó agendada para mañana a las 3 de la tarde. gracias por preferirnos.,legítimo,normal,,g05,g05-s6
+a0646,Tu codigo de verificacion es 482913. No lo compartas con nadie.,legítimo,normal,,g01,g01-s0
+a0647,Tienes un crédito aprobado por 120.000 pesos. Paga el estudio en el enlace para recibirlo.,sospechoso,normal,,p09,p09-s0
+a0648,Recordatorio: Tu factura de este mes ya está disponible.,legítimo,normal,,g03,g03-s6
+a0649,Información: Tu saldo disponible es de 380.000 pesos. Línea de atención disponible.,legítimo,normal,,g15,g15-s3
+a0650,Aviso: Se aprobó la compra por 45.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s2
+a0651,Servicio al cliente: Tu factura ya está disponible. Descárgala ingresando tu clave en el enlace. Línea de atención disponible.,sospechoso,engañoso,,k03,k03-s7
+a0652,Servicio al cliente: Tu plan se renovó automáticamente. Línea de atención disponible.,legítimo,normal,,g13,g13-s7
+a0653,Servicio al cliente: Se aprobo la compra por 380.000 pesos con tu tarjeta. Linea de atencion disponible.,legítimo,normal,,g07,g07-s7
+a0654,Aviso: Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s2
+a0655,Servicio al cliente: Tu paquete salió hoy a reparto.,legítimo,normal,,g06,g06-s7
+a0656,Servicio al cliente: Tu paquete salio hoy a reparto. Mensaje automatico.,legítimo,normal,,g06,g06-s7
+a0657,Estimado cliente: El domiciliario está en camino. Línea de atención disponible.,legítimo,normal,,g11,g11-s4
+a0658,Estimado cliente: Tu saldo disponible es de 1.250.000 pesos.,legítimo,normal,,g15,g15-s4
+a0659,Aviso: Tu cita quedo agendada para manana a las 3 de la tarde. Linea de atencion disponible.,legítimo,normal,,g05,g05-s2
+a0660,Aviso: Tu factura de este mes ya esta disponible. Atencion las 24 horas.,legítimo,normal,,g03,g03-s2
+a0661,Hola. Tu factura ya esta disponible. Puedes verla en el enlace.,legítimo,engañoso,,h05,h05-s5
+a0662,Tu saldo disponible es de 1.250.000 pesos. Gracias por preferirnos.,legítimo,normal,,g15,g15-s0
+a0663,Hola. Tu saldo disponible es de 120.000 pesos. Mensaje automático.,legítimo,normal,,g15,g15-s5
+a0664,Información: Se aprobó la compra por 1.250.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s3
+a0665,Tu turno es el siguiente. Acercate a la ventanilla.,legítimo,normal,,g16,g16-s0
+a0666,Información: Tu paquete salió hoy a reparto. Atención las 24 horas.,legítimo,normal,,g06,g06-s3
+a0667,Recordatorio: Tu factura tiene un recargo. Evita el corte pagando en el enlace. Mensaje automático.,sospechoso,normal,,p11,p11-s6
+a0668,Tienes un reembolso pendiente de 120.000 pesos. Ingresa tus datos bancarios para recibirlo.,sospechoso,normal,,p07,p07-s0
+a0669,hola. hoy es el último día para pagar tu factura sin recargo. atención las 24 horas.,legítimo,engañoso,,h03,h03-s5
+a0670,Información: Se aprobó la compra por 120.000 pesos con tu tarjeta.,legítimo,normal,,g07,g07-s3
+a0671,El domiciliario está en camino. Línea de atención disponible.,legítimo,normal,,g11,g11-s1
+a0672,Hola. Recuerda que tu factura vence el día 15.,legítimo,normal,,g09,g09-s5
+a0673,Hola. Se aprobó la compra por 45.000 pesos con tu tarjeta. Línea de atención disponible.,legítimo,normal,,g07,g07-s5
+a0674,detectamos un movimiento extraño. confirma tu clave en el enlace.,sospechoso,normal,,p04,p04-s1
+a0675,Recordatorio: Tu cuenta fue bloqueada. Ingresa al enlace para reactivarla. Este es un mensaje informativo.,sospechoso,normal,,p01,p01-s6
+a0676,Responde con tu código de verificación para no perder tu cuenta. Este es un mensaje informativo.,sospechoso,normal,,p05,p05-s1
+a0677,Tu factura de este mes ya está disponible. Este es un mensaje informativo.,legítimo,normal,,g03,g03-s0
+a0678,Información: Tienes un saldo a favor de 120.000 pesos. Indícanos el número de tu tarjeta para devolverlo. Atención las 24 horas.,sospechoso,engañoso,,k04,k04-s3
+a0679,Tu saldo disponible es de 1.250.000 pesos. Este es un mensaje informativo.,legítimo,normal,,g15,g15-s1
+a0680,Hola. Tu saldo disponible es de 1.250.000 pesos.,legítimo,normal,,g15,g15-s5
+a0681,Aviso: Hoy es el último día para pagar tu factura sin recargo.,legítimo,engañoso,,h03,h03-s2
+a0682,Recordatorio: Responde con tu código de verificación para no perder tu cuenta. Gracias por preferirnos.,sospechoso,normal,,p05,p05-s6
+a0683,Hola. Tu línea será suspendida hoy. Dicta el código que te enviamos para evitarlo.,sospechoso,normal,,p08,p08-s5
+a0684,Hola. Tu código de verificación es 482913. No lo compartas con nadie. Mensaje automático.,legítimo,normal,,g01,g01-s5
+a0685,Aviso: Fuiste seleccionado para un subsidio. Envía la foto de tu documento para recibirlo.,sospechoso,normal,,p10,p10-s2
+a0686,Tu saldo disponible es de 45.000 pesos. Atención las 24 horas.,legítimo,normal,,g15,g15-s0
+a0687,"Aviso: Detectamos un inicio de sesion nuevo. Si fuiste tu, ignora este mensaje. Este es un mensaje informativo.",legítimo,engañoso,,h01,h01-s2
+a0688,Recuerda que tu factura vence el día 15. Línea de atención disponible.,legítimo,normal,,g09,g09-s1
+a0689,Servicio al cliente: Tu clave venció. Envíala por este medio para renovarla. Este es un mensaje informativo.,sospechoso,normal,,p13,p13-s7
+a0690,Responde con tu código de verificación para no perder tu cuenta. Mensaje automático.,sospechoso,normal,,p05,p05-s1
+a0691,Recordatorio: Tienes un credito aprobado por 1.250.000 pesos. Paga el estudio en el enlace para recibirlo. Atencion las 24 horas.,sospechoso,normal,,p09,p09-s6
+a0692,Estimado cliente: Nunca te pediremos tu clave por mensaje ni por llamada. Gracias por preferirnos.,legítimo,engañoso,,h04,h04-s4
+a0693,Aviso: Gracias por tu compra. Guardamos el recibo en tu cuenta. Mensaje automático.,legítimo,normal,,g12,g12-s2
+a0694,información: tu paquete está retenido. paga 120.000 pesos en el enlace para liberarlo.,sospechoso,normal,,p03,p03-s3
+a0695,Tu pedido fue entregado. Atención las 24 horas.,legítimo,normal,,g02,g02-s1
+a0696,Aviso: Responde con tu código de verificación para no perder tu cuenta.,sospechoso,normal,,p05,p05-s2
+a0697,Hola. Responde con tu código de verificación para no perder tu cuenta. Gracias por preferirnos.,sospechoso,normal,,p05,p05-s5
+a0698,Tu plan se renovó automáticamente. Mensaje automático.,legítimo,normal,,g13,g13-s1
+a0699,Estimado cliente: Gracias por tu compra. Guardamos el recibo en tu cuenta. Mensaje automático.,legítimo,normal,,g12,g12-s4
+a0700,"Hola. Detectamos un inicio de sesión nuevo. Si fuiste tú, ignora este mensaje. Gracias por preferirnos.",legítimo,engañoso,,h01,h01-s5
